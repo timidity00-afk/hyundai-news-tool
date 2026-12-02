@@ -1,0 +1,22 @@
+{
+ "sample": true,
+ "updated": "샘플",
+ "days": 2,
+ "notes": [],
+ "items": [
+  {
+   "title": "(샘플) 현대자동차그룹 관련 기사 제목이 여기에 표시됩니다",
+   "source": "언론사",
+   "tag": "그룹",
+   "date": "11.27 09:00",
+   "url": "https://news.google.com"
+  },
+  {
+   "title": "(샘플) 기아 관련 기사 제목",
+   "source": "언론사",
+   "tag": "기아",
+   "date": "11.27 08:30",
+   "url": "https://news.google.com"
+  }
+ ]
+}
