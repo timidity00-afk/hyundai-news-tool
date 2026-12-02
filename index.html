@@ -38,21 +38,30 @@ details{margin-top:8px;font-size:14px}summary{color:var(--accent);cursor:pointer
 </style></head><body>
 <header><h1>현대자동차그룹 뉴스</h1><p class="upd"><span id="upd"></span></p></header>
 <div class="banner" id="sample" hidden>샘플 데이터입니다. 자동 수집이 한 번 실행되면 실제 데이터로 바뀝니다.</div>
+<nav role="tablist">
+<button role="tab" id="t-news" aria-selected="true">전체 뉴스</button>
+<button role="tab" id="t-hr" aria-selected="false">그룹 인사</button>
+</nav>
 <main><div id="view"></div><div class="foot" id="foot"></div></main>
 <script>
 const $=s=>document.querySelector(s);
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const link=(u,x)=>{const a=el('a',null,x);if(/^https?:\/\//.test(u||'')){a.href=u;a.target='_blank';a.rel='noopener'}return a};
 const meta=(...p)=>{const d=el('div','meta');p.filter(Boolean).forEach(x=>d.append(el('span',null,x)));return d};
-let D={items:[],notes:[]};
+const TABS=['news','hr'];let D={items:[],hr:[],notes:[]},tab='news';
+const EMPTY={news:'불러온 기사가 없습니다. 잠시 후 다시 확인해 주세요.',hr:'최근 6개월 내 그룹 인사 기사가 없거나 아직 불러오지 못했습니다. 첫 수집은 몇 분 더 걸릴 수 있습니다.'};
 function render(){
-  const v=$('#view');v.replaceChildren();const L=D.items||[];
-  if(!L.length)return v.append(el('p','empty','불러온 기사가 없습니다. 잠시 후 다시 확인해 주세요.'));
-  v.append(el('div','count','기사 '+L.length+'건 (최근 '+(D.days||'-')+'일)'));
+  const v=$('#view');v.replaceChildren();
+  TABS.forEach(k=>$('#t-'+k).setAttribute('aria-selected',k===tab));
+  const L=(tab==='news'?D.items:D.hr)||[];
+  if(!L.length)return v.append(el('p','empty',EMPTY[tab]));
+  const per=tab==='news'?'최근 '+(D.days||'-')+'일':'최근 '+Math.round((D.hr_days||180)/30)+'개월';
+  v.append(el('div','count','기사 '+L.length+'건 ('+per+')'));
   const ol=el('ol');
   L.forEach(n=>{const li=el('li');const h=el('div');if(n.tag)h.append(el('span','tag',n.tag));h.append(link(n.url,n.title));li.append(h,meta(n.source,n.date));ol.append(li)});
   v.append(ol);
 }
+TABS.forEach(k=>$('#t-'+k).onclick=()=>{tab=k;render()});
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{D=d;
   $('#upd').textContent=d.updated?'마지막 업데이트 '+d.updated+' (한국시간)':'';
   $('#sample').hidden=!d.sample;
