@@ -6829,12 +6829,12 @@
   }
  ],
  "hr_days": 180,
- "hr_updated": "2026-12-12 08:26",
+ "hr_updated": "2026-12-12 11:31",
  "hr_full": "2026-12-12",
  "notes": [
-  "뉴스 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable",
-  "인사 갱신 실패(이전 내용 표시): 검색 11건 모두 실패"
+  "뉴스 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests | HTTP Error 429: Too Many Requests | HTTP Error 429: Too Many Requests | HTTP Error 429: Too Many Requests",
+  "인사 검색 2건 일시 실패(다음 수집 때 다시 시도)"
  ],
  "sample": false,
- "updated": "2026-12-12 09:39"
+ "updated": "2026-12-12 11:31"
 }
