@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "title": "[BK 프리뷰] ‘베즐리 복귀’ 현대모비스 vs ‘김선형 합류’ KT",
+   "source": "바스켓코리아",
+   "tag": "모비스",
+   "date": "12.13 08:06",
+   "ts": "2026-12-13T08:06:10+09:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4NE1uOGtOdllzSmdDWUFVRVhYaTU0aFlLWWdDX1RZQWVUVWIyRkQwUTd4TDlQVEoxY056WXdtM01pcXdWV2FBSzRDdnIwZlpfblhVbGxLeEJ4S3FvMzhIeUNXdTRRaXRuQW5rR2hKSWNjd3EyUDlj?oc=5"
+  },
+  {
+   "title": "[초점] 현대차 정의선, 6년 시행착오 딛고 자율주행 반격한다",
+   "source": "뉴스워치",
+   "tag": "현대차",
+   "date": "12.13 08:00",
+   "ts": "2026-12-13T08:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wc0hLUUV3Vy1fakNmUTJKQzhQZ2ZMRkVMLUo1dTJ1a3B6RThlaDEtN1pORS1OcE42RXFJS0ZiUWlaQ2FicUJHUkRNb1JFNWRSc1RWMXB0SHBqWGs3RjZwY2drcWh3Umli?oc=5"
+  },
+  {
+   "title": "현대모비스, 로봇 부품 매출 발생…아틀라스향 공급 시동",
+   "source": "블로터",
+   "tag": "모비스",
+   "date": "12.13 08:00",
+   "ts": "2026-12-13T08:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LN2FNbzN5Ynh1eFk4bWJUSGxIMXBMMGNhRDFlRFB5MXVZMUdzTHp4OXU3ZEdGLTVaYTE3b2hFMEpBZXFsX3l3MmtoZGlxNEFUS2NEYVdveWhrQVUyVnhuZ0xXQmo0MjFh0gFsQVVfeXFMTzhaV2czc25RdC00Um4tTkRjYk8xeTRFWVREeDhYWFpuRDBFSm52THZJTHBydWVzcmNhbzE3akZIc1dwb1dhOW9sYkRWTE9rN3p3LTJyRl8tN2ZoaU9nbm1nTWRiSlNOUmdlY013?oc=5"
+  },
+  {
+   "title": "현대차·기아, 인도서 새 역사⋯SUV 타고 90만대 돌파",
+   "source": "이투데이",
+   "tag": "현대차",
+   "date": "12.13 07:44",
+   "ts": "2026-12-13T07:44:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FYm4xUC10LW1rYmZ0WjlQTW9yaHEtQVh4WDQ2eW5CY2NWbVdxZThxc29LWGJMWEgyV3BhT05YUkFUVHdnbElCOHNfTFkzbEFiVUd6dw?oc=5"
+  },
+  {
    "title": "기아 호주 판매 5% 감소에 출고가 인하 대신 금융 지원 승부수",
    "source": "글로벌이코노믹",
    "tag": "기아",
@@ -18,11 +50,11 @@
   },
   {
    "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파",
-   "source": "매일경제 마켓",
+   "source": "연합뉴스",
    "tag": "현대차",
    "date": "12.13 07:01",
    "ts": "2026-12-13T07:01:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84UlBibEw0Q2xYeTRJSlFOQWtaSi1xZk85bmhQQnBXcjYxRXRQbnl5bUd4N3V3ZndpbmdUMjl3ZHQ5WVdTMjdKRWRYVW8tUTgwZ3c?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeHpzajhxNV9uSm9KeHM4cXo5NTRYYlpuUVAtb1NiOUU4TkxHbm1EcWk2dF9ST2pRbTJBR2dCdUpxbmxwYVJWSU55NFVNVHJ0ZlpNUFFyR2doRDTSAWBBVV95cUxOUTdhUzFyODM4c3lFWXp1TjJ1VmhPaTVsQ1hjQ3BjeTdVQUJUNWh3anZ6aENKVjYtcm9Kb2U0VmtXbnJvNmVDcndJdDFFQXRqaHBvR3FtRVMzcHhreG40Z3M?oc=5"
   },
   {
    "title": "[잇(IT)'카 View] 차의 개념을 바꾸는 공간, 기아 PV5 프라임",
@@ -30,7 +62,7 @@
    "tag": "기아",
    "date": "12.13 07:00",
    "ts": "2026-12-13T07:00:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11QVowR3FHR1A5WHdXRXYta3VJNmdaejhRT2dMVU9YT21OT19LengtVW13Q2RGaFNFV05odkRaeFNqb2NwLTlVZFZHR1U2Q3RSeFNpNjBQdVlFakhzczRIcGtsM3JnNXYtVnctdFpuNDXSAXRBVV95cUxOWFVIUGk1dnAtOWdZM1lTZ04waHhLbkxwbHdsMkR4MUlZZkJKR0JNVmlhTE10Wi1jeHZSY3EtMkFkcVZua2RSTTFWVVRPUExpa0JmOHF6MnJlWE4yenBwZldNTzd5VjFNbVBFTGxpN2ZhdDE1VA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YVUhQaTV2cC05Z1kzWVNnTjBoeEtuTHBsd2wyRHgxSVlmQkpHQk1WaWFMTXRaLWN4dlJjcS0yQWRxVm5rZFJNMVZVVE9QTGlrQmY4cXoycmVYTjJ6cHBmV01PN3lWMU1tUEVMbGk3ZmF0MTVU0gF0QVVfeXFMTlhVSFBpNXZwLTlnWTNZU2dOMGh4S25McGx3bDJEeDFJWWZCSkdCTVZpYUxNdFotY3h2UmNxLTJBZHFWbmtkUk0xVlVUT1BMaWtCZjhxejJyZVhOMnpwcGZXTU83eVYxTW1QRUxsaTdmYXQxNVQ?oc=5"
   },
   {
    "title": "기아, EV3 앞세워 미국 전기차 판매 62% 늘며 현대차 역전",
@@ -49,12 +81,20 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WlJQMUhZdVc5QjJHRGRsaHlTbENxMlhXZWJ1OG1JbjVjQlJqdFVWbTcxdktUV0FEcEdQNDFmb2trZ1pxZzJybUhYa2dxaHdJbGh1VXpWYjRSMW5fTW5IM3NLVGNyZm1KbHNQaXpPTQ?oc=5"
   },
   {
+   "title": "EU 의회 ‘유럽산’ 차 부품 잠정 합의, 체코 현대차·슬로바키아 기아 숨통",
+   "source": "초이스스탁US",
+   "tag": "현대차",
+   "date": "12.13 06:13",
+   "ts": "2026-12-13T06:13:15+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WNFlKRURMSjFxZ3doOFZhLXp1RnhNVXZoTkZmR2xCcTNiUzE5RlNKVmhTaEdaS1FhM2tmaUJfRy1HNHRxNFBRSlZYWFI2VGxlcjg1TkdnQlh0WWxyYVFEcVZrY3dGZGc?oc=5"
+  },
+  {
    "title": "“홈런 많이 치면서 타격왕?” 김도영은 또 도전을 선언했다…꽃범호 이유 있는 걱정, 유격수까지 하는데",
    "source": "마이데일리",
    "tag": "",
    "date": "12.13 06:10",
    "ts": "2026-12-13T06:10:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZdkV4aGZfVTFVcEdWUDJ1RkFwdi0yUlcySTVGNWtILTdWeWY2VHdaY1UyN2dpNXFYVE80MlR0eGlobUFIOVMtOXJiRkZyVU1jd2VBQlZZa2dxcHU3RmJ2aFlqNVVNQQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XLXhsRVVfX1V4VjMwREQtWHFNTWxQVjQ2aUpYVmhrcDJmSE9QcFZpTGRlSmFGMVhLMjZvME9BY3BRLTQ1dmFldjZIYmVzX0RtNGVIZUxKa0IwQ1FRa0VNWg?oc=5"
   },
   {
    "title": "[세 번째 엔진, 정의선] 테슬라와 엔비디아가 사랑한 현대차 사장",
@@ -63,14 +103,6 @@
    "date": "12.13 06:09",
    "ts": "2026-12-13T06:09:40+09:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BUEtfTXUwcHIyN2NkZnhhc0RJS29JRlV4dl9icGxLejQ3dURUemxvOUU1Q2RrSDZOb3VOazlfcHh3OElSS2FsajI0M3lXRkUxUmRxTmxHSnZXc1laTDBuUEhncWVuSmx0RGl30gFvQVVfeXFMT1dQVTZyZGNOOHI0RU5URlBfRU9xanVxbVN5c3VSeFpzNnVIWk9TRmZua05pQldOV1g3SnlWM0ZuSjlBVzYzdnQ2YWZkeW9rTWFrUDB3QkUzdEVPdWQzSkxNUlJPN21MVEZadXR3TGlR?oc=5"
-  },
-  {
-   "title": "EU 의회 ‘유럽산’ 차 부품 잠정 합의... 체코 현대차·슬로바키아 기아 숨통",
-   "source": "글로벌이코노믹",
-   "tag": "현대차",
-   "date": "12.13 06:08",
-   "ts": "2026-12-13T06:08:33+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWVTVWs0ZjdkOXoxR1hxZzhwWjNLbFp6QnowUUhhcUMwbE9HQTJyUnF1SmVBdFFPRFRwNTZsNFFJdmRMNXpSb1JPcWRLRThzX2NHU2xsaTFpeW54VTF1dVZWOV9WdkhKSWNTMmozaEFQeUR1V3paY3pGTGhxR042WVBn?oc=5"
   },
   {
    "title": "현대차 ‘더 뉴 싼타페’ 디자인 공개...H-엣지 라이팅 적용",
@@ -150,7 +182,7 @@
    "tag": "모비스",
    "date": "12.12 23:27",
    "ts": "2026-12-12T23:27:47+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRWHgxNGhoY3pQOGJXaXpXRTdkVFl6WGVzYVBCWF80UmRMcFdibWRrS045Slk3Rkdhc0NjYVM2WFFhWUhVNV9yOEVtRUg1QVk2YlBjMVVkZUp0WWsxYVdGdGtUbzhsNk1ocmFnUlFDLUtKVkZy?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jbWFfX0ZGWnFqNXhtMHRjaHlxRGVpNXhWU2o5YlZ4OVpXd0hqbnQtWFlHdUZYOXJHQmVFUlE0eTJuQXdBTVFtbXZ1M1ZEb1hybG44S1BJTFFxaWVsUHZLYXpnTlRQeHp6RUgwYXllZUc?oc=5"
   },
   {
    "title": "현대차증권, 임직원 직접 만든 빵 취약계층 40가구에 전달",
@@ -457,14 +489,6 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd3l6M3dfeHB0b1hib0ZwLWFHblUwY1lWSm5wVlMzTjhUYW9jUDJNM2lCVHRqanZGU0JRa2NoS2RsMVZwa3RlRUlVTzVrZ3B2a1lVWHdIRXppWGw1Zm1heTRWV3hnUG8xb3gtV0FtcnMzWHBxVjBQcDgweW5hLXNYWUJ3?oc=5"
   },
   {
-   "title": "현대차, 정부 손잡고 2030년까지 협력사에 ‘8.5조’ 투입",
-   "source": "서울경제",
-   "tag": "현대차",
-   "date": "12.12 10:44",
-   "ts": "2026-12-12T10:44:47+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlQlRad1hPbFZtQkdTdFZJeHhnMG01RFNhWmViSVFSelRwWHBWY3EzZHJ1dnB4RjQwWkhTWlJvSXBESllxVHlrMkVTUU9DaFZzX0HSAVNBVV95cUxPbkpsWkFFR1dGU2RwQVFSU1RMbDdJZDlvNGVYRV9xaEJSZmhadDF5YmFoSl8tbDhwQWJmT0RBSV9kcDVVYTh1VDdhVEJHeEMwOUhaMA?oc=5"
-  },
-  {
    "title": "현대차그룹, 미래차 전환 정조준…8.5조 ‘상생 드라이브’",
    "source": "한스경제",
    "tag": "그룹",
@@ -489,28 +513,12 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56NnNVc0pTNWd2bUNzeWE1Z2Y0WjNoSDJxejY2U0ZweTE3bjFVRElJMllqek0zbFY5UVhmUzVSUXh6S29TUmFCbGk2WTU3elAxQWdZUG5lT1kzV3JLYjNWRFdfcXVXTkxJbVB5Sg?oc=5"
   },
   {
-   "title": "하나은행, 현대모비스·무보와 수출공급망 강화 맞손…협력사에 3000억 규모 금융지원",
-   "source": "더퍼블릭",
-   "tag": "모비스",
-   "date": "12.12 09:57",
-   "ts": "2026-12-12T09:57:53+09:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fT2VwUThmYm9DYTRBZnlQcXA4Qnk1blhxNGRHNS1EU1JYVWhFWTFJX2UxeTd3cEhhZFZhX3I2MUFEZG50VzF2Q3VudXZ0aFFiV21pTTVnVXFpYks1cUVsMVRTVVYtVWdWVklaSnJ6Y9IBb0FVX3lxTE5fT2VwUThmYm9DYTRBZnlQcXA4Qnk1blhxNGRHNS1EU1JYVWhFWTFJX2UxeTd3cEhhZFZhX3I2MUFEZG50VzF2Q3VudXZ0aFFiV21pTTVnVXFpYks1cUVsMVRTVVYtVWdWVklaSnJ6Yw?oc=5"
-  },
-  {
    "title": "기아 유럽산 전기차 EV4·EV2, 영국 수출길 10% 관세 문턱 직면",
    "source": "글로벌이코노믹",
    "tag": "기아",
    "date": "12.12 09:04",
    "ts": "2026-12-12T09:04:43+09:00",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGFRMlA1YVhUeHI4OW1mZlNBTGl3ZkdNVm5PQ1NtNmlDUURFQ2pfRmhlOEdudUF1M2o3Q2F0eExoOEw0RmE0dTBBU1BISjNOXzRrMXdHV09rNnJpR3RwNUt1cGpTWWlTWnE0cHdGQ2pXTG1FNDg4VnVqZXZra1F3SkJ3?oc=5"
-  },
-  {
-   "title": "현대차그룹, 정부와 손잡고 2030년까지 '8조 5000억 원' 상생 프로그램 가동",
-   "source": "오토헤럴드",
-   "tag": "그룹",
-   "date": "12.12 09:02",
-   "ts": "2026-12-12T09:02:12+09:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NM19HVjdsWENORkNtcnhQUzVlTjh6VFRvQlVORjBxZ1ZKcEwtdE80Q1RvNTY4d0s4SS0yMkpySXJkbWd2MkF4TVduTy14VUxDeFJHTGRyY0VDWFBMOWlxZkk5WnJHVEtOSEkzanU2Z9IBckFVX3lxTFBIM3ZWeFNDTzJWS18xYW4zUHR3RzlBYUU0TE1aQ0NNZE5XekhTak1pWFBkVkRYRkp2VUtZdWk4UTJVRk5nTEFzWDAxeTF4RXkzRGFVNy1ZbzVfQmJpUjlBb0ZYX2FnVkR1SnRlSUswUVNrZw?oc=5"
   },
   {
    "title": "18년 나눔..현대제철 마중물주부봉사단, 충남도지사 표창",
@@ -527,14 +535,6 @@
    "date": "12.12 08:56",
    "ts": "2026-12-12T08:56:24+09:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYdFRWQ1RIZjJ3c2JKZUktLWRDcXd3TFcwME9wZU5rcUtkUEQyeVlmS211bmZmZEVGQjQwVEZ5aW5tZmtJcld5QUJpNmFqM04xcXlVNU5lNThPQl9CR3lVZUw2QWxvNHBf?oc=5"
-  },
-  {
-   "title": "현대차, 33년 만에 아르헨티나 판매사업 경영권 확보…남미 공략 강화",
-   "source": "KPI뉴스",
-   "tag": "현대차",
-   "date": "12.12 08:47",
-   "ts": "2026-12-12T08:47:22+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85Ry1EcFE0MGloTXhFSUdna3pqZ1NQbnAxRFlScFA1STlDc1BvZmZRZkVWUVE2LVZIUXpjN3ZmWWlOdDY3dWFIdzlIaEVwMThlOFZj0gFTQVVfeXFMTzlHLURwUTQwaWhNeEVJR2drempnU1BucDFEWVJwUDVJOUNzUG9mZlFmRVZRUTYtVkhRemM3dmZZaU50Njd1YUh3OUhoRXAxOGU4VmM?oc=5"
   },
   {
    "title": "현대차의 아르헨티나 법인 과반 지분 인수와 33년 만의 직접 경영 전환",
@@ -671,6 +671,14 @@
    "date": "12.12 05:05",
    "ts": "2026-12-12T05:05:31+09:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wbm52ZC1rMkVBRkNNVUpPbHZxMkF0WXZBUUd5OFYweXFKbXZ5dzN2ZHNHRTk2NUUzWDlDTGtKSzhoR3otN3A5bW1hNmJvTlktSi1VMXljUFNqazhJSTdaUTNQZ3lKTVZv0gFsQVVfeXFMT0hKZzViRmI5Uk43R3pPTGpVeTZOaXh1OHNhbkl6TW81Y1QyRWFRdXBUczVibmZCVFVrTkl0dVNheHUwTlp4NE9YT09BcDJBVXdQTDU1aHNYVWZUTHdvY01adll4Vk1icGktSU1L?oc=5"
+  },
+  {
+   "title": "“부품사 AI·SDV 전환 지원”..현대차그룹, 2030년까지 8조5천억원 상생 협력",
+   "source": "데일리카",
+   "tag": "그룹",
+   "date": "12.12 04:34",
+   "ts": "2026-12-12T04:34:11+09:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pQnN3QVgyTUpVYm9mVHozR2c2TzI5WnhhdHRYZmR4ZzlNQXVGUlUtZUlDUVV1SHVobmhmZjc0aGlwaVhPV0FBcmVRdkswS1pLX0JVdWxSUWIwRm0zcnJ0YUI0RXlFRWFCVU1ta2ljZWoyRFhhdXc?oc=5"
   },
   {
    "title": "레기아 바르샤바 vs 포곤 슈체친 중계 – 에크스트라클라사 실시간 무료 생중계 | All Football",
@@ -841,6 +849,14 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZE1HMVBvQ2lidmVaSDd0R3diSkNVY0RhQl9nbjVlWGtPRFlOV0dONGVfMmRBR1lCMUhPS0JDQUtHMGViaDlrNG1sYjNXSHRLN2wtNDVlOVpCeXc?oc=5"
   },
   {
+   "title": "현대차그룹, 8조5000억 투입..미래산업 위한 상생 계획",
+   "source": "시사캐스트",
+   "tag": "그룹",
+   "date": "12.11 19:08",
+   "ts": "2026-12-11T19:08:24+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETzBxN3hBWThla1FPTU9TemVaMVlJV1luQmFsNV9kdzEtclRSRl8zYVJkRFA1TFVwTURyMDZfSTl3UEpZVjBYanlVTU5Kc3NjX1V4OERkZGdpcnJSZkZINmZJM19rd0dV?oc=5"
+  },
+  {
    "title": "[相生플랫폼] 현대차그룹, 2030년까지 협력사에 8.5조 지원…미래차 전환 돕는다",
    "source": "서울STV뉴스",
    "tag": "그룹",
@@ -865,14 +881,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EYy0zM3VSWW9mVURqTnE1eUo5Zm5OUjZyMlliNjNVRDJXRmhwaUc5WnpCRzlrVEtaQ2NKSF81ZmstU3M2VVJQWEE4eWpTYnZXOEJxSGZqSDhkRW9oSWFkUEZmVmk?oc=5"
   },
   {
-   "title": "[WIKI 현장] 현대제철, 혹한·지진·화재 견디는 고성능 H형강 국산화…日·유럽에 도전장",
-   "source": "위키리크스한국",
-   "tag": "제철",
-   "date": "12.11 18:48",
-   "ts": "2026-12-11T18:48:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYQ1NMM2l6MG9SUlJpNDljdnZPUklLc19PLTlqelFGNVRnTVFoa3E2SWJYaU9yam13dkNXMlpQREFSX0RZbzBoRUw4bjlHbC1FeHlUam5RRnI2cWZEdkhqQmQzM3VwbmRyTFRxcWU3Z3o?oc=5"
-  },
-  {
    "title": "현대차그룹, 협력사에 8.5조 푼다…미래차 전환 총력",
    "source": "서울경제TV",
    "tag": "그룹",
@@ -895,6 +903,14 @@
    "date": "12.11 18:36",
    "ts": "2026-12-11T18:36:06+09:00",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MYnhpRkRFWWNNTkRseTRYXzFZcFR1X1JtZHpYM3BlTmdPNV9BNTNoNG8yYkIydEFaRUVYSGJLZGZCNW5lSTRDcGs1YWU4VXVGbktjUkRvc1h1ZklueGZ0RnRtUGdSZFdQQ3JFa1d4VFFNaDVD?oc=5"
+  },
+  {
+   "title": "NHN커머스까지 번진 침해사고…계좌·카드번호는 미유출",
+   "source": "Daum",
+   "tag": "",
+   "date": "12.11 18:35",
+   "ts": "2026-12-11T18:35:51+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IVlFjMTMtOUNuTVZ3dHYwaXlRbFpMcnhVOWo3WVhrSE1lZmt1SEZfZVhEdW9jRVlSaVVxZ2lidE9ZVHZWNmFfZTlCWQ?oc=5"
   },
   {
    "title": "현대차 울산공장 관리자 의식불명…끼임 사고 당시 상황보니",
@@ -935,6 +951,14 @@
    "date": "12.11 18:16",
    "ts": "2026-12-11T18:16:13+09:00",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGenltb3BSNTN1UDhSZ0M5VWhDT0ZCdVRtV3BDWS01RDc4Y094N2k0MWNwU2RtSW5FaC12alQ3a1gxelZuNEpQVTRLdWMyNVg1TVBqT19ZNVZQWDB2VXF2Ukkta2pTR2pCT2ZKQkpB?oc=5"
+  },
+  {
+   "title": "현대차그룹, 2030년까지 8.5조 규모 상생협력 프로그램 가동",
+   "source": "소비자가 만드는 신문",
+   "tag": "그룹",
+   "date": "12.11 17:59",
+   "ts": "2026-12-11T17:59:34+09:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6eUFOeUEwYy00dnV2U3YxZm5wYWtnX1NEY0tVS0pBSWVwdVpEOExMQXF5T3ZDdy05eDRxZkUydU1sWE9naWk2NGZSdk1BbDZYbE9ZWW5tVWdxdDIzLXpndlJVUnVwRlhKUEhJdUswWDZiMWc?oc=5"
   },
   {
    "title": "한국앤컴퍼니그룹, 이동 취약계층 6가정에 기아 EV5 기증",
@@ -1017,6 +1041,22 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4yT2pkMS0zLU5jRVpzRENBNzFUNlg4cjExcU43WFZnU0FFeFZpbHlVOFZvT01ITmYyY0pCeGg0T2NvdlVieVRqWU5TLWRaTFB2c3hsWENVSHpYOGYxNF9qMWk4anBLTndOdHhSTWtxTXlPUdIBdEFVX3lxTFBHTEFZX2xyX0ZUdUVXMW1IRzduM3hZMFJ3Z2FndDUxZ2FjZzZ2SVQ3dlc4SjEwMkpLTm9SSlFtYVpTZFZfYWxaU0lpYVpwMEtYbUY1TVRQVFd0RlROM2ZrSzNnbmJZWktWWXdOT3NSbDMyRHFh?oc=5"
   },
   {
+   "title": "아니, 네일은 아트이기 전에 KIA의 빛인가요…땅 파도 1원 한장 안 나오는데 2.7억원 커트라니, 외인버전 원태인",
+   "source": "마이데일리",
+   "tag": "",
+   "date": "12.11 17:30",
+   "ts": "2026-12-11T17:30:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvYmdzQ251dFNsdGQ1TUNpd1Q5UUN6U3FWUnR0cDBSTkQ1VVBBWmhrMHp2RUNsaEdTaldJZy1sT25DZHljQ1VCZUhnNm10cXIxLVJfUUxMT1d2T3N4VlFrMA?oc=5"
+  },
+  {
+   "title": "현대건설, 잠실 장미 재건축 수주전 나선다…임직원 100명 현장 출동",
+   "source": "1코노미뉴스",
+   "tag": "건설",
+   "date": "12.11 17:29",
+   "ts": "2026-12-11T17:29:55+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KRXBGX20yd18wcTd5NkpwMnd2WXBKMTBrc3ZJTnRLRjJ0QldYR1hVd29FZC0tdElHYVJXNmY2eVduZXFkRVdKY1dJXzZUS0ExQk9FYWRqRVlBczl2bzNrbVdtUGU2QTN5aDJicjdYWVM?oc=5"
+  },
+  {
    "title": "[현장] “명한다, 홍대로 집결하라” ‘코드기아스’ 20주년 팝업에 ‘팬심’ 들썩!",
    "source": "경향게임스",
    "tag": "기아",
@@ -1049,14 +1089,6 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWdDI3X2NtbG1SUWkyMnFyZ2IyY2NMU3lVWHNLck9FM1hzMFdESTBZS3FxSW9IX29welpaWi1VNzhnTVdpYmUyeXd0UGptQk1xZ3VnbUFaUkNYUU02LWdPUFJtV2xzTFVy?oc=5"
   },
   {
-   "title": "[포토] 현대차·기아, ‘2026 코리아 테크 페스티벌’ 참가",
-   "source": "이뉴스투데이",
-   "tag": "현대차",
-   "date": "12.11 17:14",
-   "ts": "2026-12-11T17:14:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQREZpT2dFTDUtb1BXWV9jSENWTEcxM0FrdlNDTGxRczJPZWtGa2p1emFSNENyNUNQdHB4T2ZkNFdYX0JiOWhqXzJmNUI2cEZneWNEMjRYdGlrT3A2M1BBQ3d3SEdkMzljejc0WkhlYU3SAXRBVV95cUxQaHh3WEZONmpMamVMemlTSkpNOGpTMGRkS0ViRV9LV0JBMlphNEZRU09YZFpSeEZScGhGZk5HVmhUNXhwZGhOWFRqRkxPeTRPTDJyTkNHUTNuazRaZmFzSDVCMExoMENvVkZneVpYOGstYkFEUg?oc=5"
-  },
-  {
    "title": "금감원, '애널 차명거래·불법대출' 현대차證에 기관주의·과태료",
    "source": "연합인포맥스",
    "tag": "현대차",
@@ -1073,6 +1105,14 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WNnAwVkRHM0htNHMxMlRTWE5udlpQOXQ3VUU1aGtVTjMwMHpnNXBVTExJdGFVN0dydDNPYnNfMTBFb2o3WG9CRGRDaHdwZmtmaTVpbWpyZnFyUGRYbFhYOGNPSEhzbWQtVm45bA?oc=5"
   },
   {
+   "title": "현대차그룹, 2030년까지 8조 5,000억원 투입…협력사 미래차 전환·상생금융 확대",
+   "source": "일요주간",
+   "tag": "그룹",
+   "date": "12.11 17:01",
+   "ts": "2026-12-11T17:01:28+09:00",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yOVJIbVN5RUVyeEk4WjcxZllSRXBReWxKbXJGMUtxZ0RJaXlTSWF1UkVkT2NmX3dfUnlCSGtzTDdwWG1zNkFkSEZuUXJfZGxWZkk2ZHAwOF9lcUlyd21ZcllvLU1iQ0FLU1NJZy1PSTh4am5qcHQwUNIBckFVX3lxTE92T1RuRE5tN2VBWE5yMTN4cWZNbXktTUFoZF9XcW00c01Sc1FEM25rX1RBMHdKRkF4RWVLV3JSaHlsT29TRVMtZ0dpcnM4X3BRRUJ0TW5oUm1JTjlzWHdXclgtajRyaXhIV3A3Y0pXNTJXUQ?oc=5"
+  },
+  {
    "title": "[초점] 현대차그룹, 8조5000억원 상생협력…미래차 산업 생태계 전환 가속",
    "source": "에너지데일리",
    "tag": "그룹",
@@ -1087,14 +1127,6 @@
    "date": "12.11 17:00",
    "ts": "2026-12-11T17:00:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lYWZ2b3Q1QWtBQXpXN2tyZUQ0MTlvN2p6TVBRWFd5ZmZRMXpMRU15YXVFaGk1dlZrLTVLQkdzaXQ1MEJlWEg3NHp0VnYtNUJzRnFiVA?oc=5"
-  },
-  {
-   "title": "현대차그룹, ‘8조5천억 상생 드라이브’…미래차·AI 전환에 협력사 총결집",
-   "source": "뉴스로드",
-   "tag": "그룹",
-   "date": "12.11 16:55",
-   "ts": "2026-12-11T16:55:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZenlVQUJ1X0RxeTRrZ1N5ZnhfX2RXVzNwcVQtaENQMHRtZ2dVVmwyaVRqRlFIdnpUbzJSMHl1RUY0UlRYenFtQVdfUDZKcHhQQ3BoZ2dGclA4OE1iWmJ6NWVGZHlBeVo4Tk5r0gFvQVVfeXFMTUktVEt5b3pmOUJ1X1RCUFB1Q2VMVFNfRWcwMmhKdnJKRjdqY2pyaDdSR0FlRUVOY3JzalR0aFY0WVJXX2lYZW9YM1hPcUhNTC0xSi1HdHpiYktzZXJxbHhxZ0dwNVh5dzNSQmRrMVdn?oc=5"
   },
   {
    "title": "현대차·정부, 협력사 미래차 전환에 8.5조원 공동 추진",
@@ -1135,6 +1167,14 @@
    "date": "12.11 16:32",
    "ts": "2026-12-11T16:32:58+09:00",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ueEtURHIxVkxSZWNZNm1mUF9yMGtsR0dLSGtzd2w1T1Y3TTk5UnhzQzhnM01fcUFpT21SbGZrUmtQVU85MWhBblBDYnhxYmZLLXFIa0Z3?oc=5"
+  },
+  {
+   "title": "정부·현대차그룹, 8조5000억원 규모 상생협력 추진…협력사 미래차 전환 지원",
+   "source": "중소벤처기업신문",
+   "tag": "그룹",
+   "date": "12.11 16:32",
+   "ts": "2026-12-11T16:32:53+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5UWUxeHIzZXJaWmlEdnFEbGtRb1JPa3M1RU1JeVNtVjFHQ0dWWFZNR2JtY3ZoRXE3UXlyMVp3S0NXS2tNVUlKZmFXaXdGRlUwSTRlWjBEQWRaanpINzZOclNFSjJZWnM?oc=5"
   },
   {
    "title": "[단독] 현대차 울산4공장 생산설비 협착 사고…작업자 의식불명",
@@ -1185,14 +1225,6 @@
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBvbkp5bkk2eHdGN192elZvMHB6dTVaeUhPeVk0QVBOZGVZcFFqZ29YTzhMS1luREtPVExrX003MENLY2JkT0hjRkxn?oc=5"
   },
   {
-   "title": "인사말 하는 최준영 현대차그룹 정책개발담당 사장",
-   "source": "연합뉴스",
-   "tag": "그룹",
-   "date": "12.11 16:05",
-   "ts": "2026-12-11T16:05:54+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYVcwSnVVZm1VRjU0bFJzbWpoWHRJeFRIOUtCTHREM2x3WkppMGQ4bnBGdlVpX0pIYVZGZnZZT2hBU0dNOGlteG9UYnpZRjlBTWg1am9QYVQzUzDSAWBBVV95cUxNbWRkOC13MDJxekEwQl85dDVFdWFDaXBUQVFHWlBEMk1PYzhtbmRlUGlHUmFXT0gyUkNuOVVKQ3IteFl2V2QzMXBUUzVZN2l5cGJTWlpqTldmVWFIaVpZemc?oc=5"
-  },
-  {
    "title": "정부, 현대차그룹과 8.5조 원 규모 상생협력 추진",
    "source": "YTN 사이언스",
    "tag": "그룹",
@@ -1233,14 +1265,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LNnlfZkd3clRKRlo3ekZRdHB0ZmNwYTVIeWFUamlLREE1QktfVUZPN1p4bngyOE04SDFRdHZCVE51R01yRzRaMHUyU3FUY0xtRWdzWkFUbHU2aFR2bFpCVW1B?oc=5"
   },
   {
-   "title": "현대차, 1·2차 협력사에 무상교육…‘미래차 인력’ 48만명 목표",
-   "source": "한겨레",
-   "tag": "현대차",
-   "date": "12.11 15:54",
-   "ts": "2026-12-11T15:54:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1maEkyWHQ3MXBUWVNaNXJPdTVBR2hzdmtBLVBTU3FLWmg2dE9ab3U1TkhsNVJRRGlvNVROVjNXaEl0RC1qd0RBN21iVzE5cUVYUHpnc0FkczliYjl0OFNCNTdR?oc=5"
-  },
-  {
    "title": "현대차그룹, ‘K-DEX 2026'서 기아 ‘타스만’ 부터 현대위아·현대로템 첨단 무기체계 전시",
    "source": "리버티코리아포스트",
    "tag": "그룹",
@@ -1257,20 +1281,12 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMTDd5alJrbW9kZ3dDUnBqSlhQdDZDS21kNTVMV1hubzhZSURNOE9PdTJDS1c2WS1Ha1BhUndENC1GcEZ4RXZXMW5TM0tVN0FzYkM5NkxzVFdremlJYy1HSw?oc=5"
   },
   {
-   "title": "현대차그룹, 2030년까지 8조5000억원 상생 지원…부품사 미래차 전환 돕는다",
-   "source": "이투데이",
-   "tag": "그룹",
-   "date": "12.11 15:49",
-   "ts": "2026-12-11T15:49:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XLTNHeUR3U1p2Zld0dkFMRlN1blNibm42NUNhOTQ5TlEydmF1N3hoc3NDYzRBaHN0cWxSbE1XMGtIbGlZUzBhVklIbmY2aHZmbzdyWg?oc=5"
-  },
-  {
-   "title": "정부·현대차그룹, 8조 5000억원 규모로 미래차 전환 지원",
-   "source": "헬로티",
-   "tag": "그룹",
-   "date": "12.11 15:43",
-   "ts": "2026-12-11T15:43:56+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzTmgzXzAyNEFzS0V5RFRVUk0yd2lnelpwVDlxVk50M3dEeGdLTFREeldSUGotZUcyYjRqdEN2VGIzSWJFNjhETWJ1QlVfSUhicGZxXzJxcGJQbjlDa0s0?oc=5"
+   "title": "현대건설, 2兆 파푸아 LNG 본계약 가시화…첫 액화설비 원청 따낼까",
+   "source": "블로터",
+   "tag": "건설",
+   "date": "12.11 15:34",
+   "ts": "2026-12-11T15:34:41+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9abzl3Nlh3VTB3REV2WnpfZnYteWdnTHFFeUV3NThsbmI3b1d2cmpiNlF4Z2xxWmhUbENVMk9meGFCMUQ1c2JGRXRjMjFPM004QVlDUDhRZzlPbV9hbkdtZXM3RVg2V1FH0gFsQVVfeXFMTnZBZWpxV3JpNi1nY0FicVJKb2FCd0YwSmdUWFF4Mk00WTR1QzZVSkJGaUJBSG9OVllJQjVZT2FsYktLUmRuVEtYWUs2VjVBcFpJUWMtajdqT1MyTnAzajNGMHpNX0h4OHBJTnV2?oc=5"
   },
   {
    "title": "정부·현대차, 8조 5000억 원 규모 '미래차 전환·협력사 상생' 추진",
@@ -1361,14 +1377,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZWGs3QkFLbmh5a2JXQ2RCRmhkS1pfdmFlLTlQQ2hZT3ZiV2tJTzBRbG1NbC1ILTBvRWhrYk1SdXVrd2E2WFQ1TUo0dkpCMjNIVXZZd3ZBbHEwSXRYb2RwLTRmZERRa205YlE?oc=5"
   },
   {
-   "title": "현대차그룹, 자동차 산업 강화 위해 8조5천억원 지원",
-   "source": "탑라이더",
-   "tag": "그룹",
-   "date": "12.11 14:53",
-   "ts": "2026-12-11T14:53:40+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14ZUoyVHFuMEtLS1JGUkJNSE5vMVJkTFdSMVIzUzhhUkZSd19YUlFuX3VTc2Y4NVVGakJDNnZWc0ZsTHgyMWFKVzNmS25RMHBaUDZmZkY1MjQxLVNLdUNfS0JFcks?oc=5"
-  },
-  {
    "title": "[CEO리더십] 6. 이한우 현대건설 대표",
    "source": "팍스경제TV",
    "tag": "건설",
@@ -1415,14 +1423,6 @@
    "date": "12.11 14:37",
    "ts": "2026-12-11T14:37:56+09:00",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXNS1iaTFadW9tUlYxTzBVQ2pONUV6NzgtMnhUZUJ0LTl2QXpzTHRqdUo5aDV4MjN6Z2hmWmh1Um53WWlDODEzTGxXMjR0eGotUWNGRktHLVhJTXk2SDFkbDRWdGR5eUhCQ0FKTFpXaw?oc=5"
-  },
-  {
-   "title": "“미래차 전환 돕는다”…현대차그룹, 2030년까지 협력사에 8.5조 지원",
-   "source": "이지경제",
-   "tag": "그룹",
-   "date": "12.11 14:37",
-   "ts": "2026-12-11T14:37:27+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBidmQzd2d0d2xUTWN2cG80X1FzdU80OEw1WmlaY1dsWUl1TG41QlU2MlJwYmE2cktvQmpXYkM4LUh6Q25FYjJyd204eFBWdzFKcGctTnZQNGZxaENXWFRQVDJHRHVJeGZPR2NWQjlB?oc=5"
   },
   {
    "title": "현대위아, CDP 기후변화 대응평가 3년 연속 ‘A등급’ 획득",
@@ -1479,6 +1479,14 @@
    "date": "12.11 14:28",
    "ts": "2026-12-11T14:28:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNanhhc0FDcGN6YkpBakg1Ny1zT0hVdy1FNUgxMVpyM2hGRUJpaHYyTzdVRUxVSGtIU3g2Q25UUzV0ai1mWjZFd1ZxN19rNkV0aWtNRnNoTHZHZ3FxMWpiaUc3Mi1jR01EZTdqaTN3VjhCd0NZT0JSZGw2dWNVaUk4djdlcF9sZjRsWnF5R2hYSXA0QUpCUTI2ddIBrAFBVV95cUxQcXNpd040T1JfUFpmUkl2UC0wcEVYdnRWWHB6bWlNaUR4Vk1OTURZTU5adzBkSFVnXy1UNkZtUllZaFdGRFFwdUxxQ013am42bjV4Q2ppMUlOdE14TkNSc1RnZ25EYUZVSlA4dEUxMmNlUGlVdGFvRFRxd2l4UVNlUnZVZi10UnpwNk1hakRmUng0c0hWUmcxYzFXeHRqX1pyUHhSb0JwN01DT0RU?oc=5"
+  },
+  {
+   "title": "현대건설, 잠실 장미아파트 재건축 수주전 시동…입찰공고 맞춰 총력전",
+   "source": "글로벌이코노믹",
+   "tag": "건설",
+   "date": "12.11 14:20",
+   "ts": "2026-12-11T14:20:43+09:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzJqRUNoNkNhV2wxWGZLRjdXbFNoU3g0V2tXNktOd2xSeXRNbU8xSjVMOU8yUEdOck5Lc0lqY3RRbjhFX3pGNnRBa1I2SlRPT1JCY2YwLWVEOHJDcEptZlppVG9hdEVyZXFHMlpjNVh5MF9mOEtMejVFcno4X2JiYUVqbmo?oc=5"
   },
   {
    "title": "현대차그룹, 미래차 중장기 상생프로그램에 2030년까지 8.5조 지원",
@@ -1577,6 +1585,14 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PUWxIeWd1UzZHVW4xRkoydEtlWlo2T1hqYTdGTVRuRTlrOWhON3FsVHVJbzNiYllNRnBUUUhWMlRWMGU3MXFsVk5yLS1SN2tFQXp3Mnk4cC02RHJVMFZCRTl4bzg3ckVGQklrV1lR?oc=5"
   },
   {
+   "title": "현대차그룹, 2030년까지 8조 5천억 원 상생 지원…미래차 전환 협력사 돕는다",
+   "source": "교통일보",
+   "tag": "그룹",
+   "date": "12.11 13:52",
+   "ts": "2026-12-11T13:52:39+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qMGNRbmplZmhNOTNYRi0walhlLVo3b01lYnJINVZiNHNDSW9UQjZMV09oNExkTkM4QTNNdGNsN256VXVCazBCVU1xa3ZDS0VzaF9yQ0RMdEpmRjRS?oc=5"
+  },
+  {
    "title": "현대차그룹 협력사 상생에 2030년까지 8조 5000억 원",
    "source": "중소기업신문",
    "tag": "그룹",
@@ -1617,6 +1633,14 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00TndBSEpoa2Z3UGlHaEFaeHVSVjNtQk9mN05HbXRuS1B2UUtoWG9uUGVRT0xYMEpPX2ZoN1J4UUdQd0lKMmlVV2xRcDdLTTRwOXUyalRwc2UwUzRjRHNRMEdENHE5c0Ew?oc=5"
   },
   {
+   "title": "이 전기차는 수리 없이 거의 30만 킬로미터를 주행했으며, 하루 평균 320킬로미터를 달렸습니다.",
+   "source": "Vietnam.vn",
+   "tag": "",
+   "date": "12.11 13:39",
+   "ts": "2026-12-11T13:39:33+09:00",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkFab2xGeU4xd0Q0MV94QUhtRzJyUjR2dTUzNDZfVk9OaWdpNkp3aVBZT3gwLVVrSW5Kd1F6aF96enpPN0dicW5yc3luNjFZTHVLeHhWbHk3VUN1MWFjNmI2THktbW5HR3NIem81R3hVclBOOVRQUWdTV0xrTi12V1hYWVJXN3owd0dFMmttMm9VUHVx?oc=5"
+  },
+  {
    "title": "현대건설, 3조원대 잠실 장미 재건축 출사표",
    "source": "아시아투데이",
    "tag": "건설",
@@ -1655,6 +1679,14 @@
    "date": "12.11 13:12",
    "ts": "2026-12-11T13:12:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VQ0U2QkR1dlRnT1ZUdXF2YkNpdkdVVHRFV0lXOHItZ0hUZk5KNkp2TkxObEh5XzZpbHVOMExMSTAwRG0zQ2pYc1lra2Z5ZGU5SFkwcG1yajNRaGUy?oc=5"
+  },
+  {
+   "title": "현대차그룹, 2030년까지 8조5000억원 지원…부품 협력사 미래차 전환 돕는다",
+   "source": "필드뉴스",
+   "tag": "그룹",
+   "date": "12.11 13:11",
+   "ts": "2026-12-11T13:11:58+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6VlYyeGdzakVGV0VINEJHb3BZcEl3cjZqTE5Fd1NPRnIwZHQ4RjdoOVVHcWVHZGVtNS1mM3lRTTJPMkM3b2U4UmtNWkJmajhvSWVVR1FRRFloVHNfSTQyUTNoSUw3Vy1u0gFsQVVfeXFMUG9mMjJkX21IY0FfU2g3eGtJTHZ2ejdRZlVveU9KNFAxNjRFNVNoY3BubHRMeWZ2S0NUcFphS1dabkpRNTJ0SjNUUHRmeUJBTXVtOUhrNEUzUmlIeVJQTW10WHc0eC04ekRCd3V1?oc=5"
   },
   {
    "title": "현대차그룹, '미래차·AI' 공급망 체질 전환 협력사 상생에 '8조5000억 원' 투자",
@@ -1737,6 +1769,14 @@
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoNi1KdDFuck5WZ1BtNlFpbFpTcmlxempsdjJRbnlDSkNnWmpRUXUxWVk2TmU0YWF3OEhWTGlSem1LTjZJOHBxdC1xSnVDQTZBVkNJMXJVWQ?oc=5"
   },
   {
+   "title": "8.5조 푼 현대차그룹, 미래차·AI 생태계 키운다…민관 합동 ‘원팀’",
+   "source": "팝콘뉴스",
+   "tag": "그룹",
+   "date": "12.11 12:18",
+   "ts": "2026-12-11T12:18:37+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTa1BTWFJkT2QtdG50NnpndFpoaklfNFIxQXBsVlhsOE9mc2V0Y2hiN1dSZGR5OXFmTlVNM3M4YUNkQ180OFpjNS11aWt2WXQ4aVlTZ0ZzakxNckw4X21DOTVnOE40RXRWQWJ3ZTV30gFyQVVfeXFMTXp3M3RPanM4UnZBMGxQTFhXUHFWVm43WG0tczhMbWFYaWVRb3pMVnozeXBEZmFuVllVdlVDbHVXS3lIVzBjRXE0LUVqbjdDbExGSzdWU0ZkdU5fMUtjZXlTUWo2VXQ3eDJpemROSDJ4Z0p3?oc=5"
+  },
+  {
    "title": "기아, ‘디지털 광고대상’ 디지털 PR-CSR 부문 동상 수상",
    "source": "이뉴스투데이",
    "tag": "기아",
@@ -1793,6 +1833,14 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzNW5FeVI4Y0FJV0k1X2d2Z29NbWNXOFZIU0tRdVVsbmpmRmtpNVc4QlNETDhCbFQ5Q1VLT19EUDYxanYyZVVUX2RvUHFLRXpmOWZJ?oc=5"
   },
   {
+   "title": "현대건설, 잠실 장미 재건축 수주전 선점 행보…5129가구 사업 겨냥",
+   "source": "더트래커",
+   "tag": "건설",
+   "date": "12.11 11:40",
+   "ts": "2026-12-11T11:40:50+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41T3VheXlBQXBWRERrQjZpT19MSXZVSlRBem1na2VQSzJCOG94WXg2bjF4OTUtcGFZWFVoSUVQWkR0Uno5bFZPZFRDNVY2WXdhdXJyaTJ4U2U?oc=5"
+  },
+  {
    "title": "현대차그룹 \"8조5천억원 지원해 미래차 생태계 강화\"",
    "source": "코리아리포트",
    "tag": "그룹",
@@ -1833,6 +1881,14 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10T1Z5dVJEMXA2MUc1akJpd0ZJTVpmNlJBQnV6dG5SUDFoTGZiS1p1Y21MbEZ4NkNFandmSWVqYnU0NDEtR3dPZjVUS1N4Ml9nRXBROVdXNWlZekY4MVN6SzhnMTdKWS04Q181cA?oc=5"
   },
   {
+   "title": "현대차그룹, 2030년까지 8조5000억원 규모 상생협력…부품사 미래차 전환 지원",
+   "source": "인더스트리뉴스",
+   "tag": "그룹",
+   "date": "12.11 11:25",
+   "ts": "2026-12-11T11:25:55+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aWks5YmlUN2ZYdmNIWk15X1hfeTZKLWo4VEl1cVkxRjFLT3lfckhrM250M29vdFhnVjR1UE9HNjBwSkREMW9kRHpVTGtYdzNhZHNFcHpSWnpJMHhKSHFPYTlGdWFjdXFzZVltUkdJNEVWUQ?oc=5"
+  },
+  {
    "title": "현대차그룹, 미래차 전환에 8.5조 투입...\"협력사 상생 지원\"",
    "source": "뉴스락",
    "tag": "그룹",
@@ -1849,6 +1905,14 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85LURfZXhVdVBrYUtGWW9CSS02VTh5R3kzSERiYV9uZE5DbFU3b1pHczAtN3U2MnJYM3pfek5sS3hjaERINjNGRVVuSUdfajZmeEppRUFpbFVLdw?oc=5"
   },
   {
+   "title": "“잠실 장미아파트 재건축 잡는다”…현대건설, 5129가구 수주전 출사표",
+   "source": "디지털데일리",
+   "tag": "건설",
+   "date": "12.11 11:24",
+   "ts": "2026-12-11T11:24:11+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54UEFyUXoxODdqcm9OR3VHMFpkWFl0ZW5XT2dEYVdLdEFiYWNLMDJ4bUZBalhLQjJVWWpQc3ZOWEFFVjFhZ2gwOEpHYlB5RmczQlVUYU9id0tYM2kyVzBVUkd3Nko?oc=5"
+  },
+  {
    "title": "합덕호남향우회·현대제철호남향우회, 당진 어르신에 김장김치 300포기",
    "source": "당진신문",
    "tag": "제철",
@@ -1863,14 +1927,6 @@
    "date": "12.11 11:12",
    "ts": "2026-12-11T11:12:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MNnFJMUJhc2RpNEllY2s5TnBQNFlZSEY1OHRrUm5aS3d5YUZtcjU2OGM4Vl9VTDR1MlB6b0ctNVhHdFFnVmpOajlPa2ozVHJpUWdwOWE4VzVQOTNsQWN5aHEyc2lheVlZRVgya1czeFU?oc=5"
-  },
-  {
-   "title": "현대자동차 넥쏘, 1회 충전 최장거리 주행 기네스 세계기록 달성 | HMG TV | 현대자동차그룹",
-   "source": "Hyundai Motor Group",
-   "tag": "현대차",
-   "date": "12.11 11:11",
-   "ts": "2026-12-11T11:11:32+09:00",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1JHQ0s0QkVpc3RKX0lPR1pUQXVBeVN3a3Q5SFJBQS1RZk5VT1gwdVhJOURlWHBzZFhwZHcwSnZEcVVZbm15N29VNk9pUm5VVF90VE5sZGFTVTdjM3Z1WFlfcHhVcFo4NjhGak5nRm1rYm1iZ0p4dkcxSGl1Q1hVZUd5ZHhaOC1WbkU2VnhCUE5SRGp3ZDBlQW1hZzM?oc=5"
   },
   {
    "title": "현대차그룹, 협력사 미래차 전환에 8.5조 지원 … 납품대금 최대 15일 앞당겨",
@@ -1897,44 +1953,12 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xY2M5ajVFa1NsMFdKNEoxVGpIckxTNWdDWk40cTZ6MXozQjdBdWR5SDZTSnV5c2hlcnN3bTRTa3p0UlBUMW4waG5KRElGWTJzWWVnWG9tU1dGLVVjYkl4UzdMNmU3MGxQNDRkMWVlSWpybUxM?oc=5"
   },
   {
-   "title": "현대차그룹, 2030년까지 8조5000억 상생 프로그램…\"협력사 미래차·AI 전환 지원\"",
-   "source": "뉴스핌",
-   "tag": "그룹",
-   "date": "12.11 11:02",
-   "ts": "2026-12-11T11:02:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZHp1Z083akNQZHZSdmNnZ0FYT043TmJ3Nk1UdFI5WmgzOUJpbG5fdGVTMUVnbE9kc3V3SjNiS0ZDTTBrX3JyQjNONTF3UE1RYnZreGI4X3p0MHN2?oc=5"
-  },
-  {
    "title": "현대자동차그룹, 2026 코리아 테크 페스티벌 참가 | HMG TV | 현대자동차그룹",
    "source": "Hyundai Motor Group",
    "tag": "그룹",
    "date": "12.11 11:00",
    "ts": "2026-12-11T11:00:37+09:00",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2QyT0FfQ2VFbkdnajZ2cC1HNlZNaU5FampOeTdOMTZsbl9zMDR3a0J1M01xemNXU2RMc2w3cktIdm1Kcno0b1BGNXB6bmxaT0JaSWd5T1VJNlpNdklZRXdSc1hLRjdRNjlQWGJSakpwOEJUZ1ItRXM4dFAtVnhrb3gxSjFicVp3SDhldw?oc=5"
-  },
-  {
-   "title": "협력사 상생 약속 지킨 정의선…현대차그룹, 2030년까지 8.5조 투입",
-   "source": "아시아투데이",
-   "tag": "그룹",
-   "date": "12.11 11:00",
-   "ts": "2026-12-11T11:00:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oSVBYcGFmSVZXaWFwazFCWnFzV0dnelBqRVZxZURlajZyUTlReDB4RGEwRS1zNFFuZU5TRlBsY3NEdFoxclZ2OTFwXzhsak42WEpPXzZuYzgyN24yQ0pCSUt3akswQUhQNVdSNU1n?oc=5"
-  },
-  {
-   "title": "정부, 현대차와 전기차·로봇 경쟁력 끌어올린다…5년간 8.5조 '상생협력'",
-   "source": "뉴스핌",
-   "tag": "현대차",
-   "date": "12.11 11:00",
-   "ts": "2026-12-11T11:00:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yc2ViTk5sZlpGNlZSVlhwSWxaMk1HOEc2R1RRU3VFc0ZpVVZ4S3QzdzFNbm1xSnhabUN5cEdUekM0cEFKcWJDUW80SW85dEdPbUU1QVJqeDdPendz?oc=5"
-  },
-  {
-   "title": "'전기차 세액공제' 화답한 현대차…\"상생협력 8.5조 투입\"",
-   "source": "뉴시스",
-   "tag": "현대차",
-   "date": "12.11 11:00",
-   "ts": "2026-12-11T11:00:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZnBLRy1sbzdhc3lqRW9ha0p1a215NzlwczNIeWV6NlczOVJSeXF5QXY4OHg0UFp3ckVMTXFCUHByS0tCOXpmVGUzYjFkSEw3WHcwaVl4R0l5VVI3S3UyS9IBeEFVX3lxTE0tXzR0QkJISGFxaXA0SDVpUW1hYTFtRWI2ZW1qR1dnUjVPYW1hYjNIRXpPb2tzY0NuX1ZOVDdUTkQ4SURzcnM1dGtXVmFWaUljbk8yYjRnT0MxZkxlYnhFVmQxWWMyRTVDb3VnQjBOT21wbTEzdXZjTQ?oc=5"
   },
   {
    "title": "현대차그룹, 2030년까지 협력사에 8.5조 지원…국내 미래車 경쟁력 강화",
@@ -1945,6 +1969,22 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZjJHVGxLT3FjaGhoOWxMTk1yV2wwa3E3WFRCTlRPNTR2RVFUWGtyZ0dFLWNGNmYtbUZRSXdNWURwdGJ5eVlRc0d2Z3luOVJucmxZQnEweVJzZzNUeHRnVV9UQW8?oc=5"
   },
   {
+   "title": "'전기차 세액공제' 화답한 현대차…\"상생협력 8.5조 투입\"",
+   "source": "뉴시스",
+   "tag": "현대차",
+   "date": "12.11 11:00",
+   "ts": "2026-12-11T11:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yZnBLRy1sbzdhc3lqRW9ha0p1a215NzlwczNIeWV6NlczOVJSeXF5QXY4OHg0UFp3ckVMTXFCUHByS0tCOXpmVGUzYjFkSEw3WHcwaVl4R0l5VVI3S3UyS9IBeEFVX3lxTE0tXzR0QkJISGFxaXA0SDVpUW1hYTFtRWI2ZW1qR1dnUjVPYW1hYjNIRXpPb2tzY0NuX1ZOVDdUTkQ4SURzcnM1dGtXVmFWaUljbk8yYjRnT0MxZkxlYnhFVmQxWWMyRTVDb3VnQjBOT21wbTEzdXZjTQ?oc=5"
+  },
+  {
+   "title": "정부, 현대차와 전기차·로봇 경쟁력 끌어올린다…5년간 8.5조 '상생협력'",
+   "source": "뉴스핌",
+   "tag": "현대차",
+   "date": "12.11 11:00",
+   "ts": "2026-12-11T11:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yc2ViTk5sZlpGNlZSVlhwSWxaMk1HOEc2R1RRU3VFc0ZpVVZ4S3QzdzFNbm1xSnhabUN5cEdUekM0cEFKcWJDUW80SW85dEdPbUU1QVJqeDdPendz?oc=5"
+  },
+  {
    "title": "현대차그룹, 정부와 함께 협력사 '8조5000억' 지원…\"AI·SDV 전환 뒷받침\"",
    "source": "뉴시스",
    "tag": "그룹",
@@ -1953,12 +1993,28 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbGY1dVVBdGZJblcwYlZpUmc3UTZpY3VWa2lSY1FiSXBGMEJMeFV6R2drOVE3NDBudWtISTQ2clpUM1RrT0oyOHJubUx5SHR2bkZUZzM1V2ozMTVMN3Nta9IBeEFVX3lxTE9XLVVuTjVTTlVyQ2lwMHJjd0ZPRUE4VWRmM255MDNJdElKcHU1dFhsd0NUNTl3cGxUbGhGYzNuWTR3UnFQWjVBbTJtNk1zQlRjUnBWdFFoSU1LZUxwajJZLVF6TDNMSGNlNjBuOVVUdWUzcXZSdi1PWg?oc=5"
   },
   {
+   "title": "현대위아, 창립 50주년 힐링 음악회 개최 | HMG TV | 현대자동차그룹",
+   "source": "Hyundai Motor Group",
+   "tag": "위아",
+   "date": "12.11 10:56",
+   "ts": "2026-12-11T10:56:11+09:00",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLUl2Q3dNSldrR0hUZmc5YktCZWVhcVBkdFBFcmtJZzJXb21raDVBYVY1ZC0tWjRHNWJUaWtENGVxYmJEcDlsejFrck4zTExva2lNazVzOTA4Q1RVZTJ6MXVKb3BJYjY0WFRxQmlCb0VfLVlxdnY1RURDcGFPOTlBck52VklDMnBaLTk3Rg?oc=5"
+  },
+  {
    "title": "현대차그룹, 협력사 美 관세 보전 올해도 검토",
    "source": "한국금융신문",
    "tag": "그룹",
    "date": "12.11 10:56",
    "ts": "2026-12-11T10:56:06+09:00",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hMDFuUW55T1FjWEtQdmVzVWgwX2JOU1pXdkt6WmVnQ2hDdmVuTG5rUmEtclNYU28xNjdQZkZNNDFxQlhKR3BUZ2xYUktMNlJ6Q0JSeXdFN3BzTHpsYTdSMU96TlFnZDVOT1FpOEhCTjFyTGdpQmVyTkI1QQ?oc=5"
+  },
+  {
+   "title": "현대자동차그룹, K-DEX 2026 방산전시회 참가 | HMG TV | 현대자동차그룹",
+   "source": "Hyundai Motor Group",
+   "tag": "그룹",
+   "date": "12.11 10:50",
+   "ts": "2026-12-11T10:50:52+09:00",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT0JpNHdNQy11Sk1ka2FzaTJ6SlpmUE5ZdkFWNUJ3eFIweVd3WmUwblh5bDRsQVllZWxSQm5HNG9nRHFnOWlRNjNTUDg4eTI3N3Q1OFIwdmpTd2JYUDBxTmF3NnZ0OEFXRjhvSGVzaGFBMTdjd3djcVNVREdpbFEzcXJic1FOTzlsT1dsSjd4OVY5bVU?oc=5"
   },
   {
    "title": "현대모비스, 로보틱스 융합기술 공개 예정 | HMG TV | 현대자동차그룹",
@@ -2007,6 +2063,14 @@
    "date": "12.11 10:15",
    "ts": "2026-12-11T10:15:44+09:00",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZQnpSSXpkRFZvdUJTNUdidGIxMnZXZlU0TFpQcHFlVkNPVmhKSjdFZmR1NjJwTnI0S3ZhSHM2VlliUzk0UEZ4NkpKcGlFazl4aU11dTI0MzBaenpHVTZ6T3BtRm5ESkNicTh5ZHV0QWt0NFXSAXdBVV95cUxNYVJlaEVDc193aHRLMDk1dU85Zy1EZGZEUm9zYVpHbHdyclJMZ0RBZjc2dVlYUll5Y1dJd2dfZVZmZlotWW1pYkhra19JZElDVUw3d1lYYTFRc0pzemlXV0VwQUotNktPWW43azlhZmxnM0IzVG50WQ?oc=5"
+  },
+  {
+   "title": "경상남도 창원·진주 복지시설에 현대위아, 8대 드림카 기증",
+   "source": "스페셜타임스",
+   "tag": "위아",
+   "date": "12.11 10:11",
+   "ts": "2026-12-11T10:11:34+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54dHBYbFl0NkoteWtVYkRUVjVKQnFVY1ZRcUNhNzFqT0J4M216TmctNm9sLVNESDJrVHB6MVlvTHpoUkZsWGZOWnpLWWEwZjlkU09vS1dDLUw4cG1XeTZWOVc2ZFhxaG80QTgzS2Ezb1F4dw?oc=5"
   },
   {
    "title": "[종목분석 ] \"현대모비스, 목표가 68만원 정조준\"",
@@ -2111,78 +2175,6 @@
    "date": "12.11 08:57",
    "ts": "2026-12-11T08:57:47+09:00",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zWnQzcGtpX1VEUk44M3NHb2QwbF9scFM4NXdkOTRNc0UwTkxNWGw0Q1hyaFFZcHlqQk1aZUtjTndidFFxOFQ2R1dvaHFuejJWQWw4dHh6REdzbVJKamlMODlMb2k5R3lSQ3VHMzZDUQ?oc=5"
-  },
-  {
-   "title": "한국금융지주, 4분기 실적도 부담…목표가↓-현대차",
-   "source": "머니투데이",
-   "tag": "현대차",
-   "date": "12.11 08:38",
-   "ts": "2026-12-11T08:38:13+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93M3Mzc0J5dC1PVERVWDJpa0dUU3dWX0lPX19rQUd0b1NFaDR1dzQ3NjRWN3BXS2dQWWlWU1AzX0lOblNHdVh3Z0F5bWRIc0dKRzJuRlh4dHFZcnVRdkVScmxHQW5jWGF40gFuQVVfeXFMTzBZYXFmeFloVTRiU1FTcmF4N1JnZ1U5d3NFTXBJY0RENk93MzJiOV9Fb2htbTdwd0pQVVNNeHFVZWcwRENPN1RSRTZyNk9BdHhuMWt2Ry1xeHdTeFVSN29YTGZXU0ptSXU0a1pCT0E?oc=5"
-  },
-  {
-   "title": "[현장 인터뷰] '돌아온 해결사' 현대건설 정지윤 \"한 선수 빠졌다고 팀이 무너져선 안 돼\"",
-   "source": "뉴스핌",
-   "tag": "건설",
-   "date": "12.11 08:25",
-   "ts": "2026-12-11T08:25:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53V1JrOUpIRjR1VGEyZG5yQmJFWDFjb1FlUm5PRW5MenlrUEltdW5ycWVzT0tSaUtzRUR5cWxneUl3RXpBWURhUVdNZUotNHRlaWl3MmlHSFNOak9p?oc=5"
-  },
-  {
-   "title": "현대모비스, 협력사 상생보증 8000억원으로…수출 보증 추가",
-   "source": "전기신문",
-   "tag": "모비스",
-   "date": "12.11 08:23",
-   "ts": "2026-12-11T08:23:36+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvWXlsQk1hTlNtdGpibXRsVVYtT0stZ2l6SzVBMjh4b1dGNHR4akxKc0l6U2RwUm9HZVJVUno4TUJBdTlOS2JyNWlOWExGeUhJcVUtVE85YVZsbFdrcmNmUzhSLXBzc1lNWktJZNIBcEFVX3lxTE5RcG53Nnk1cHJtbS1pV0o5elZLUTN6a2tPVWRpenJXNzFpdTg3a1lFMk9uUk9jeFpBdFVYb2hqUGlXV2hHSGxOQUJaQ2Npb0laMHo1WWVnUjhYWmlucHlQa2VhNXItMktCOXdIbDZPblM?oc=5"
-  },
-  {
-   "title": "현대차·기아 美 판매 만족도 최하위권... 제네시스도 평균 밑돌아",
-   "source": "오토헤럴드",
-   "tag": "현대차",
-   "date": "12.11 08:16",
-   "ts": "2026-12-11T08:16:20+09:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40czJkaV9ENlNObDUyWEhFQTVGOG9Jc2xwUWxvSHNkOTREZS03ZmNpeU94am1IR3ZFcDR5YTdnOVJSdmwwbjJqNllSaVUwbzltWmtscWZMakFrbFVtUkFoalJWcUoxQkFyZ3pBOHlIR0xUUdIBckFVX3lxTE40czJkaV9ENlNObDUyWEhFQTVGOG9Jc2xwUWxvSHNkOTREZS03ZmNpeU94am1IR3ZFcDR5YTdnOVJSdmwwbjJqNllSaVUwbzltWmtscWZMakFrbFVtUkFoalJWcUoxQkFyZ3pBOHlIR0xUUQ?oc=5"
-  },
-  {
-   "title": "대한민국의 안전을 위한 기술, K-DEX에서 만난 현대자동차그룹 | 영상미디어 | 현대자동차그룹",
-   "source": "Hyundai Motor Group",
-   "tag": "그룹",
-   "date": "12.11 08:12",
-   "ts": "2026-12-11T08:12:13+09:00",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTm9TLWhsbnBkZFllOHJwc2ZScmlPWWU3YmVzakI1RkhDcU1qRDFnZkNlTUwyeE92WHU1MjExZmFINGZRRk9KWlVOR1d4RXdKekF5ZGFBTzVnQ1ZzZENmTW1yNEJkNzJtVlpsa3JzNE4yQ0RWMmJVOTZzV3JuVzNHaU9vMEdrcWczaWQ2OEtwd0p5ZC0yRC14U1FoRTc1U2lZSmo5LW9pRQ?oc=5"
-  },
-  {
-   "title": "현대제철, 특수 H형강 국산화 결실…산업기술혁신상 수상",
-   "source": "이코노미톡뉴스",
-   "tag": "제철",
-   "date": "12.11 08:09",
-   "ts": "2026-12-11T08:09:48+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lTWhwRzRFeHFtN0FzN1FHaThUWVAzazF5X2JsRWVzLVZkQ3JCLUpyT0dkMkI3Vnd0emV6dzhkWmg3VGEyMnY2VmlId1Vmck90Z0kxQVdIMFUyMl9BNTM0Tno5OUg2X1BBQzRtVmZB?oc=5"
-  },
-  {
-   "title": "폴란드 16사단, 기아 기반 레그반·자국산 클레슈치 실사격 훈련 실시",
-   "source": "글로벌이코노믹",
-   "tag": "기아",
-   "date": "12.11 07:59",
-   "ts": "2026-12-11T07:59:50+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTG5GUFFreE11T2ZSZk1qRGJvM2YxSi1kb3JDckZBVGVFcDdMbDV2UG41ck9qUjJWZHg0VGxqWFF3dUFLbHRMYXVKMzdPNV8tQ1RfNUNBRlFVMWlmU3hHblhoOG1lcDRrYy1qaG83cFptT3lSZ1pyUjBYeUZUZkhvMHJB?oc=5"
-  },
-  {
-   "title": "현대건설, GS칼텍스 '8연승' 막았다",
-   "source": "뉴데일리",
-   "tag": "건설",
-   "date": "12.11 07:58",
-   "ts": "2026-12-11T07:58:52+09:00",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLVmktXzduZmR5WjBWMDVvNWlHX2RRdGZBNWFBUXNUUE85SnFKY1U0bDdmX3VuLVdfZzhHR29qLUp1eUJRZlM5bEJEc2JmeHJ4c2NQa1loQmk2MkJmc0RHRVpZdFd2TEZEd1JhMkIwNHpkaDBJcjFST0sxONIBgAFBVV95cUxOMC0zbXFvQkZsaU50Qm9VZlh2ejlVem5oWG5RR0ZzOTlhVUY5T0JUU0ZyeHJlZEZBd1BVZTRZV2VHdGVQSVlVZGZ1SXp6aGVpMmdscjF6bXozN0gxMjhKX3o5V1MxRzRpbGhtQ3VFSDZ0b01HSzNLSVgya3UwYUNCSQ?oc=5"
-  },
-  {
-   "title": "기아, 직원들에 40만원 선물... 발끈한 현대차 노조 \"자존심 건드려\" 동일 지급 요구",
-   "source": "파이낸셜뉴스",
-   "tag": "기아",
-   "date": "12.11 07:46",
-   "ts": "2026-12-11T07:46:55+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSk9kSHNlV2F2YURJcVBmWVd3di1pWGZ2SEVuYnlMNEVhN0swclE4RUFEd2Yyb1dDNGg2b2RuWHlSYUJyQllNLXZKQUh2RTEwem1tQVhxNnc0Zw?oc=5"
   }
  ],
  "days": 2,
@@ -2225,7 +2217,7 @@
    "tag": "건설",
    "date": "2026.12.11",
    "ts": "2026-12-11T12:59:37+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tYm5WdUxoeUpNQWJ1Z1hkeFFvWG5UeGdaTzNjRHgtanUtNzk4VUFPQng4VEZyaG1kdGNZT2V4WUdHSDduQ3hoVEJwSEpLbGNRLW14c0NwbUZlNEt3NjBNVtIBeEFVX3lxTFA3VEFCLUo3ejR6cl9VQUhBbHJkWWRaOTY0N1RWZ2V6ZEk3UXczTV8tQW5Dckk3Qk9wRGd6cExyald4c3p1VVJVVjJyT3FRNUtvdlVsWk90TFhsLUlVOEFNUko1UDh3dHRVcEczWnlyWEdUU0JYX1BGZg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3VEFCLUo3ejR6cl9VQUhBbHJkWWRaOTY0N1RWZ2V6ZEk3UXczTV8tQW5Dckk3Qk9wRGd6cExyald4c3p1VVJVVjJyT3FRNUtvdlVsWk90TFhsLUlVOEFNUko1UDh3dHRVcEczWnlyWEdUU0JYX1BGZtIBeEFVX3lxTFA3VEFCLUo3ejR6cl9VQUhBbHJkWWRaOTY0N1RWZ2V6ZEk3UXczTV8tQW5Dckk3Qk9wRGd6cExyald4c3p1VVJVVjJyT3FRNUtvdlVsWk90TFhsLUlVOEFNUko1UDh3dHRVcEczWnlyWEdUU0JYX1BGZg?oc=5"
   },
   {
    "title": "현대차그룹 임원인사 임박…AVP본부에 쏠리는 시선",
@@ -6893,9 +6885,9 @@
   }
  ],
  "hr_days": 180,
- "hr_updated": "2026-12-13 07:40",
+ "hr_updated": "2026-12-13 08:40",
  "hr_full": "2026-12-13",
  "notes": [],
  "sample": false,
- "updated": "2026-12-13 07:40"
+ "updated": "2026-12-13 08:40"
 }
