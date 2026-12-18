@@ -8384,8 +8384,9 @@
  "hr_updated": "2026-12-18 20:49",
  "hr_full": "2026-12-18",
  "notes": [
-  "인사 검색 3건 일시 실패(다음 수집 때 다시 시도)"
+  "뉴스 갱신 실패(이전 내용 표시): HTTP Error 429: Too Many Requests | HTTP Error 429: Too Many Requests | HTTP Error 429: Too Many Requests | HTTP Error 503: Service Unavailable",
+  "인사 갱신 실패(이전 내용 표시): 검색 11건 모두 실패"
  ],
  "sample": false,
- "updated": "2026-12-18 20:49"
+ "updated": "2026-12-18 22:01"
 }
