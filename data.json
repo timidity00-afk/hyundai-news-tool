@@ -1,6 +1,470 @@
 {
  "items": [
   {
+   "title": "현대차, 원격 진단 기술 전 차종 확대 … 차량 입고 전 정비 준비 체계 구축",
+   "source": "워크투데이",
+   "tag": "현대차",
+   "date": "12.20 10:49",
+   "ts": "2026-12-20T10:49:11+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40MkNZQTl5SjQ4S1VfbDFQUl9NLXpVUExXc1hGWFB0U3dQU3Y5d3liYWl2ZWp5VHFzdFF4ajNUZGdjOHpmemlEel8tcV9nd2g0eFNLeGE5OXhrS1JfSGlJNlZRTlVERWZQYm1lVQ?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니 초대형 LNG 다운스트림 본계약 체결",
+   "source": "뉴스핌",
+   "tag": "건설",
+   "date": "12.20 10:49",
+   "ts": "2026-12-20T10:49:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpSlNXWlRrZmF5YnZWWHNQV0dkejZhVTN0Wm4ta0E1V2tWQ2Y1T2tqZm1CdUxtYzVGbXYzbVNGYS1IcEpnX25yS2UzejdQcjNndzJ5cmhHamtudm9W?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니 LNG 생산시설 공사 맡는다",
+   "source": "서울타임즈뉴스",
+   "tag": "건설",
+   "date": "12.20 10:44",
+   "ts": "2026-12-20T10:44:07+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rcndLSDk0RTFubTVGd21fRGFIMXlEaG1UUnQ1WFVVNkFzNERDcmVaRnh3T0ZfRTNDUENCbHlsbXFsMkgtbF9PaGdma1lUSVU4ZThJbXNWOGNKTk1aRUZlTVl1eU1WLVBWSmFz?oc=5"
+  },
+  {
+   "title": "현대건설, 남태평양 파푸아 액화천연가스(LNG) 다운스트림 프로젝트 수주",
+   "source": "한국경제",
+   "tag": "건설",
+   "date": "12.20 10:37",
+   "ts": "2026-12-20T10:37:48+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RN1h3WjZOS0tMMHZYMEZneWZvdTI3VlhjLTJURTFrNXJUaW1TR2RONWlMbkVoOHh3QkZKX2g1dEU2MEhIT0RpVXF0ZFloejV5UVhBRURhNEQ1dw?oc=5"
+  },
+  {
+   "title": "현대건설, 태평양 섬나라서 1조원대 'LNG 잭팟'",
+   "source": "키즈맘",
+   "tag": "건설",
+   "date": "12.20 10:37",
+   "ts": "2026-12-20T10:37:35+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56cGpnekQ5a2Q4QV9sNXk0ZUJNWjFsVjhsY3liTXZIX29waS1WcVpYVHBYSDRjN1J0TlBjYTZIVDdjd3lKR3J3UDRyMVRSR1VwNlJtWlJDbS1LUmctSEQxS1NxMFBsY3d4?oc=5"
+  },
+  {
+   "title": "현대차·기아 해외 생산거점까지 파고든 中... 8만대 앞서다 1년새 4만대 뒤쳐져",
+   "source": "파이낸셜뉴스",
+   "tag": "현대차",
+   "date": "12.20 10:37",
+   "ts": "2026-12-20T10:37:06+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qNkFHRHVjNjE4OUhYVm14b2VPNWdETGlHSUQwS3QtNmdGQUk1QkNWMHBwZmJnOXNyNHlvTkthMWNUYmEwaGZFblJCcVBJcmhpZUtMRkpuM0lsdw?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아 LNG 사업 본계약…1조790억원 규모",
+   "source": "재경일보",
+   "tag": "건설",
+   "date": "12.20 10:36",
+   "ts": "2026-12-20T10:36:25+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44ZmprSFBlVWlqSElQV0NMUDZWdjd3dlhQMEJjd3ZOTVhaOFdzS0xvVXRwZFNaUVpxSkNTX2FpUS15cFBkZHJZYnRaQQ?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니서 2.1조원 규모 LNG 플랜트 수주",
+   "source": "머니투데이",
+   "tag": "건설",
+   "date": "12.20 10:36",
+   "ts": "2026-12-20T10:36:18+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qY1lGMWlhdWFINVY0Wm1CVE5QRTFQRU5tSWhFbjJJYVBOMXN5Sk1zcXBFQUdXZEdOTlBJMzVwMF9zY2t5VFZSVU9vaS1IRjRxMXpZa2lUZ1MxaXF4bHpBT2hHY1pMV1VJZFHSAW9BVV95cUxPLVhsZ1NxRGJCYVZycjg3VnVFSnBOZ00yYmkzNnVaQlZqczkzeDZtV0RkemJyX1ZMWUhqSTVhNXpqaHp4OE5OT1pqS3pTY2JTMVhReGozR2wtcVRwOHYxZm4zby1FYkFlUzdHOV9iaTA?oc=5"
+  },
+  {
+   "title": "정비소 가기 전 고장 진단부터 부품 확보까지…현대차, 정비 대기시간 줄인다",
+   "source": "파이낸셜뉴스",
+   "tag": "현대차",
+   "date": "12.20 10:30",
+   "ts": "2026-12-20T10:30:25+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FTGZqN2xKalgzUlQ5eEhCV2lrcFl6TkhjbEUxbmt6SDZaVVRkd1BKbXdaemd1V0pheUNYbEpmU2lTV0htd2VKZUR3V1hYVTZKT3N2eFZrZDlqQQ?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니 초대형 LNG 플랜트 수주",
+   "source": "아주경제",
+   "tag": "건설",
+   "date": "12.20 10:30",
+   "ts": "2026-12-20T10:30:19+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ydzZ6NFNuY3NWMVNkY2t2U09OMERpRERxd3dnTVhKTjVpQzB5Sl81N3BPR0tRVnljWkp5Z1VkOTJycHhMWUlRdDVIQm5DS2dRN2w1dEZoNTFrZ9IBWEFVX3lxTE5fXzl1UlFiUWg5enUxNUNOVnVsZGM2SHBxVkF2RFVQamF1bGVZMlZxVG9SYTA2MHctT19halBQeG5DQ1R0OG5lLXdyZlk1dXBnSEJKbldZUW0?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니 LNG 프로젝트 수주…계약액 약 1조원",
+   "source": "연합뉴스",
+   "tag": "건설",
+   "date": "12.20 10:25",
+   "ts": "2026-12-20T10:25:47+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83TXhuS01ET3dLU2RjX3cxSFhjck1DeHFwMXBmR3lJaHZaakNXSko0QWprd2l2VmZ2end5aXI1b0Q0Q2xKRGxaWExZWGd5OFRLTXo3RldtUG96U1nSAWBBVV95cUxOb3FMN2J3R1hSYVpfS3dMSld2THJJNUtDMjIzY2xiYmxOOTR1VEVyMU93VTVlcWsybEtrQ3dOME5fdmMxT1FXWi0zbllCUFhQTGNtN1JiX21YT3NQRnRmcm4?oc=5"
+  },
+  {
+   "title": "‘현대차 새만금 투자 약속에서 실행으로’⋯전북자치도, AI 데이터센터·태양광 드라이브 걸었다",
+   "source": "전북도민일보",
+   "tag": "현대차",
+   "date": "12.20 10:25",
+   "ts": "2026-12-20T10:25:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZcDdROW9NaXl2cld6ejU3QlBldmpFX0Y3Z0luejRBWGN5UHZVOURHWDZNQVRXT2ZFYjh4UDNUZDYwYWtvbDJFMXB1c25YZHRxdnZhdTFzMk9raW4yQTBsbWw3bHpDeVJLWGxr?oc=5"
+  },
+  {
+   "title": "현대차, 내년 全 차종 원격진단… 정비 대기 줄인다",
+   "source": "Chosunbiz",
+   "tag": "현대차",
+   "date": "12.20 10:25",
+   "ts": "2026-12-20T10:25:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNG1yWUE1M0lnU1JpX1pXMjgzYVVpQ0NJNXlIWTNuT2xta3FwcnRycnhVREh6STdLZjhwSVVjbmtzN3N4TDZ0bV9tc1BUOVd0a293UTk3Mm9taUZUVW05cGlPbXJEMERCX2ZKNE1tcU5GUFdfbXpJcnNHZVlmWUNzb1MteFjSAZgBQVVfeXFMT2dIUU5kRTZEd09HMGpvdVBFMzZqRlQyeWd3WlJHbWE4a3N2dzQzaUFoSllNWGswMzR1bEZGNVFBdlpXbi1obXZ1M3A3YjVDbWRsbXpHR19PeGJLMnBqMWFvUXBLUFFxOG03N25MS25Ya3ljSElJYWtTNUs4NkhiSFZoMENscDBHd3Bvemc5TUZXbXBUbTd6OVg?oc=5"
+  },
+  {
+   "title": "현대건설, '연간 600만 톤 생산' 파푸아뉴기니 LNG 생산시설 수주",
+   "source": "뉴스1",
+   "tag": "건설",
+   "date": "12.20 10:23",
+   "ts": "2026-12-20T10:23:17+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jeXJyTFVVeTVzYjNvUjNLbjROdF8yVF9rb21wV1JlNzN3dmhDdHV3MGpaSGtmSTBvaGRMY2dwLTZUTC1VTWRLZy1IZUZvUHBBWVZuQnRFbG1Nd1k?oc=5"
+  },
+  {
+   "title": "현대건설, 2.1조원 규모 파푸아뉴기니 LNG 플랜트 사업 수주",
+   "source": "Chosunbiz",
+   "tag": "건설",
+   "date": "12.20 10:23",
+   "ts": "2026-12-20T10:23:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1ZWUUJDX1E0aVBLemVNaXN1RHJwSzZqZTJpRV82MjV3Yi1UMDNGOUhRcUNxcE1PcVBFWGR3ZW1RZ3FVS1N0ZTVHSzJVVExtY1ZRY0tmRGI0NlhBeWsxT2pIcWh6SEVBQmp1QjJZcXRvbzN0aGhlWE5pUWhrcHlIOTd1ZGVWRi05RWRtWVlpc1NmajhBb29FY9IBrAFBVV95cUxQdWRJOFZfR2FkOFlGcWQ0Q0MwV2Z3V0l3WTlYeElPSTRwNzFFWDVHZjkzNTVVVm9JeEpFQjQycnZPRmhJMjFOR0tvOGtqU044dkNfTXUzTERpaWVVREhydGU2MlhxS0lmSkRvaGtVY1NzZ3lWdnFyUHlOY0owRWt2Z2ZsdDN0RFZHNll5MjNiM2Nka28wY0RVQ3FVR1ZOam9xVFFPRndTVzFvUmVS?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니서 LNG 플랜트 수주…연 600만t 생산시설 건설",
+   "source": "뉴시스",
+   "tag": "건설",
+   "date": "12.20 10:22",
+   "ts": "2026-12-20T10:22:01+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pY1h5dEQtMDdsU1c2T2s1T1ZxOVo4ZWJNMU5wQXNyRzFydDRLWUxSeDRtQ2dHSzAxeXQ1WUJMXzlVSEw4cldvVElQV01QME50cld0MUxMODk1X0pMQUExR9IBeEFVX3lxTFAxeGtXSmZobTc2YmFLZHBOOVlTLU05U1VPRWZjN1VJWS1HVnlOOUdVdUY2dlBPQURnSXZEbjJoa0xJZTQ0MjJWMnpETDhBNEo5eTk2ZS1pVkJMMHhvR3Nfd2VXVVdTVFkwT2g4SmtOLTh2b3N3QXotUQ?oc=5"
+  },
+  {
+   "title": "현대차·제네시스, 정비소 가기 전 고장부터 파악…원격 진단 확대",
+   "source": "키즈맘",
+   "tag": "현대차",
+   "date": "12.20 10:21",
+   "ts": "2026-12-20T10:21:43+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwOF95Yk5JU3lpd0NTc3RLcExNUjlCUHBqU2tiWG1DNXloLTh3eG1tNU44d1J3YkhXdHluYlFkaTRmNDV6a3dDVEh1RGNGVHdJdlFzWU9FelZEZEpTVzlxdnhMTjlmZ1U2?oc=5"
+  },
+  {
+   "title": "현대차, 블루핸즈 정비 예약 물량 370만대로 두 배 확대",
+   "source": "재경일보",
+   "tag": "현대차",
+   "date": "12.20 10:19",
+   "ts": "2026-12-20T10:19:08+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rTDFUVVNpM2wxZ0VkNTlVZVlGaTJ3TGxCRDU3alhxdENtOEVoR1ZuTEpJa2l2dG9HandVaWtYRjdIYVF6U1FKZkh6Zw?oc=5"
+  },
+  {
+   "title": "현대건설, 남태평양 LNG 생산시설 수주…2.1조원 계약",
+   "source": "아시아경제",
+   "tag": "건설",
+   "date": "12.20 10:11",
+   "ts": "2026-12-20T10:11:45+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kaGt3eU1JSU5yNkVXYXltTnBsQmZCZGd0OHFzcWV1Wk9tYUltZi1UQ2lHdVNTVDFIRTVFSWo4cnVEbmNvSDdidEJnd0NsbmQ5c3RQSkRIa3BFUFFpS0RSag?oc=5"
+  },
+  {
+   "title": "현대차·기아, 체코·브라질 등 생산 현지서도 판매 ‘뚝’… 中 BYD에 밀려",
+   "source": "Chosunbiz",
+   "tag": "현대차",
+   "date": "12.20 10:11",
+   "ts": "2026-12-20T10:11:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1RLR2JZaWxVeXhISXJwa0hTNEc0N1FxaFdGU2NRb1d0bVBCRGdSdWFEZzJ6WU9WLV9GSnJfeGZwQlp4UjQzUXBYVFhjZllORmxuam9NOC1Ienpxc29tbGk4elprc3VyQmZFbDhQV2U1SlZBSjZnT2xBdHZFTm9xajQ0VXbSAZgBQVVfeXFMTW5tNnVlS0o4c1pQSzZ0S3lJS2hjMnJ0UUU5eE8xM3B2TzhGb2VzWjBQc0RWeDNfTE1nRGhIMTdQMEJKU2k0Y1FOWFdWM3hmZ3JSQlZqdzVaRC1EcHc1RXhZQjhvVUhETG1KODl5T1p3aFpHcjcya1FlMHo2b1YzRC1hamEtaGFFSEhMd3h3cEUxbDg1UXNZOXk?oc=5"
+  },
+  {
+   "title": "[특징주] 현대모비스 5.64% 상승…1조 6000억 청구에도 분할",
+   "source": "자본시장뉴스",
+   "tag": "모비스",
+   "date": "12.20 10:10",
+   "ts": "2026-12-20T10:10:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5S0dtSklnSDVEQUZXZC1EX0w1ZVpaai1LUzF5QW5HdVZRQThESzVJQ0FpWE5EbmVCcS05ZGJoMDJ2UHhBYWlBM29OTVpnVjRoQkl6RHRvMnhOV0JPT240MGMtX0doWllP?oc=5"
+  },
+  {
+   "title": "BYD에 밀린 브라질, 최대 실적 낸 인도…현대차의 두 가지 생존전략",
+   "source": "녹색경제신문",
+   "tag": "현대차",
+   "date": "12.20 10:09",
+   "ts": "2026-12-20T10:09:26+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiQ3N0Yl83cmFqRnJIMno4WXBoOG9GYVROY0ZDcUlYVmprWG16X3BxUHdHNUIza3ozLTZJVVdmNTZXRHdTRGFiYUlNOXJfN2NtOEF6am1LLS1FNGpUV2d5VUpzUkFob010?oc=5"
+  },
+  {
+   "title": "현대차, 원격 진단 기술 확대…정비 대기 시간 줄인다",
+   "source": "연합뉴스TV",
+   "tag": "현대차",
+   "date": "12.20 10:06",
+   "ts": "2026-12-20T10:06:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQXVSRUJEQ1ZrQVdIUlhNUDE3bU0wZ2ZJc3lKaHVETFVoX0YxekJpZndoVVJ5bUgtQTZWWjZpTzZfaUluSkR6Rng4V2Y3anFuZUFIVFAzdGUtTGtvcWZQTDYyX3FsOVU?oc=5"
+  },
+  {
+   "title": "현대차, 내년 모든 승용차 원격진단 도입…정비 대기시간 단축",
+   "source": "KBC광주방송",
+   "tag": "현대차",
+   "date": "12.20 10:05",
+   "ts": "2026-12-20T10:05:02+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jQ3RWUmt5QXgtWkJEWWJhNGVKY2ZfdXFkb1N1MU5iRmU1YVVqWmNqWU1fNVhUUXg3a0RZRVlNTnYxNFRuSVBCSUtvUkM5a3dXeDR3VUpWUG9iNHhueW1SRnh3?oc=5"
+  },
+  {
+   "title": "현대차, 내년 전 승용차 원격진단 확대 적용",
+   "source": "재경일보",
+   "tag": "현대차",
+   "date": "12.20 10:00",
+   "ts": "2026-12-20T10:00:28+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80WjVTWmRUVnJMekpWcVlodUVNa09uY0JkeFdkTXA4dDY4UlZaV1V4bnhuOFZNS0hyT09fUXZIMmtaMUI0LVY0c291QQ?oc=5"
+  },
+  {
+   "title": "\"정비소 방문 전 고장 진단\"....현대차, 원격진단 확대",
+   "source": "더트래커",
+   "tag": "현대차",
+   "date": "12.20 10:00",
+   "ts": "2026-12-20T10:00:18+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WZEVFU1A4N1Y5X2FlVzBZNWF2QW5Ub25CZXVSNXFnMG1TM25IaG1nUXZhaG1SWWdVX1J0NU9nZjNLcnY3X0dZZVRiNGpIRzU2RUFhTHZyUHE?oc=5"
+  },
+  {
+   "title": "현대차, 원격 진단으로 정비 편의성 강화... 내년 제네시스 포함 17개 전 차종 확대",
+   "source": "M포스트",
+   "tag": "현대차",
+   "date": "12.20 10:00",
+   "ts": "2026-12-20T10:00:12+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XSXN1bFo2RjRPVzMwaFA3VjF3MWJvdnBnbGhQd1NfWmRVX2NDQlBHa1FodkR2MU54NGhyMVFVLWE5WkliY3dDbG1YU2FvRkZuSlE1QmgweWpaX2thbE81STVmTGY0OGNnTEJNM1UxYVU?oc=5"
+  },
+  {
+   "title": "“정비소 가기 전 부품까지 준비”…현대차, 내년 승용차에 원격진단 적용",
+   "source": "지피코리아",
+   "tag": "현대차",
+   "date": "12.20 10:00",
+   "ts": "2026-12-20T10:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWGZQaW5COXpjNHRLSUNnOFFKaDdxbW03ZGpjcTlpT3Q2NllJRnBielZ5MmZUVlRUdlhnbF9NYjFEVmFKSmlVX1BDV09EcDJsZzRPYnFQWk1IdTBDV3ctRzBaQUJILU5peWfSAW5BVV95cUxQWDdYUkNOal9kV2FDVC0xWUtvODBlQ3NwSlFsTG8zaWNwd1FQQ1ZPcmU3NEtRNHFTSG9BREtUU0xEamt3X2lBU0JqR1JmNl9rZVJVQnNKRTV0NHJLTV8xaVZpM2EwMzVaY1NHdnkzQQ?oc=5"
+  },
+  {
+   "title": "기아 스포티지, 美서 기아 단일차종 첫 연간 20만대 목전",
+   "source": "노컷뉴스",
+   "tag": "기아",
+   "date": "12.20 09:57",
+   "ts": "2026-12-20T09:57:24+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqbGVBZWdMSUQ1QTkxOFJjNnFMcDcxYVBzZzUwTVV6VFgxRmZjRUJIazBvZi1oYjNQbHBzNGIxVWdOWWd5bWlKdkY5ek5zcFJHY3c?oc=5"
+  },
+  {
+   "title": "현대차, 정비 ‘입고 전 진단’…내년 전 차종 원격 기술 확대",
+   "source": "이데일리",
+   "tag": "현대차",
+   "date": "12.20 09:56",
+   "ts": "2026-12-20T09:56:57+09:00",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0FmSkgyek1QdTBHOVZSYlVFTm9uTkpDdEgyVUpXcUZkLWtQd2MtTmhPSXRlOVFmRVFjLUtNelE5N1JTYlJiM0F4a0tBdEQtU1hueTRaa2pCMW8yUm8wM2dKNExKVy14Yy1RdkptY0k2aDk0WFBFRUJ6WE9EOWplNg?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니 LNG 플랜트 수주…남태평양 에너지 시장 진출",
+   "source": "글로벌이코노믹",
+   "tag": "건설",
+   "date": "12.20 09:56",
+   "ts": "2026-12-20T09:56:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc1BqR01GTkxrRFo2VE4xTkZsamZPYXhXOW9CZm1Ea2NjNWNtYXFfVTNmZjlsM1FybFJKbDJib2VqbXVOVzIwc2k0WURoeU9LRVF2cmU3MVpMaEpJNDc1ck5jSk1wZXdmTDZVVTd4WE1kLWdCcjNTdDNLc0JaLVh6UmNDT2U?oc=5"
+  },
+  {
+   "title": "현대차, 원격 진단 기술 17개 승용 차종으로 확대…정비 편의성 강화",
+   "source": "BBS불교방송",
+   "tag": "현대차",
+   "date": "12.20 09:56",
+   "ts": "2026-12-20T09:56:02+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81VF9ySUhna1M3VHIyZWtJdkRHZEY2eDBRX19GWHdPRnhaaDduTGRxczF0WnlfeTUtSTJ1LW10bjFacGlVa1huejFWQ3ozemYtSFdqX2NzN0Z6cWJLTE1wOTdGNkFwbkEzcDZN?oc=5"
+  },
+  {
+   "title": "美서 첫 ‘연 20만대’ 모델 탄생 눈앞…기아, 스포티지로 새 역사",
+   "source": "www.dt.co.kr",
+   "tag": "기아",
+   "date": "12.20 09:54",
+   "ts": "2026-12-20T09:54:51+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tOGVmWm5rTEduamxXXzhjNXg0Z3hwRi0xWHhoTGJCdXZXM194cXotTk50bWk3Z2c2ZC1ZeWt1NEFZZndrTjEtSjZSX0VvZw?oc=5"
+  },
+  {
+   "title": "“공장 지은 곳서 中에 밀렸다”⋯ 현대차·기아, 체코·브라질서 판매 위기",
+   "source": "브릿지경제",
+   "tag": "현대차",
+   "date": "12.20 09:52",
+   "ts": "2026-12-20T09:52:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUd3ZRZU9oWU50UlRUeEN2bjdxWXFhZzNzaWJjOGF0RU9LeWVTemtXeGxPY1VLNmh1b2ZEVkJGRG9KMzFTenp2akR5VDRfSEtCWVBueG9kUFNKdw?oc=5"
+  },
+  {
+   "title": "현대위아, 공정위 CP 평가 3년 연속 ‘AA’ 등급 획득",
+   "source": "경남신문",
+   "tag": "위아",
+   "date": "12.20 09:50",
+   "ts": "2026-12-20T09:50:16+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tU2ZseUhrMEJFRlVrRmNXeEpLRURoenhCbXRUNVViSnZpbjAzbzB4YnNtWFlqYWVIZVNRLWkwWWpoZUVLMlc0cUJFamdyQ1lNaHRlMlNHUVA1Zw?oc=5"
+  },
+  {
+   "title": "허웅·허훈 앞에서도 주눅 들지 않았다, '2순위 신인' 김승우 3점슛 5방 폭발... 꼴찌 현대모비스의 새로운 희망",
+   "source": "머니투데이",
+   "tag": "모비스",
+   "date": "12.20 09:44",
+   "ts": "2026-12-20T09:44:31+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzeDI5YVQxQ0IwNGVwdUhwTVNYcWpTTE5nT0pOVWdJbUVON0FPaFJGaGk5V29mcnpYSFVINy1RQlhpNWxsakFBV3ZIWTVXYU1QQ1l5RElVTUFFV24yck8wemNSYVIyUTI0MUHSAW9BVV95cUxPbi1sbHdHZE9QY1hUY3loZXZzS2dmc3FIc0pJSlM0cjcybTFPcGJJcldHdUtNOGJJU0pNYUVEbnJESTFlTUhfaTNtZzdPRzdHOHJic0lZZWpia1ZxWjNlTXBVbDFiTWRnVHpnRmtWMGs?oc=5"
+  },
+  {
+   "title": "“고부가시장서 지배력 강화” 현대건설, 파푸아 초대형 LNG 플랜트 수주",
+   "source": "아시아투데이",
+   "tag": "건설",
+   "date": "12.20 09:43",
+   "ts": "2026-12-20T09:43:13+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jWUdFUXdBcWdjcGtoRUNUbXNGd3l3ZUVFQkxrcnZ6bWhZTkxYb05pdjZMR2xpRDdOYUlMTmF5X01FOFdLb0w5dERhdVU2S3NaT2NkN2hLSEFLNTFfODFFMmIzXzUxbVlNWF9YQldB?oc=5"
+  },
+  {
+   "title": "기아 스포티지, 美서 연간 판매 20만대 눈앞…단일 차종 최초 기록 도전",
+   "source": "이투데이",
+   "tag": "기아",
+   "date": "12.20 09:41",
+   "ts": "2026-12-20T09:41:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sbDZVV2Q0bW1XZzlDQnhkRzNuX25wcm5mWG02Mm1VdjJwSGQzYWJEWHp4c3ZVQ1dZNWc1WDlsaTIxQkFLZTlGNWtpbkJNYTA4cG9SOQ?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니 초대형 LNG 플랜트 수주 … 글로벌 에너지 시장 공략 확대",
+   "source": "워크투데이",
+   "tag": "건설",
+   "date": "12.20 09:32",
+   "ts": "2026-12-20T09:32:24+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xTmZjcXFnbmtpdjJLX0l4VE5ZdTJaaE83bEJCdmtUaGJyMWdGQzRQdk5ySzFvVGxuTnhXZ3hRV09SeFg3WWFQSFpTWXZmakc3MFBleVFFRlNITHZNN0RQNVZDYjY0aC1aOS0xbQ?oc=5"
+  },
+  {
+   "title": "[AI 모닝브리핑] 현대차 새만금에 73.9억 달러…AI 연산 직접 쥔다",
+   "source": "코인리더스",
+   "tag": "현대차",
+   "date": "12.20 09:31",
+   "ts": "2026-12-20T09:31:19+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wR29kYkotZUNmd21GNTVHVWI2Z205ckRXWmhPcWNLMUNwYXNsTW1jTmZzeUotcE1BcEZ5UV96ZGIybGZPT3kzQmJB?oc=5"
+  },
+  {
+   "title": "[기업 소식] LH, 전세임대 19만1000호 공급 계획…현대차·한국수자원공사·이지스자산운용 소식",
+   "source": "데일리팝",
+   "tag": "현대차",
+   "date": "12.20 09:30",
+   "ts": "2026-12-20T09:30:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YRGlMQ1dlSXNYS0hsVm1ZUUEyZDdmQVBWYUlFYmZqUFBQLXQzRWk0cEZaQmZRaVV2Q1dic2J5Vzh3Tm5CWUQ0Mkllb0hNOTFXMmpLX0o0NDdsbXY2eUlNdDlYVUhiR1ZF?oc=5"
+  },
+  {
+   "title": "“AS 가기 전에 점검”⋯ 현대차, 내년 전 차종 원격 진단 확대 나서",
+   "source": "브릿지경제",
+   "tag": "현대차",
+   "date": "12.20 09:26",
+   "ts": "2026-12-20T09:26:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14N3ZBaGtibU4td2FMaHgzeTB4TFNMRUZEc21uSzctOE8xZTdrMmpPd21KQjhITDYxU0drUlNJaHZaUEF5eXFsOW1mZXJjVVBYSGZxOXR1MTdqUQ?oc=5"
+  },
+  {
+   "title": "현대건설, 남태평양 파푸아뉴기니서 초대형 LNG 사업 수주… 연 600만t 규모",
+   "source": "뉴스엔뷰",
+   "tag": "건설",
+   "date": "12.20 09:24",
+   "ts": "2026-12-20T09:24:53+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNTHMxSlloUE9GX3ZKY3pTR1hYYXVMUzEtV3FTWXNSbWJDVHB4dUlSOVFKN3VKc2hCT2dQVGtVci1iUzhPZWM5b1JLcnI4b0hxN2NrR1BxUmhkTTRGVDRmd2I3ZGQ?oc=5"
+  },
+  {
+   "title": "[금융 소식] 우리은행 '우리 아트콘' 수상작 62점 전시 예고…현대차증권 '레오' 인증샷 행사 外",
+   "source": "데일리팝",
+   "tag": "현대차",
+   "date": "12.20 09:19",
+   "ts": "2026-12-20T09:19:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rcEpmYndNQkFmOXdnYS1kSnpHM3AxYkZENnE5MlZKazh0a1k1V3djOTA3dXhQaEpHbUZtU1R6aDZHMHp2S2N2bzJET3NZUnlRdUx1NkNiaXZEZW9CSTExTTBLQXFOWXMx?oc=5"
+  },
+  {
+   "title": "현대차, 원격 진단 전 차종으로 확대…정비 대기·재방문 줄인다",
+   "source": "아시아경제",
+   "tag": "현대차",
+   "date": "12.20 09:14",
+   "ts": "2026-12-20T09:14:47+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93T3B4RjNDNVVISTZGTUN2dUx5Si1hWFh2ejZwZUdnMmxBSHdaZlUxWXRmVzNKM0U3Y0tMNjRYUVA2a280OC1vZmIxeDJLTlRYamlHLUZGQktkbmYyWHhGaA?oc=5"
+  },
+  {
+   "title": "현대차, 내년 전 승용 차종에 원격 진단 적용…정비소 방문 전 부품까지 준비",
+   "source": "이투데이",
+   "tag": "현대차",
+   "date": "12.20 09:14",
+   "ts": "2026-12-20T09:14:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JVGxZbGJ5VERGdzhiMXJQVUpvejFLdk9EUWVuZUlocFg4Sm9ETEVlamJ4cWlQWTJ6REZ4ekd4ZG03YjY3b3ZaNzJyS1hqeElvdVBFNQ?oc=5"
+  },
+  {
+   "title": "[속보] 현대차·기아, 해외 거점서도 中에 밀렸다",
+   "source": "SBS Biz",
+   "tag": "현대차",
+   "date": "12.20 09:14",
+   "ts": "2026-12-20T09:14:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Tc1BKUDlvZFgtWk9BNWRvc0dnSnUtdWFNY3lhdF9aT0ROblRxR0Y2YmlzbEM3a0t2eE8tVk1lV0wtY0J0QlZSY2ljNURacjNtc1Yw0gFYQVVfeXFMTTJvWVJvVkJXVGJYUVMxcVI2T0FIOURnRld5VTAyTWhDOVctUW03bDlMUHpQSFhUUTQzZ24xcmZ2aUYxc2hQRl81b2F6ekI1akQwLXpFNVpqSw?oc=5"
+  },
+  {
+   "title": "현대건설, 파푸아뉴기니 연 600만 톤 LNG 플랜트 본계약 체결",
+   "source": "팝콘뉴스",
+   "tag": "건설",
+   "date": "12.20 09:12",
+   "ts": "2026-12-20T09:12:22+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iQ25yOU54NHd6THEyZEJ3VUc4cU5WdjBXVF9aSGh1OVJBbEdYandrSzhfdWVicXMwWTlHYmFVQ2Z3aHV4NnZlYUtKbDJscE9jX3lZcHVSeUU5NWFuY3RzbWVwODh0YWRpWGlYY2J30gFyQVVfeXFMTUdITzA2bzlGS1BYSEV3QzdfbVVZdUlfSS1UUlBGSFUzX0VQQzhTem1icEl5ak9rblo0MUx0MUZiMXc2U2d6aEs5QmpoWl84SkRPNkhCWjdNM2F4TEVpdkkwekduQVpCc3Y1dUppa0VxTzl3?oc=5"
+  },
+  {
+   "title": "현대건설, 연 600만 톤 파푸아 LNG 다운스트림 수주",
+   "source": "중앙이코노미뉴스",
+   "tag": "건설",
+   "date": "12.20 09:06",
+   "ts": "2026-12-20T09:06:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pQkJZTGNYc2Z1eldCc2VFaFkzamhZZHp5Ri1BQnJQZHFaU1d3T0hyeEVLbVJNNUZDbmlFeVpUVmRUSXY3QW8taDhZZWozeHZBZlgzSC1IQjA2VTNqb2pMMXBjWXNEN1ZsT1BBcnhPeUotZw?oc=5"
+  },
+  {
+   "title": "\"정비소 가기 전 진단부터\"…현대차, 원격 진단 내년 전 차종 확대",
+   "source": "서울경제TV",
+   "tag": "현대차",
+   "date": "12.20 09:00",
+   "ts": "2026-12-20T09:00:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYmNYM1hmZVZmZk11WEpyR3p2ZE0yT3k5TkhGZktseWdidTlQTmJiUzI5REhHTExONVpxMzM0c2V4ZDNlVTNuUlBoZ0VXVmJ1Z2dTRnBTSXd5SGxDRXJpaE44RUk?oc=5"
+  },
+  {
+   "title": "현대차그룹 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공 목표",
+   "source": "에너지경제신문",
+   "tag": "그룹",
+   "date": "12.20 09:00",
+   "ts": "2026-12-20T09:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16clIyOVg4cmdvOTJ0dEloSmNiZW5PMnFXZURoeXV5QVRwbEszWUNKRVcxakRxd1dZS3g3enhjUXptRzR6ZmN6VUdtNG5FZlNtTkxNZER2X0JGNkE?oc=5"
+  },
+  {
+   "title": "[2026 자동차시장 결산]결국 쏘렌토까지 밀어낸 모델Y…현대차 안방에 무슨 일이?",
+   "source": "경향신문",
+   "tag": "현대차",
+   "date": "12.20 09:00",
+   "ts": "2026-12-20T09:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kT01HcFM4ZXo3SHAwb0lkcjJZRzNlejU4YmZfcGtxQVNPYTh2ekVpSEM0SmZvM3Q3eGF6TmZMcmxsa09mUFpZc0liVDZwcVIwQUNtREl3Rk4wZw?oc=5"
+  },
+  {
+   "title": "정비소 가기 전 고장 원인 파악…현대차, 원격 진단 서비스 확대",
+   "source": "노컷뉴스",
+   "tag": "현대차",
+   "date": "12.20 09:00",
+   "ts": "2026-12-20T09:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DUEUxTVh3UzBFcGt3N3l0OVg2SnZvV3ZnOWxMak9HWVNia2RnaGtoTHZQTXE2dGQ5ZWhRVDRERVowVG5kUTlLcHk2VWQ2Z1laOUE?oc=5"
+  },
+  {
+   "title": "현대차·기아차, 공장까지 지었는데…중국차의 무서운 추격",
+   "source": "키즈맘",
+   "tag": "현대차",
+   "date": "12.20 08:59",
+   "ts": "2026-12-20T08:59:36+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BOXVFaTcya0FnNW9tcnBTYkFtZ25PaWpmNmhYSEw4ajBXYU1YVUVjdlVZaWM1QlhBc25OTkFrci0zWWNyZWlGQlZGeVlIb1BWcW9vZUtkT2lYZlIzbXJSbmdSWXhzeTFs?oc=5"
+  },
+  {
+   "title": "“BMW·포르쉐와 붙겠다고?” 현대차, 정통 스포츠카 개발 착수",
+   "source": "더드라이브",
+   "tag": "현대차",
+   "date": "12.20 08:55",
+   "ts": "2026-12-20T08:55:34+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OZjZDT0MwaEVtb3N3S21IcE9SZE1pNHFtSmJRSUVUYXFDWVhwT2NfRk9KSmRNOTNjVU02MjBZNEVEUkI3REZIUllHTmtxckJaVGl0eTl1WGh2NkNmX2RGczJJbTd1ejBQVDhF0gFrQVVfeXFMTU5mNkNPQzBoRW1vc3dLbUhwT1JkTWk0cW1KYlFJRVRhcUNZWHBPY19GT0pKZE05M2NVTTYyMFk0RURSQjdERkhSWUdOa3FyQlpUaXR5OXVYaHY2Q2ZfZEZzMkltN3V6MFBUOEU?oc=5"
+  },
+  {
+   "title": "(왼쪽부터) 올라비시 보일 현대차 북미법인 상품기획 및 모빌리티 전략 부문 전무, 호세 무뇨스 현대차 대표이사 사장, 랜디 파커 현대차 북미법인 CEO, 브래드 아놀드 현대차 미국 디자인센터 치프 디자이너가 '2026 LA오토쇼'에서 디 올 뉴 아반떼를 공개했다.",
+   "source": "전자신문",
+   "tag": "현대차",
+   "date": "12.20 08:44",
+   "ts": "2026-12-20T08:44:02+09:00",
+   "url": "https://news.google.com/rss/articles/CBMi-g5BVV95cUxQX1JuZjZJd2x0UldOTnhBbG9KcjhkX3NkbzM1NkdubDdZQXVFOGpJSjk4blNSaGxqSElna3V4VG85TkxoeU1fdTA2cDhZR3hYT0J5a0ZUX0EtNHFnclozUklLOElwejNEaVZUb2JuRWd1MHkzOXBKZkNqTkJMQk5ZbnRkRWRtQjBhQUU1TnRkLWhWWUlHRWRlWHZUakx3YWtqYmwxV1VsMmZxUTZtV2o2cnV0LWlMeXJvZV85WW1TczRzZXZZNDNST0dBRWpOcmF1bjhqNkhVSmE3aDJNYmxVWVZ4OU1YdEI4SmVaeVRETGNUeWZwRmR3R0tBYzVBWGtHTjJqU1ZVTHZ0WTNsTGlQTkxrYzFHOWVBbUhBZ2owM0ZJeWpmY3F3ckZQM3dFTnoxN0xvMHgwTnZWYmpiYUZPMXJnNnczY1dvMFJleFluaHVDMTBUUllLRk1Ld21xT19wRGlKRjdQWmtxQ0NDcDFCRkJWb0hqTWV0U3lmYkJ4eFhmZVQ2UmtBOTZrZGNUUHRKdElsQktSS0laalRHU0lINWJuYnpIeUVTajI1UXJWcTR3ZFpRdnhxeFU4aUlQTWRucWFHaGJSVlFXaEtqMS0ySVZkMnpvNlVRdEtGemxCdkxlYmZDc1pVUWloUGNBRzBFZmg1bV9Md0sxUVpUTEVoZF9hb0tjWEI3eDNpRElFQlN4azNvS2paR3R0cG01TVpDTGV4TUk2TC1Bb3FUWmVpNW0teUxWbDZHejV6ZWVvSTE1bG5NTDBlN2M5WlFEYm5WdU9FbUtsdnpYWDlwS2lWUmlkN2Fob3VHR0tfeE5Scm9RM3Y5Y3dIaFJBdzNIVEhSUkRqVWxNNmhnSUc2dTZnQ3dUV0JITzR3amFkZG9VQWxmU25LSG1wSnlfVkhsWXk1aHFFTW90VlNzLXhxZHhPWkhQOTQxbEl2WjJ1NVZDYUM2dWw1TVN1SV8tX0dWalFqc3NWWVMzRUFLYTI3NE11QW9DTUtLS2dBcmtwUXhuZnUwQ05vM2VHd3hlVUpFaUR4UHo0TE0zelh1U0FoalczaFE2Y2VwNHVUX1dsdjhoWWktcFU2Rm92TDIzOWhLNnFtcVdiVXBzLU5WVVItTE1RUjNudjFVNEVpam5jenVHdmZMcW1ha3ZzbVQ3a3Bwc3pjNWtvZGJoR1gxb2ZIZk5nTDAxeFRleUdaQnJCMmotUmlwQXY0RTlqalV1X3lvMkh0eFZnX2xFblpGUVAwdzhRUTRhMVI4eEJJZExNVTlkTmh3czJEX3lqc3k4cmRFQXhUWlE2OENSencxVk5iTlRhblhGRFFpMHhlVngzMDFjWWhqdE5JNlltS0FwWGMzNFhtRGYxbUZaUm5kTVFNMTZaX1J4a1pFTEJhdHA0ckVWNFBTdXFOZjhTSjlhTzV2b1pPZVlqVE54blhLTGhlc0VLQW9nMDZ0X0o3VDZmdm5IWENJcHpzcy1xOE1lbjR0Rkl5S2JfMENUTTI2dUlrZ2xpSndNaUc5b0V5d1R5MUtYMnByalVVb1U4RW1zaFpPZ2xMeDBUNDFGWnlETFo0akJ2Q2VtNlR6bTdWMTdud3d1ZDFEWDM0SENRLVhqandpWjg1bnRtZW5Bc2p6MDJVSDhXWG9YVTlfblREOWxYNXJQZ1hYMFdpUVFrdU1LbUZBS09hRlU0WklfWGxJeXhoMUZXWXgyb3V2RUxfck9vSVJHMW02VjlMbm85aVN4QlBrdWdCaEx3QmdxVnJPNHVUVzVzaF9IeGFKOGpQbnZoNmRaQnlmRHlwcDI0RU5ET2FSa2dtQ0FqY0ZnMVFPQ3VfZTF3OEN5cTd0UDZ0NkFLUlVyRU9IOWFkNFpUM0NSWFFDTEZjV0FpRmdzTUhid3NDRVNrNG50Ymh4OVFSdnpYRWViam14S3l0OWw3ZVNocW1qRWhqUlBtRUtkNUI5U3RNUHY1N204TU5mMjFOejdUV0VzSW5ETldBSFVPRUIxRUEwY19mcXJNdl9Pb1B1eU1FdGcwd1RQY0dsbmh4YkJlSUJZVVA4MzZRbG44a3dzZEo1Y3h6V3JTTnN3NWNNTDRBYU93X2wyTXdFQ1lfSzlyeVZsNjN3RU54U0dKRGg1UzRWYl9sRHlhVC1ac1ZvNjdYa1czbS1BUTNram9pZTZwRTVDZ1QybGpFbkJ0LVdrSHR5NjNPWmY5WkVQMkNMVHVFdGowTkJLYUE4eURXem9yaWNfT1B1WE0xRlc2LXliVEpVUGNjT19wN3hIRmMtc0wwNTdhSEV5U1lPUjBhWkxlMTgtdzd4X0Iybm8zdTJxY185OEktMG1zWjJaT0JnaFJ3OGFpSmFfaHYtREYtZGxqeV9yODkwYkFCenZOZlBoc01pb2lNbDk2QWdSRmtPeUJyakIzYjVBT3NtVU92MzlSaUZXemI1ZEpTMGRCZWtqWFE4YTdEMm9kVzdLckxtYm9PbUNER3NnRjdRVm1xN0hnT2dVQnZnYjBweXlnRmNOWnBoSGxvcWI0V05KVG0yT1hNVmVNY1NpNUVaWXdlZWc?oc=5"
+  },
+  {
+   "title": "현대모비스, 1.6조 매수청구에도 램프 분할 강행",
+   "source": "중앙이코노미뉴스",
+   "tag": "모비스",
+   "date": "12.20 08:43",
+   "ts": "2026-12-20T08:43:45+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OdXp4cEVNQWNhdkYxLS12dnIzeEVWeDJtaFRsMjNRUlktN2JGdWI3M25HMTMxOEZtN0NpZEJBSzBZYzAxZHlHMTBvRUltRHd0ZlJxeUlVUGFoR0NEdkpHM1JGeFZTcXd6X05iMGNfYWRzdw?oc=5"
+  },
+  {
+   "title": "현대차 새만금 10조 투자 본격화… AI데이터센터 내년 3월 착공",
+   "source": "전라일보",
+   "tag": "현대차",
+   "date": "12.20 08:40",
+   "ts": "2026-12-20T08:40:16+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9adzVGcHN4WjBhc3NEMnVrTDFNaVdiVzFlaWFRZGV4M0ZCVzVyQ25NOVJ1b2xvMnRKdnZyZVFJQWJZV0JEdlY1cVJyUEJlYTA1ZHY5LVgwdnhwandJOVM3UTVBMzdDd3NoTVJyNFNZdTfSAXBBVV95cUxPWnc1RnBzeFowYXNzRDJ1a0wxTWlXYlcxZWlhUWRleDNGQlc1ckNuTTlSdW9sbzJ0SnZ2cmVRSUFiWVdCRHZWNXFSclBCZWEwNWR2OS1YMHZ4cGp3STlTN1E1QTM3Q3dzaE1ScjRTWXU3?oc=5"
+  },
+  {
    "title": "[온체인 주식선물] 현대차, 정규장 종가보다 1.88% 웃돈",
    "source": "토큰포스트",
    "tag": "현대차",
@@ -49,12 +513,60 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yTTRfT0U3eUtFdXdSTWlxbHVaSXdsYWhCUUJjVTYyd1U1TDlTeWJVVXVoN3RxNzlHMnNIZWR4NEpvZEdnY2ZvbzYtakRYUmo5UlhlVE01WU0ta2ZlNUtPT0dsU2Y?oc=5"
   },
   {
+   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+   "source": "다나와 자동차",
+   "tag": "",
+   "date": "12.20 08:11",
+   "ts": "2026-12-20T08:11:30+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LbG80b0tRWEdTc0pFNF92T2lJMnc0SHpVT3h3LTBjTTR4aG43OFdudFN5NmhmSjBzV2Y0RUJVUkJyZ2lOdWVKT3I1RkE?oc=5"
+  },
+  {
    "title": "기아, 자카르타 핵심 상권에 ‘시티 스토어’ 개점…2027년 인니 60개점 목표",
    "source": "더구루",
    "tag": "기아",
    "date": "12.20 08:05",
    "ts": "2026-12-20T08:05:20+09:00",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnUHlaaWxMc2dPX0JwdHdEajh0VHFsQkVfUHNPVmJINlhkY2s5ekh0Y1FZUU5LdUI5SmwxVTlXZmhfVVZhQS1PMExHLUwyVjdPcEgxQnpXdExubC1yMGlKSVg1UVpZQQ?oc=5"
+  },
+  {
+   "title": "6000억 램프사업에 1.6조 청구서…현대모비스가 감당할 수 있는 이유",
+   "source": "블로터",
+   "tag": "모비스",
+   "date": "12.20 08:00",
+   "ts": "2026-12-20T08:00:04+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xZkphTHlIaUJVWHNqZjBGcTFhc2V5THlrT1FnQjlpazVGRVo0S2hyMkk4Z3JoMW1mU3JmOFhOMjlsMXhBYXlaTmNlN05jSEtUT1pmMl8zeHpsOG5EcDZpX0hERHlHWm430gFsQVVfeXFMTUJjaHp4aDlEc0djVndKbGRWMmZ0aUdEbDlJejhEbFRyb2FTZElRNjJRaEVkUm10azJtTmY2RHNsN3NlSF9DcHhzYnJKdFNPb0ZrRGhTYkJ0R0U3M0Y0SU1sRF9OVkxVRXNhWFAy?oc=5"
+  },
+  {
+   "title": "[단독] 현대로템 인도 세금 승소…하루 늦은 부과 무효",
+   "source": "자본시장뉴스",
+   "tag": "로템",
+   "date": "12.20 08:00",
+   "ts": "2026-12-20T08:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81OHpxR0g3aHdnVG9hdWpHNVZETllkWDNsQkZYV1FFMkh0N2xVbEdvbWNLMlhXbk1nRDZhOHF3ZWNSVUZlVzZkY2l4bk5XVUUwdG9EWkZOMkhHbGpIamo2dkFObnEtUEEt?oc=5"
+  },
+  {
+   "title": "[수비수의 시선] 김승우의 수비는 양동근 감독도 칭찬하게 한다",
+   "source": "바스켓코리아",
+   "tag": "",
+   "date": "12.20 07:55",
+   "ts": "2026-12-20T07:55:01+09:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQSlRvUkZuY09VeDBFaTE0bm5MR0FJQVpnYzJyZUR3ZUdJdVg1OVNVSm9WREh3MHgzYU1UcDNFVC0zaEFDMncwU0pHV20tWERUOTFZOEdFMm5jOER4NzRRcktpTWozbDlQblo1QkR1b1lTVmdMYXNj?oc=5"
+  },
+  {
+   "title": "[특징주] 현대모비스, 1.6조 매수청구에도 램프사업 분할 강행…주주환원 기대에 5.6%↑",
+   "source": "https://www.moneystorm.kr/",
+   "tag": "모비스",
+   "date": "12.20 07:50",
+   "ts": "2026-12-20T07:50:15+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JWGNrNDk2MjdPeFZKLS1Mc3ZFWldUemMxTzhycmtFV3F1R2FITVFOT1VVZFozNm9pS3RlZ25fMmFmUVJ2bG5LS29YVGhYdlJiYUZMLUxHYnZHcHFEa1hIY2Z1dkZBNkNCdVE?oc=5"
+  },
+  {
+   "title": "현대차 싼타페.",
+   "source": "전자신문",
+   "tag": "현대차",
+   "date": "12.20 07:47",
+   "ts": "2026-12-20T07:47:41+09:00",
+   "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxOYXJyUWVaa2UtMnUyeTRXN0Y0NVdEMkk5NmVQNWh0ZTNHLWItQk8tNGJlemd3cnRDNzdUVm1XcUZYdXd2b3J6aWZ3TzlGd09oMTdpaWhEY29GbWx3d3FBeHY5NThBVk5KaVpYb2o1TC0yTnhmNGs3M1dhMldES2V0MlZpOGh1MGxHcjJILWtTaE1zZzU1SUlhYTlpX1F6WmRrWHItaHRoMEtaNjByLTlQLTNEYTk1UmRhTS1OWWNmaXd1V3lxU2IyLXVOV25FTWNnTVFmcXlCaDZMaEY4RmV4dlNUOHdKWWlwY2l0MlNLY3N0MGk5X0VDVU8tXzFTamxoS2cxTFEteDRKMElraFBfZzk1RTN3dEgzalQxc0szRlcxVmROMU5MT3NPS1pEN2JiZ25VMHJ4NUVZM0V1ZWdsUS1ydjItbW1FOW5HbzZPV0tPdzBfMDBIRW1BcjQtSnBsMDRqZDk4QzljYWc2aVg0NWdmREZZRVJzaURYRmhwamNqTHd6OXZHQlZkR3AyaDVpUUxEVHpXWHNGR1NLdTNONUNibUE2YWhGVHR3bW5QcXJEeFAyWDA0dTNtZXViY3NLaTZ3U05aZVQyYU9CY1djUHJCR0d4cXVRTTBVX3lhbEJHVDVtVjdfU3doQmJRQ1RVZ2htOXB2aDhoMVN0bkJrR3Z1cl9JR0hVQnZPOFZhX0cwOW51RE44RzFiNzJoUUdDa0NyTA?oc=5"
   },
   {
    "title": "[시승기] \"아냐, 내가 원한 건 밤양갱뿐이야~\"…현대차의 실수, 아반떼 HEV",
@@ -81,12 +593,12 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xUlM1Rk1vbVExTF82MEdiVDVwWmFBLUpfbXlsemx1TGx5N010ajRSaXNpeVdhci1feVp0ZktqZWVYeFd4Vk9vUVFzdkZMSjdmUzBlT1ItSmxrSmR6S2FwLWRFa3VvZ0k0Um56aHZyUkM?oc=5"
   },
   {
-   "title": "기아 스포티지, 미국서 기아 단일차종 첫 연간 20만대 눈앞",
-   "source": "매일경제 마켓",
-   "tag": "기아",
-   "date": "12.20 07:01",
-   "ts": "2026-12-20T07:01:01+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xQzBjMl9nMHVwSWFOWktHTzBKM21yVHg2V2NqNDFvcmlrM2Uyb0VqOHZwZDk2ZmNKSGFtTi0yZkY0MHFLcWNnTFRpcDRxREd3T2c?oc=5"
+   "title": "포스코·현대제철 탄소비용 내년 2.7배↑…'탄소와의 전쟁' 새 국면",
+   "source": "뉴스1",
+   "tag": "제철",
+   "date": "12.20 07:10",
+   "ts": "2026-12-20T07:10:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXX2RSR1M5ZFBwX1pkMjlPVVBvZ2ZoT0QyN1Y2NkN4ckJxWVNfV3g4M09HS0tJcktadGw1dnZRNjdpQnlCeEZfeVFLbl9Mc3dKZWxwR290RFFNUmhVY1BXWGE1YV8?oc=5"
   },
   {
    "title": "현대차그룹, 완성차 계열 '중용 인사' 엇갈린 배경은",
@@ -95,6 +607,14 @@
    "date": "12.20 07:00",
    "ts": "2026-12-20T07:00:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMGFBWTRjMThtQUxXbHJ6RlQzektMMnY1N205bnZIdDFaRVVkazhFempzdXVRVklvR1EyZnVhMVBBVVQxUzlFSzRlNlN3NVJ4VlhHU0xMb0VfZDd1QVVBUEJlVEtQNTJ3?oc=5"
+  },
+  {
+   "title": "軍 '로봇개' 입찰 3파전 예고…라이온로보틱스, 현대로템·LIG에 도전장",
+   "source": "아이뉴스24",
+   "tag": "로템",
+   "date": "12.20 07:00",
+   "ts": "2026-12-20T07:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXbnBVYmRhYmx2cm1LZ2FjUE9KaG1aQl9DWlp1YVl6WlRQczVpUUNmcFp1SXloVVpnLTBvR011QVlUYUJTdHBKZjJwdw?oc=5"
   },
   {
    "title": "브라질서 BYD에 밀린 현대차…중국차 공세에 해외 거점 흔들",
@@ -106,11 +626,19 @@
   },
   {
    "title": "\"국내 소비자 10명 중 7명, 전기차 하면 테슬라 먼저 떠올려\"",
-   "source": "매일경제 마켓",
+   "source": "연합뉴스",
    "tag": "",
    "date": "12.20 06:45",
    "ts": "2026-12-20T06:45:01+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IZk9WSjRPcTFPMC1kU3NJU3huSEtjY0hFdllJcWE2TlU1aDZLZDdMVFV4YUJuTVVyVFlWQlcwMENXZV9iSFRZTlhZWEZfX081c1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TeTIwalRyTDRLMThlYXdRRlNTT09nSUJHQ1IybmNEcHpRd3JyV09VZER0Mi1qbUM2R2RUU2FpVHZuMFJOOFhNNTJuX3lENXZHb2R1MW5CcG9vWVo0TW82atIBYEFVX3lxTE1TeTIwalRyTDRLMThlYXdRRlNTT09nSUJHQ1IybmNEcHpRd3JyV09VZER0Mi1qbUM2R2RUU2FpVHZuMFJOOFhNNTJuX3lENXZHb2R1MW5CcG9vWVo0TW82ag?oc=5"
+  },
+  {
+   "title": "현대모비스 5%대 상승…자율주행주 대체로 혼조",
+   "source": "CBC뉴스",
+   "tag": "모비스",
+   "date": "12.20 06:45",
+   "ts": "2026-12-20T06:45:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YOHQ2V2Fmc3NQa09qVlBnWVNXcE9vUlpNbkxOcnhsR2NDbkNnUEtoczE0TkhsMVdidEtsM3U2V2M5LVZMOFF0YmozcV9mYUFjT1VOUnI2OE5xWGpmQVl1ckRWeHFOUHRQ?oc=5"
   },
   {
    "title": "현대차 2조 중국 공장, 1559억 원에 7번째 매각 공고",
@@ -137,12 +665,28 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01TmtPS25EdDg2LTRpbm00bDZyRlB5bXlsdFdKZ19vMUhkaUpRTmJ5NldGWW56ajlhTjk5dFkyVk1sT0FoMXlqTGkwaUpaNS1hd3piVFpyTHdvOXo3LTllaXgxTTJnUUttWkpB?oc=5"
   },
   {
+   "title": "한수원이 현대제철과 당진제철소 연구소에서 'CCUS 및 저탄소 에너지 사업모델 개발을 위한 업무협약'을 체결했다. 왼쪽부터 정병수 한수원 재생수력사업본부장, 정유동 현대제철 연구개발본부장. (사진=한수원)",
+   "source": "전자신문",
+   "tag": "제철",
+   "date": "12.20 04:46",
+   "ts": "2026-12-20T04:46:13+09:00",
+   "url": "https://news.google.com/rss/articles/CBMilg1BVV95cUxNdDhVRFZhOTBpRHQ3ODlodmV2V0pUX1FYZXZYbzRENVhieWR2SkZhR3JNS21CMGw3QXI4SEdXX3FPZFBSRVFwQUhhSEFiYmpWUVc1bTk2NjBQckEzTl80ZVZWV0dLSXl5dExBVjk0MFVJQ3Y5ZzhleF8tY0FpMDREcUxBZGtxQ1NfRkNXZnIxTTdDYVJaeWpVaGlyWFAwSGhubktMdXRtX0x4MUt2S0dhamwtbGZGSXJUMnF5eExKTnIwS3JnN0pxSjl6ekhJWF9pVkRIOERRRHdINm1IVTZjZjlfM09zZmZwOTFHaHhDM0gwM1AtUGdjTmx0TWl6bUs0NXlnTF9RcTM4UUwyVUJSYTdXc0V5ZDBodzJhYlU2akI5WVh6Q0p5cndpVHNXYU8yN2F4ZGpMc1FfbUFudlZ5UmR4aC15eGwwNVN5akJfY1hpY3pmSTQzWXM1TVdlQmtzakZfYXFOTGdibVROS3FpMlNDQ0dIRDBEVE5mVDRzY0k2eXVWVzIxUWUwNnBucnowbjlOaVFrTzRZajBXNmJrSWdUQXNDUWF0UnFpTjg2YjJCRjVRSzV0MUFZSHNEeXBNTU5BUVh0NDhYYXBkMVBDaU1OcXRWSDgxSkppMFdLWG41aTBMc0tydmJ1LURoclAtc1B5M0FEX2t4Q282NWktbGVHdjA1S05HNmtlY2k1RTZGcGwwU2kwdjJyT2dFWGg5N2FBVFdTUGt2NXJUVkFRV2xFUmZ4UzZEazFvY1NLaUszLUJzQ3pLY1duLXc1bjVOaWJRUEtnVmpYdVhpa2JEZUZEU1hYTmZQc0FidGRhZndlVVQ0RzVsS2hmeEFxVm1Ob2hBZ2ZCdmRVV2JkbDdwUld1b0hDYUJucDNQdkV2bDZyckpmakVtNzN1aU1uVVJuTXRDaW0ySXpyVjlQaklaUlp0YmxtMUZNNzZFZ3FnQ0ZmM0pJdkJDY1daTDY2TWluTWdIMXdpQ3ByZjNoV3VZblFXNWVObkhxS0ZKZ2hzUFNCV0JGV2RSQXJrSlRvcm5fY0tadDBCZ2ZPYWJuYjZ4eVpYM2RXS3U2N2RaUjI5bFhYOHlMQnpOWS1QVGh4aEllY2pqTzdRZS1Dam5MZ0VoT0ROeVZQUjd5UHV4ZkNhaXhwakd1WWNTUkw1Q0xkcFJzVVNfa1JmdklHTHVFcDg1YnJYckN4dGdMM2xuR3ZMX2ctdjJVYjhZRU9MU0ZIRFdkRXlyUE1uREtYbzN6dW0zdkpWSVVod2hLMUpQYllNOVFxUTR4VmtNc2RieFpJcThtR2hVSUtVMGROZkQteDJPNk9FdDR4cXVtZjhFUW9WWkZTZjYyYlZyX2FGNkhRaXZNUS13T1FqWEtpaUdlOFdwanRidEY5THk2UThUTFRXOEVIRTd6V3I4Q05CZDJTOHJjRHNsdXBtQnVvbHlLRnNBMzVQNV9uUWozZGZaeWVZbnNnUWZVOW5oMm5tR0FPTG9zVHB1TXEwVnZtR3VSTVFNQ283aHZSU1l2TnRwUkd2TkFZSGN3UWVkU2JIZ01iOV8ydzQtcVYzbUtjOGtaM2ZZMlhLWV93WndCMVYzQTlRVnVyd2hUd0VXeXdZSXoxQlA1Yy1yNXFMWmRoN2hQMGZuYVFOR2NQN1pTR2ViVHc0ZHJvcVMtczk2bDBHdWMxUmZrYnF2NHdfRnN1UXFLRW5pZm5FUlBzM0w0eHNzWl9zcTBLUGhNQzNhQ29YTGNkSm16Y050MmJMQjBQWlA3anEwRFdUdVNGRG5meGh4Y3p1aGZJbFlDdUVyNGVCOW5KQjVFYV9id3FDc3NfZTQyaDdlUTZzZU1fbl9iMWNNZGZzZEpQT0w1c0k2QnpmUXdPNDR3NHVzc01nZy1nekEtX2o5cS1uOGhXeTMtNGg1cW56eWtpVkxzMjlsRzY3d0JsX2VyZE5GSS1QZDAtbXRabUpKRjZCREc1R2NhTzFjb082RnlCWjg0c19MMnZRVy1qRUxCaDAxbmlyRTZWSi0tWjRva2h4LXlLd08xMVpRbmhrZ19Ec3dRWDI4MDR2Y3B0eTktZG1aTUdROUdab3NBUFRabnJNWVNjeXBnYTFDUWJ6NGZ4bEVpcGNRZzU5eUk0LWdqbGJhYU4yLWtLZmxVMC1XVXdvM1N1V3VaTUlOQ2FBanpLRWpoSG5UREtRbkJ3b2VWY0xZMDdiYzJtMTBXbm95bk9rOEFUeGZxVHl3NUh4ZTVSRWl3d0E?oc=5"
+  },
+  {
    "title": "기아 유럽산 전기차, 영국 수출 10% 관세 피하나",
    "source": "글로벌이코노믹",
    "tag": "기아",
    "date": "12.20 04:00",
    "ts": "2026-12-20T04:00:00+09:00",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYUV2ZnJGdUJfdUZTbktYSldtaUxsclpMbFJGdEV5a05SV2FxQ25lVlpKYm1JZEJHVUwwVWpRSVhSNE52aHJCemdydUFQODBScVd6enY3aEN4X2FXVXVyMWRicW55M2JDdFNJTlRCRzgxNzZNSmJjaVFfb2dHU1NFalZB?oc=5"
+  },
+  {
+   "title": "현대제철이 1일 한수원과 현대제철 당진제철소에서 '탄소 포집·활용·저장(CCUS) 및 저탄소 에너지 사업모델 개발을 위한 업무협약(MOU)'을 체결했다. (앞줄 왼쪽에서 세 번째 정병수 한국수력원자력 재생수력사업본부장, 네 번째 정유동 현대제철 연구개발본부장). 현",
+   "source": "전자신문",
+   "tag": "제철",
+   "date": "12.20 03:52",
+   "ts": "2026-12-20T03:52:53+09:00",
+   "url": "https://news.google.com/rss/articles/CBMilhBBVV95cUxQaEZvU1V6TnpCcVI3aTBTaUVhSVNQVG5nOS1YOEhJWUx0T0FGVjBrczN1eTJXeS1ZXzVsQXJ4SGVRODdMNWlORnh4U1ppRlVMOUhOdUxpSVpPZDhjNnU2dmI0VExUTnNoWTZtVEZVSFVucTNYZGUtRDBTRDJXSERORFZ2MXN6Ui1NTDBUMXNmTXpFVUl5SEtuVnc4RlZxeHM3WmppeWdHSnlUUDFYNFU5T0hXQXljeTBWX19JWXlrbjNuTFJvb1RBUlh1V0NnVWw1cmFraC00SFVEdVI1NExVeFYtVTdBUFdMLWFVSFF0bXVxZk51NFg5NE1kaExmSE9qOF9ZaklrcnI2MnpITHZPRWpVRXBzXzh5V2RwYXBkUDRnRlljSTJzSi1WUTJnRUw2eFRhTjExZHRQUzlTNUF3VjRPclNxa2pwVHpTZVVkeXdaY1pzN1dKRk9KejBTVEhuZmE2T0NMbm1Tc0NRWUI2bldNYWFrQVFRbHFTWGg5YnZUSExsaVdJQnRxR001TWVtWmJCb04xNldFM1dwQTJtakNuM2JXNVNETXgwaXdscUgyVHc5VlgxelV3SVIzQldWOUxER21USE9kWk1FQ1h3M3ZxUDNQdndYVDlQdlE2Q1VfMjAyVHRZX0FYdDZ4ZXVaZGREaTlwaXd0QnFlQUdOSG5XNFpKWl9LeVJVelRtRlhaRHpQMllPNG5xSVhtOXlKbWxFVldYRjFWRFdYOGdHVFhLV1FJZk44UVNNY054LTktYWRYbEdiSUZqSVo2a2oxWTBKVjhpbXhGdEl4THZXTE50ME1DN3Vxak04ODc1MGNTZXBIX1RSQ2pha1RGNHc2Z2lIUlBuM0FkVFZzejFEX2djRlRZQXhVSEtUdWxLMU5Ydkd6a2FKVE5BandOb0lNMkNOWE5zQmFZUkxCWGVpTDR4SnB3TjJFcU9GVENvMllDei1PVThhZFRWelJKTHo1dUNBdUNDU25Gdy05d2hDeWtBMkxNc1dGSDBsLWhaLVNIbW9QNGVXcmo1aUZMWC04NVFxVTJnb0VuZHIxRWs0cUFhU29CaWdCdldxbVVjWlU5dkFZNm5McUVRV3YzZWFRb200elM1ZDdRV0hYaGtJakJkTDlaOE1xSFpFdkFqSFZfREt4Wjh6a1hBTUVXTWVJN1pMLWhQOVFVdHNoT0Y5dHVMSjVhR1gzcVFnUXQ2Sk9xWktiS3h3bzRZYjVYUHVjR2hfRXJaSGV3VU9ocnBKRDFIV1ZuREl5Mkx4M3BrZk1YZWE0Skh2MUc1aXJ4LThmMTBiTjQtdU9yRktIMzJlTGVQWFc4Z3NIWldzVV9aMVZvMVN3am80VVBIMVB3NmtURDJ5ZENQck1QWm5UcF9WRy1fQXpKWXBnLWlCVS14dFFtZGNKUGdLS2RMNXZoRUhweHp4ckRmN2xXSjd3Zm84R1JhVWRmVmNTVnRSZ3RXNTNRTldyQUhKQ0lUblhYVmIwamg0ZnpHUlZIM0QzemJrX25NdTE1Y0RscjFMUU14QnZPQjFZc3I2YjR6Ni1LNTZLS3FWM1Y3T0pVaVNyZ3lZZTl3M0psSzNmbmtMa2lsbUN3RGJXMlUzY014YVlPaVk3LU5OWkJobFZQOHRaRWZ3eWYzcDRIZm5BNkJyX2t3OGREaDJjTFFmT1N5RlVMUjNOQWdHZy04cktfQTVlUGhmejhkX2gxY1JSQUxndHU3NThIVnNtRmhkbEp4bUxUdVp6SUhPUFYwQWw5d0l5TmdCNTcwdDV1dThPZmkzdUg1d2sySjhSakd3TlZobC10NU1ycFcxMXZGLWpMSzd1ZGxjZ3BQdDNNYVRLWmw3RmpWNXVRZmNGb1BPSHRUa1Y2RDhHVlhKdW85U0l3MTY4aURmdExyRE40b3ktWm04WWtqYjkwcE1qRUdKWTVoeHcybU8yT2FkbllRdVRQX3pnaWNKWkVWcm5PR3pFVlJYaXRQN2QwSVgyNnFFekhIU2w1eVNURkFvUjd6QjlPNV9pd1VzcV9pR0p4Z0R3TVVZaDJwWm9UcDJwMFRqQzlqZnkwMGZ2SEhGaGh6MmJ5dXQ3X0MwSTVMazZ2U0JyRzBnRzJtUktvSHJndnFsWUFHVHVfaXBSMDVyR3NsNks2XzdGODdtLWdJVF9TZzNVRlY2aG9IMzdQS3dzMG5GSXo1dVY3WGFuRVUxU3VJWDZJNjJPR1hiVXlGVjZVRkhfVkNWWlV6NzVqUjZoaDJKZ1RqbUVPV2d3UkRUeW1fY0RUcUtXV1F4RG1DV2NlNi1vOUlZQm12SEMxaUZXSUxadC0tMjQzcTlEbVd0M0otWW1CYXhhaC1PY0Juak9GNzhILXgwalgwbmJRTG9mNnFCVkl4ZkhjMDZERGZ4SlFwT0xiZm9uVFVPcURKMXJfdE5mbnhLYW5pdUVrV1MtUllhd2JMMHRHTmdVN19sM0hmX2ZuQ3JIRzJnXzg4LW8wU3NyWFMxcHV0cW1jVDVkbGpDVHFrejhPbV9lUHZQclhPWG5aYnBWeE5WSXM2U1ZnMm1iLUtMRkM4Vkp5ZElDS25NalBZTi1jWU5oYmxtQThjZkE0NmF6MUUtU0NuMjhFYm8zME9OV1FPUHlLY01nMDVVTnludUFsM09zNmRBd3I0VXlvS25aSWVRbG1LdUdkX2k1R2FzcVZGSjV1UmJ3RHF3WnBIbDBLQnVFM19iMHpoOVVGd3hpRnFFNlJHY05UOU01aDI4TW1RVWpWLV9HQXc?oc=5"
   },
   {
    "title": "정의선 현대자동차그룹 회장이 13일(현지 시간) 인도 뉴 델리에 위치한 인도 총리 관저에서 나렌드라 모디(Narendra Modi) 총리와 현대차그룹의 현지 성장 전략을 설명하고, 인도 모빌리티 산업 발전 방안 등에 대해 폭넓게 의견을 나눴다.",
@@ -161,6 +705,22 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JSWxnNnctdE1SeEhSY0RIYjZVOWQ4Yi1YbGV0amRiYlhReDgzMndiSE1jcWdjTEMtbzRrX0ZaNTBDQjUxSWNCSlNxcDFVV2tUVkFkRDkwRXNpRFhaTU9WRzdaeHN3aWxuX3FKSw?oc=5"
   },
   {
+   "title": "‘베즐리 날고 스펠맨 넣고’ 현대모비스, 13점 열세 뒤집고 KCC 격파",
+   "source": "점프볼",
+   "tag": "모비스",
+   "date": "12.20 01:49",
+   "ts": "2026-12-20T01:49:17+09:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wSGZhYU1UcDFwUFFMdnJ1VWRyNmtHeGJOMVVvZkFkZFdKMHVsWFR4ZjZrRmdSMTV4R2kzc3BlZ2pXQ05GN2NVREVJUGtjTjZBenZuQkczRkM0bDdPbUVrM1ZqVUNMd29KR2pvYzRkVzJpTXZYcjdv?oc=5"
+  },
+  {
+   "title": "사업 효율화라더니 설비 반출…자회사 감원만 직영의 9.8배",
+   "source": "센머니",
+   "tag": "",
+   "date": "12.20 01:48",
+   "ts": "2026-12-20T01:48:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNNVptU0t1TVZlVmF0ekU3dm14Q1VzSHkwdktjTWxYWU54Sndrc1diZHF1d251cXhla1dXQjlqUzJwZTBiVFd3NTBUQ1pRTTZhMktMQV81Z1gxaDdfX1J1ZGR2bkJyb251eElBNw?oc=5"
+  },
+  {
    "title": "현대차·기아, 루크 동커볼케 CCO 디자인 아카이브 전시",
    "source": "전자신문",
    "tag": "현대차",
@@ -177,20 +737,36 @@
    "url": "https://news.google.com/rss/articles/CBMi8gxBVV95cUxOc2JuOHB4SVpuN0E2QUkyNjhCMG5sR1dYR01UbENISFZ6b2RUQnUxQnNvQ250aTBhVzFSRWMtV1dUUzFjUGNCQmdZZ1ZldzdlYVN0TDBWV0dyQXJkS3F1QVhSdUhBMFdVRzNRTVJKUWlvaHU4Umo5M0hyRF9OeWNpblBOQVJuMmt6cG01MEkxWFRLbFh6bk9lWjkzbGZHLTUwamIxdV9fMHRZQkRwVmZ0SGNJQU5tVjJiZzlHYnVjbTNYd3RfcHpLbGdpRHc4eE1kby1xSkNpTnBZQlpVOGpLWlJPc08zTzlSY3NuZUctUlZoQ2xWUm9IQ0ZKbHdYTUw0OEVndFJ0czJOeG80N1hxSmxuSURwTFhxX2hRMUJ1aWhYU3FTTkhKUVh4d3IyQXFpNEJPcEdRS1VheUpzZHdZWlJoMmRPaGg1NHFMV3lQdWlHX3RlZ1RLY0tBeWhUSFdlMEN1Sm5wOFJQVVEzeWFRUkhsTG1NRGtwUUtwMm9YbHo4MzJLdmlBLWoyN19aR0xmYVZ3eU0zMEw0bDNyNGNWTjdsOTNIQ2o5YXljZjEzVHdzQ01WN3l1TVVBMjBHUFVRN2lPX1NyODZJT2ZfTVJWWlhMMlFDazVfTWEyUGYyLXhBX2lKejU5cE5WVU5BNDNRRmlCVzRsZUNBZ3B2TU9oa2pVNlUzRG9oYnVySWJjTDZ6bkVHMjJpMXFjNDZaaklWekNTZTdHRG5SSGlaTWdWbnJGaUw1cHFKY0FVVnIxTFIxQUIxZ1pmUnlQOUg1RHlYeHdGYTI3N0ZXTF9Jc3ZIM0xmQk5GYVcyOWdJX3daZXVaLTRBbWRVQ0FHUnk0WDhoZEh0c2J0QWRRdXRyV2RRb295c1RWMUxjMzlLcGp1RkRmNVVSYjlVYmxUZ19wcEY4R0IyU1lMN1RHcEZveHpjWUF6OFZsSDJlQWhNY1kydHpfSVRHS1B4SDFiOGc5c0ZadkRMZ0N0TmhCMnFjR1ZyV3hoeDNhbDBWV2RoRWlQRDNRZkxlbjJ0UGRrTlgxSnBwU005V2tia0ZETjdoUEQtS0w0N1p3VmUxQUM2MHVMbjRfQTh3ZEUyYmc3eW0yejh4dlY4ZnlRVTZXb25pNXFnWF8yc3FvNVloVGFfR2lPbnQtNU9HY0EyNlIzb2NDOVVYdThtbEdvd0Jpb2VuaTNaWHU3b2Y4RjF1Y1ZlTUl3TUVBVkpDd3JWMGxKZTdPUDVYbm5leWtsTEd0aUk5NWdmd3FKYmo4YXJ3dkpzMmFTRThMNGlRQndaMzgwbEx1NFNoamhCeHdjQ1BOSmJkdEhMTmUtVUhSeG9RaVF2SkNFUTd0Nm5Pd21ZbjljakZZTC1ud1ZHQUJNZFctT0FETXJ6Nk5WOWdxU1dMTHNyc3RSRWJCWHBaOFlsZEktdjhnRUgxQnEwZU9nV2JIX19HR2Ytc1ZSeHhzNGRwLVBlckpXRWZzZXdhNnJwU2Y1VXlqNEpsUEpud2FuaGNqUGkxMEJfSExZVE9tWWc1VnA0TVhvMlhJMWVNT0gzSVFGMTV6MnhrcHA5U0NMVEd4SExqTXZ0X0pTMGlYOGYwYlNzQy10WkNJUVhzNjhWSU1FcnBFWkZsTndVdDZtZ05ZRU5uNWRGVDViRndBcjhrZ3ZDR2cxNElmbWowN1VCSWc1dTlCMktLSFY3MzNGN2c5Y1pNTGk2SmJJQ20wV1pJLWNZcTh5MDAxVUFCOE9FWGJYTG94a21wck1DY0pESURjYXJ5cDJ0d3l1cHpvWnB2MFZFbnZROWpLY1ZNNFU1RmlaWUNubFUyZEVJSzNkVjNHOFpTSkV1S1B6YzhLTkhocWJrbVFSRnpGb2xXVm8wQ0s4N0ZOenZhS2tOWkhZb2phQWlTdFc4ZGNZZm9JSTlwTHNheUdDTTBVVjVUem9WdW00RTZ1Nk0wNUd1Qk90cU9ITXl1R3VPb2NFWFJhdHRTZHVTcFA3RmZBNXNBNkFDTzB0cDJSaGRLaG9KMVlHQi03M1psc2FvQzdvUjdkd1d4aG5KQ00xT25pXzM0TlpIQV81clR3VjdxRUxOMjl1TkVFUlFaUkp1MzNhV1AySVhSZUhqTUd6OXJ6TVAtbmNPZHllaG8xUEZKWENSSU56aVFXOXRFakhHQmZpRkdmM1VDWTVUTUR6U2ZUR3BocGp2M1pPTTQwbVo5ZEE?oc=5"
   },
   {
-   "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-   "source": "다나와 자동차",
-   "tag": "",
-   "date": "12.20 01:05",
-   "ts": "2026-12-20T01:05:48+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wcDF6Ni1RT1FUT2hKaV9laFJEejA3RHY4cFBGZFl3VURLNW9MNHB5SDJMdzNCSmdaaEhaRHNRZFBiSUhyWGhRc2lJM0g?oc=5"
-  },
-  {
    "title": "기아 PV5, 글로벌 담배 공룡 '필립모리스' 뚫었다…필리핀 첫 수주",
    "source": "더구루",
    "tag": "기아",
    "date": "12.20 00:00",
    "ts": "2026-12-20T00:00:50+09:00",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3TjdZdTVuOHBzQ1NUVmx0bU5sZTlKcC00ZllOTkViLUxkQzBiLWxyaW8zWUxGdXV6eWRpWllnN0ctSlJiMzdVVG9RbjdZenBGcHhDYnBTRVBuVTZNdi02Um9mQQ?oc=5"
+  },
+  {
+   "title": "[게임 리포트] 위기에 놓였던 현대모비스, 위기를 풀어준 오마리 스펠맨",
+   "source": "바스켓코리아",
+   "tag": "모비스",
+   "date": "12.20 00:00",
+   "ts": "2026-12-20T00:00:47+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wSEVkVnlhaWxyeUh2RnBsR3hZNi0yN29kcmdCXzRuYU50cnhMUW5pMUJ6Qng4NFhxZTZnTk50ZHhRdlR1NDZ1clhhSXh0RmtyaElBTEszVlYzUDZKV2ZiaFlLS3pJNllfaHRTcHJxaGhTQQ?oc=5"
+  },
+  {
+   "title": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관심",
+   "source": "더구루",
+   "tag": "건설",
+   "date": "12.20 00:00",
+   "ts": "2026-12-20T00:00:07+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRGxZczlOcC0tQ28wMTE0Y0hEempYNElmWWl6cGJ4WjAyS0xPdFNPMnpONlp6RGxzbkJaT3ZjdXFlN2o5bUd1OWoxZS1SVTFxRWJmaEpMT3hxcjZabl9TVnp3bw?oc=5"
+  },
+  {
+   "title": "현대로템, 코레일과 5541억 규모 EMU-260 납품 계약",
+   "source": "https://www.newfilenews.com/",
+   "tag": "로템",
+   "date": "12.19 23:53",
+   "ts": "2026-12-19T23:53:23+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oblN3R0FQUFVLeURDakg5eHRPNHk0OVhtcGt1ck9BZGU4TkJkdjBqeWxmcjhzcTdqUnF4UG1DU3dZWlBmOHNkN3paTWQzenpRU1FHVi1jYUlmak44dG9kU3dRSW94a1NQLXZqcVBn?oc=5"
   },
   {
    "title": "\"BMW i5 M60 1억4천인데..\" 기아 EV9 2026, 6천 아끼고 7인승이면",
@@ -201,14 +777,6 @@
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYR1diRmd2ZHBSbHZ2NmpPYVVOd3VuSTJsTThfQnlxT3d0SzRqdXNUZGVHeDZSRm1WYXlmVUV1UXAtS1c0Wnc?oc=5"
   },
   {
-   "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투자…내년 3월 착공",
-   "source": "IT타임스",
-   "tag": "그룹",
-   "date": "12.19 22:36",
-   "ts": "2026-12-19T22:36:07+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GcTY4QjlwcV9sSUwyR0Rad0M0aG51R0RkUE1ZU3NRa2FJcWhtWXRlV1MwR05YN0otUDZNdnBnMTdXZ1pzWjlURHVvdXlmOXpabWxVT1A1dlB3S2xUaVY5U1djdXY5Q1g0?oc=5"
-  },
-  {
    "title": "2027 카운트다운 앞둔 타임스퀘어…기아 텔루라이드 터보-하이브리드 전면 노출 [TF포착]",
    "source": "더팩트",
    "tag": "기아",
@@ -217,12 +785,44 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xNzY4QW54Sy1BUEdjRkR2T0lyTFVncW5CVm4zUnhXWF9yUE00c0EwOUI0OGozbDdUV2VuYXlDRWFCVFN5RjctekJORC1EUlQ1R2ZrZ1BDeU1zMWZQUlHSAVhBVV95cUxNSnJnOXFKWHdDV0FYbjMxdWxDdWVJR0ZadGRzWno1ZWZOZ3NGZGFNNzRZTGZweXFBX0FqWnF1SFgxQ3liT1Z2dE9TWEVkbk1Oam9zY1NIY2tR?oc=5"
   },
   {
+   "title": "[기록] ‘3점슛 8방’ 스펠맨, 현대모비스 외국선수 중 최다 폭발",
+   "source": "점프볼",
+   "tag": "모비스",
+   "date": "12.19 22:30",
+   "ts": "2026-12-19T22:30:51+09:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LXzFSN0tyTFBqVkFsUVZhaHdHSjRpaVk1RTlKM2VTYU1LOHd4THlYNzIwMVRTaXlneEozRGRLSFRVODhtQzVwcUdJLS1IVUxvS2RrLXI3SzVYQklkWGRacHUyZ3pzckt6b0hQeGQ2QXhpOHh2ak9V?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조로 늘린다",
+   "source": "머니투데이",
+   "tag": "그룹",
+   "date": "12.19 21:59",
+   "ts": "2026-12-19T21:59:32+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tUUprZEg1LTFxb2RUcUNUdmw5aXF0ZU5ZeHhWbnBqMnRFejVaeFI1X1RDTU9jTkZHNmRUZEtGVGhmc3huYUxtSG9URlFjM1p6b1BXYTVsQS1GM0NRMkdJN2Z0bGNkNHZiVDF0Q9IBckFVX3lxTE0xMmxQeW5Rcmd4eVUydDNMeUo1N0NxVTR1QTRCTG5aZzhGci1zVE56NmJUQk9WRXNTWWNBd1c0YjlDUGVNXzNXSzFjNlZjWmdDNWFGel9ETHlMVDcxcEtLcG1fa1hkc3BkRjZCNzJsTFdTUQ?oc=5"
+  },
+  {
+   "title": "[기자수첩] 1조6000억 쏟아진 경고음…현대모비스는 왜 분할을 멈추지 않나",
+   "source": "센머니",
+   "tag": "모비스",
+   "date": "12.19 21:36",
+   "ts": "2026-12-19T21:36:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82cDN3LUp6Um85NzJXTVRDdXBTeUZGRlBQSENEa2oxOGtJZkpLRXRtMm5odVVZcW1rSlEwd19xTlJWN2dxMG1iT2tWYVBZS0pXMUpyczE4ejFfU2pTb2NCTmVPcjAwOURjZVp3QQ?oc=5"
+  },
+  {
    "title": "현대자동차, 후륜구동 경주용 차 만든다…프로젝트 N GT 개발 착수",
    "source": "제민일보",
    "tag": "현대차",
    "date": "12.19 21:28",
    "ts": "2026-12-19T21:28:10+09:00",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ZE1kamVCbzFTUExyR3pDZnhzVEk4b0NmTGJESGQ0M0dDNVFLSUV6RjNnM08xQjdkR1lFbERQR0dDa2xDb3hqMnZhSGduQnFPWTVaS1FUY3FYS2ZYYlBjc1hXOVFIMEE?oc=5"
+  },
+  {
+   "title": "글로벌 AI 데이터센터 전력 수요 급증…10조 새만금 사업 직면한 과제",
+   "source": "센머니",
+   "tag": "",
+   "date": "12.19 21:21",
+   "ts": "2026-12-19T21:21:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5meHhUQm4tZmtPOTU5X043Z0FvMDZEbG9VOGFzZTZYdzU1QWtINnlYejJ0OE5XRVIyZ3EtYU1OajhXTnpGY0VJWGhIMzhra0lReXdFYWpSZFFDWUpGWDhIUmlYUllSV0hfRVJZcA?oc=5"
   },
   {
    "title": "현대차그룹, 임원 232명 인사…완성차 기술 경쟁력·미래 신사업 실행력 강화",
@@ -257,6 +857,14 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16NVd1VHRDZEhYc2Q2SXB2VFNmVGh4SUhOZzNvTjdYUFNMUlJyTzJ3bi1XQUNJUXJtNmF1bkJqY0RuR0M2WUdNS0t6TkxtRU91WWNQRm1vaFlaWGMzOXJfR3E2dFIzTUk2UWc?oc=5"
   },
   {
+   "title": "한국내화 매출 10.8% 규모…현대제철 고로 정비 계약, 연말 종료",
+   "source": "데일리연합",
+   "tag": "제철",
+   "date": "12.19 19:10",
+   "ts": "2026-12-19T19:10:31+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oT2FPcHVkbW9fWk9fWFo5T0xpREhNVTQ2ZzZkQ09idnc2TVBpR0FVZmtFUC1xNEwyZ1JWQm5MbURwVzNYY2sxa2h0akhNZDcybUgwWlBaRFBnSGVpcWc?oc=5"
+  },
+  {
    "title": "현대차 아이오닉 3, 유럽 안전성 평가서 최고 안전 등급 획득",
    "source": "국민기자뉴스",
    "tag": "현대차",
@@ -265,12 +873,28 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TWVh4ZVNqSmN2c29OSVhWNk8xWWc3VnRMcTVnRjRZdGJaV181eHZvOFVQdUoxMF8zaWxTQlV1OUt3UjZNYlV1SUU1bmtGaDZOTTBhYlVyMWhrbkNHYm9uaEppQTXSAWdBVV95cUxQbDJ6ODZtYlB1R1I3Z2ZRcllNUlZ1eUlseTJxTkdYNXVFZ2xJODhPV1VLUVFOQzh0RktfQ0RjLVhUbzliUktHREd4WlpWMEE2MVhEeDlSYkxvMXgxTHFOSHlRZHkzaFd3?oc=5"
   },
   {
+   "title": "현대차그룹 새만금 AI 데이터센터 내년 3월 착공",
+   "source": "국토교통신문",
+   "tag": "그룹",
+   "date": "12.19 18:17",
+   "ts": "2026-12-19T18:17:19+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQMWxqWnNQaUdzRVFhcnZneGcteHQtaDNRRThTdkRXdUM2OEJPOFN6Xy1yNzJvSUl2cmpUOWZwZjFCZTVyc0NfcHBNZ203REwzNmVGVnBDdnQ2MUFUS1g4X18xaXM0WjA?oc=5"
+  },
+  {
    "title": "'국산 전기차 난리 났다' BYD 돌핀, 기아 레이 EV보다 싼 가격에 출시",
    "source": "다나와 자동차",
    "tag": "기아",
    "date": "12.19 18:08",
    "ts": "2026-12-19T18:08:10+09:00",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mLWFXanVQWXJCcmFFZzlNZFhQdHhZZmk2azhmcVhoTjVRemVMc2ZSNWZWcXJmNkQwU19ZMFVzSDZ0UjJjbVNaQnFUSmE?oc=5"
+  },
+  {
+   "title": "현대모비스 램프사업 물적분할 예정대로…1.6조 규모 자사주 매입",
+   "source": "머니투데이",
+   "tag": "모비스",
+   "date": "12.19 18:04",
+   "ts": "2026-12-19T18:04:54+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGSWEwTmRoYjgtMFdVd1ZNblBWdUF0U0s0cklQaW1MUXJ2dENPdlVqbDlUMGZlUEtXN3RqOUtuVFNzd21fOFVBMjI4NHNsMWlKRXcxRDRUdzJfTFZicUwxdkRjRDBSX3lQQ1NMQ9IBckFVX3lxTFBWdFNReVFFN2tQNmJOX09nY0E4Umg4bTdQSDY3aTlhaUxwWm9XVnliSGtaMWpVRWpKOTRIVTlpTTdCMmtyU3VCcDFZRWxNaEZFTFZjVml5TmNyZ2VLal9MUS1PVGtzZlE4SGw1V2dGaDE2dw?oc=5"
   },
   {
    "title": "[기자수첩] 현대차 10조 투자, 새만금의 미래는 '원팀 행정'에 달렸다",
@@ -287,6 +911,14 @@
    "date": "12.19 17:55",
    "ts": "2026-12-19T17:55:51+09:00",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnbWl3QWh2LUNlWVZpMnNoeWZuYUZhRktwZUJTVmxQdjNMZ1hhMU1fckZFZXNqMS1PMDBmMlFTLTRaZElFdXBCcExkVlN6em5FTmhEWUp3?oc=5"
+  },
+  {
+   "title": "'96점 폭발' 현대모비스의 부산 나들이... 화려한 공격력 뒤에는 서명진이 있었다",
+   "source": "오마이스타",
+   "tag": "모비스",
+   "date": "12.19 17:40",
+   "ts": "2026-12-19T17:40:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HS05tU213eXNEU296UnFiNlBHMzZjdVNTdUw2elFuTU95dmFhaGJybVplOFdHV0xWZkV2M0I1cGs4cmVsRHotd1p3TFRmSVNQMTJ0SDdRQWttb203dEQ3SlkyTXNqTU91SnVWOW9lcm1sRW42VGxrTG5xZUl1d9IBdEFVX3lxTE1RUnIyRUItTmlvbkxmaGRYd1UwbEh1ZDh3N01pWTY1NXJHWWdhZVBTdDBwaWJTQUFRRmVCYVc3SzkyWVc0V2RyZm5QUV85WTNSbzVuQXhHWnNmTmp0WVpwM3pvbEF3MUZzV3dVVHRvWkxxUkhJ?oc=5"
   },
   {
    "title": "보스턴다이내믹스 아틀라스, 현대차 미국 공장서 100번 중 98번 성공",
@@ -313,6 +945,62 @@
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JQmpVYVVoOUd3LVljVlVlbkJLVXZKZjFQdDhXMDEzWUtjelhsRUhsY3cxNkpwZXc2M1N3bjNJV0pZQ0hnN2RwbEhtNHJrOUtYTFlIRmotMEMwZFpqU0NRdHk1NDY?oc=5"
   },
   {
+   "title": "부상서 복귀한 현대모비스 베즐리…승리 원천은 ‘소통의 힘’",
+   "source": "한겨레",
+   "tag": "모비스",
+   "date": "12.19 16:53",
+   "ts": "2026-12-19T16:53:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zZHo2ZTlzM25DamR3MHI0OHJJTHh0cHBLRHB1WGVZUGZ4bld3TVVqV3kwd0x3QmVkWlI0Ml9uVkNmeDltN0tENXp4Qmh5NXBfTXlkMjZqVE5QeXpnQkFmQ1hieGptaGZvdXc?oc=5"
+  },
+  {
+   "title": "'베즐리·김승우 살아난' 현대모비스, KCC 96-80 제압…스펠맨 3점슛 8방 26점",
+   "source": "제민일보",
+   "tag": "모비스",
+   "date": "12.19 16:49",
+   "ts": "2026-12-19T16:49:41+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUd0VPTHF1cTgwbVFZdmJNUVQ2UTZfS3pqRzRCRnJXbXFjbGtHV1U0RFlGdWliNWhaTFBzczloOUUxR3JQdExIWjgxUk91cUtPSkwzeHpPMC1saE15eEVDSnM4Ym5lYkk?oc=5"
+  },
+  {
+   "title": "[AI상보] 스펠맨+김승우 3점슛 13방...현대모비스, 13점차 뒤집었다",
+   "source": "뉴스핌",
+   "tag": "모비스",
+   "date": "12.19 16:35",
+   "ts": "2026-12-19T16:35:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTT1lIdHRVT0pVRWdHcjRuOG0xZV9BZHJubHlxUnFWSmxpdFdrMlFOVXNXRzJQNWd0bkpTeUtsVVhpY1AxRk1SZXhRTllFN0pRRXF4elJNRDY3ZmMt?oc=5"
+  },
+  {
+   "title": "'스펠맨 8방 신인 김승우 5방' 둘이서만 3점슛 13개 폭격! 현대모비스, 13점 차 뒤집고 KCC에 96-80 대역전승",
+   "source": "머니투데이",
+   "tag": "모비스",
+   "date": "12.19 16:20",
+   "ts": "2026-12-19T16:20:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6NkdqWE5oalh3X1ljWFRzM1RoN01OSk03M0x1c3diTFVrSmVRVExaVDJRQzJXbGhTLVZvem5YS2JZa0w1OEJKZ0JOWElqa2ZlUjk1LVp1anJpT1lsdU1JN25ZSGE4OFV3QWfSAW9BVV95cUxPY3I5bkxsQ1dQaXlja3J4elM5WVBwUmpmN0pxekNrOW5XRm00UmlNZ1p2amdDa3RFdTJTTEhsQ2lHSXFnQUQ2Z1g3R3ZvRzNsVk9GVWN3VnZxRVo3Szcxb1NHLWZJTTc0TTA0M0JtQlE?oc=5"
+  },
+  {
+   "title": "“車 입고 전 상태 파악”…현대차, 원격 진단 기술을 정비 서비스에 접목",
+   "source": "헤럴드경제 미주판",
+   "tag": "현대차",
+   "date": "12.19 16:18",
+   "ts": "2026-12-19T16:18:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZUmpTaDJ6NW9CMk83Zm42SldfcUh6eUJsWXBnOVV3WWduek4zWGxLZmdQNmJST09JWkpUQ2xhdU03VWhXN2x1OWlDNzR6cF90djBqclJxWFJ2cWtORUNzSw?oc=5"
+  },
+  {
+   "title": "현대건설, 올해 도시정비 수주 15조원 돌파...업계 최초",
+   "source": "뉴스포스트",
+   "tag": "건설",
+   "date": "12.19 16:15",
+   "ts": "2026-12-19T16:15:53+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GOG1tOEEtaDFtT05jZHMwQ0ZDWEpnSjdWTDNtcmhCUGxmYkhDekdsczltUE9nV1lYVWFhczBjX3VkYlFkUG9wSEZpVjV0RkktQ2xTRng4YWFYSmZrSFFVWWNmM3BHaTFQd1E?oc=5"
+  },
+  {
+   "title": "[화보]현대모비스, KCC 격파",
+   "source": "점프볼",
+   "tag": "모비스",
+   "date": "12.19 16:04",
+   "ts": "2026-12-19T16:04:25+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DYk14aGxiZGMtR3RlbzFSeUMzOFhiN29yRFlNN3gxbjllSE53cVVQLTdpcHEtRS1tVzVGYURvMGFTUWhfS0xtdVItSWdpeVlqTmpTX0tHMnlITVRtY2I0cE81ZFMzaWlZWHZZczZXSEI?oc=5"
+  },
+  {
    "title": "“현대차도 후륜구동 스포츠카 만든다” 프로젝트 N GT 개발 선언, 양산 가능성은?",
    "source": "Daum",
    "tag": "현대차",
@@ -321,20 +1009,44 @@
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tRVNLQTJGU096TnRrX0hpY2N4T1dPZnFYOG5BeXkxS0JoZTBjbHJPNXpfclNuRUkyeXFwQ01FT2dpMTR2THc?oc=5"
   },
   {
+   "title": "[경기 후] 양동근 현대모비스 감독, “선수들이 너무 잘해줬다” … 이상민 KCC 감독, “3점슛과 속공을 많이 줬다”",
+   "source": "바스켓코리아",
+   "tag": "모비스",
+   "date": "12.19 15:51",
+   "ts": "2026-12-19T15:51:07+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41Tzl4WnQ0SnFjOG9Jc0YxZHVudHg5ajFRZmdYeTNWR1pRdWZvTGFMZkZZTGdPMjhoMi1rVWlMQzA5LVVUck5XdGJndXl4RllMUjNMVXdDUXNVVlg3d2pDTzM5Nnk2N29QVm4tV1FmQW9rdw?oc=5"
+  },
+  {
+   "title": "스펠맨 3점슛 8개 폭발…현대모비스, KCC 잡고 원정 5연패 탈출",
+   "source": "쿠키뉴스",
+   "tag": "모비스",
+   "date": "12.19 15:47",
+   "ts": "2026-12-19T15:47:27+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wYnk1bEFFcG53bGlyUXB2VU1XaVBIU1Q5YzhNdjc4ZkNiY25mTGJ0T2w4dWp6Y2dtakR3YmRPWjhnZGVpTnVmMy11Nm14VVBadmhyTlh0WWRPVTRwemUwdlBRZw?oc=5"
+  },
+  {
+   "title": "[BK 리뷰] ‘외국 선수와 국내 선수의 시너지’ 현대모비스, KCC 격파 … 최근 3경기 중 2승",
+   "source": "바스켓코리아",
+   "tag": "모비스",
+   "date": "12.19 15:34",
+   "ts": "2026-12-19T15:34:24+09:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vZFQtbkhMNTFKbHd5eDhSMXg2NWF1RU1jeUdVdExNYUhSYUxaSGdmbTZCUm81dzFpcW9aV2hYa1JScXdoeHAtTGV6b3pWZGR2ZkZJdEl4dmhVRE9WY1lrN05oS08zdmV1VTRFcFAzUkVYUDV5Z280?oc=5"
+  },
+  {
+   "title": "현대모비스, 1.6조 매수청구에도 램프 분할 유지…자사주 대부분 소각",
+   "source": "뉴스투데이",
+   "tag": "모비스",
+   "date": "12.19 14:50",
+   "ts": "2026-12-19T14:50:08+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WcVJITWJBZ1hoWW96NnVDVm5yNGwwWHJpeDZqcUhHalI5UzlVRGNIM0VfbXZsYkZUS3Y0UXRYbjVaVFBTd1BfOGFDM0NRLWt4S0pILTFYR0FfZ0UzMGc?oc=5"
+  },
+  {
    "title": "디플러스 기아, 임금 체불 위기… 선수 보호부터 경영 정상화까지... 스포츠ESG로 재도약의 길 열어야",
    "source": "STN SPORTS",
    "tag": "기아",
    "date": "12.19 13:47",
    "ts": "2026-12-19T13:47:27+09:00",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04NFlXNjRVb2toMXF0alRwcmxjU3pSVVRwcVNlYnZRV2U4Rl9CaTc4cVpnSG10NEpvOGsxWHFiOElQczZCZFZ5UEZhb08tbjByeTE5bW1ydHN3Vkg0M1dtenhXU09xemhRM1c0VmQwYw?oc=5"
-  },
-  {
-   "title": "현대차그룹, \"새만금 AI 데이터센터 투자 10조원 규모 확대\"",
-   "source": "게임톡",
-   "tag": "그룹",
-   "date": "12.19 13:27",
-   "ts": "2026-12-19T13:27:35+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80aDA5TUxfZXVZODM1VkFONVE0M3RKSTM3WjV3U0hRd21pSWl0UzlZU093SUZsOEhhMlVLVjktT3VXTEY4QlFURzh0Y1ZKeWtzZnBwMDctOFlzYXZzMnNiV1NBSGNTVVB5V3k3NA?oc=5"
   },
   {
    "title": "[자동차 산업 글로벌 상생금융]하나은행, 현대차·기아 협력사 해외진출에 4,000억 금융지원",
@@ -361,20 +1073,20 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tVmRVaXBTVEowcnAxQ2lWX3l1SXZpQTVRVUprZTRQTzJVd1BiZi0tWTNTVUFLWmFWeEtlUmZCWnh6OHFVXzNQOXBwTS1EZURnWXhpTWpFb01id3F0RXdOcEJacUQyeVQzRHRBbg?oc=5"
   },
   {
-   "title": "기아 베트남은 고객이 카니발 로얄 하이브리드와 카니발 하이브리드를 개인화할 수 있도록 지원합니다.",
-   "source": "Vietnam.vn",
-   "tag": "기아",
-   "date": "12.19 10:54",
-   "ts": "2026-12-19T10:54:25+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODA2cnF1UmcyajBYazFkRDJyel9GSzd5N1NwdlNaQi15aVBUamNlMldvQS0xVUlIY0h6WUdNUVc1blV6U3FJVDkxYlpzX1lRN0ZpS2d1bVRCQzZUVjZYN0xrcFZyZ3NXVkV5R01nY1JVMFk3ZTd0MnllQ3lHeHNycHpVSmNRbmVaTW5wN1p4ZjNuelA5VkJJOF9BdUItdXNxM0NCUTI5ZVdzR2RLdnp5NXhSeEtWWnZ5?oc=5"
+   "title": "현대건설, 부천 중동역 동측 사업 확보…도시정비 수주 15조원 돌파",
+   "source": "데일리포스트",
+   "tag": "건설",
+   "date": "12.19 11:05",
+   "ts": "2026-12-19T11:05:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtXzg0VnRmZG9PUFVieUxGRFFOb2Z3NWNCWWpqd0ZFSzcwTW5CQkEzYTNJTXF3SG1YYmQ4bl9NaTVjVzdReVhKalhVaG4xZFk2Uko3ekJJUk9OUVVFblJkcjFMci1wYTl3bzUxZVBwZ9IBc0FVX3lxTE9RQTNOWG96ZUxxWnJ4MFp3SGlSMjM0TWtOdWhTOFNlNUJuZTYzZjc2dnRKWUV2Q3h0NWdUbDRMUlNCZFAxejdMOUVWZVJvYk9FOFQ5SVk5c3VqQ2ZjejdFaFlrRXBNdkc5OGZDTG9pWjRhZGM?oc=5"
   },
   {
-   "title": "현대차, 새만금에 13조 피지컬 AI 밸리 구축…로봇·자율주행 속도",
-   "source": "서울경제",
-   "tag": "현대차",
-   "date": "12.19 10:14",
-   "ts": "2026-12-19T10:14:35+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lYnZtWHpEWnEzcW54d3lVNUNlWFFrdHYySktGcFM2dDlianF5OVUwTXVEOWJwLVVBX2g3U1ZhN2RZMnJJSHJYYTdnenpDRXgyN1HSAVNBVV95cUxPU3lWOUtOdWI0RG1aYktpaUNQRGxlM3RBazRhOXZmT2JBcFNhTndmOWRMTk0tT2tHeFBGdFdSY2E3UXNLR0tVRGRTellEZDg3MktlRQ?oc=5"
+   "title": "[BK 프리뷰] ‘상대 전적 1승 1패’ KCC-현대모비스, 균형을 깰 팀은?",
+   "source": "바스켓코리아",
+   "tag": "모비스",
+   "date": "12.19 09:55",
+   "ts": "2026-12-19T09:55:17+09:00",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44VDltUnF5UkpFQnFWN204NnM4ZzFlblMzTFJxNERlTWd6VGk3M2k4eE8yM2dWY0h5b2JyUVY3MDBTUFplNExFMWZkZGI1Rm1FN0tGLWdxUkVTX0xCaUJFTWFmQ2I0MWtRU2RsUDByRkxrMjlIbm04?oc=5"
   },
   {
    "title": "현대차 신형 싼타페 계약 개시…중국산 GM 뷰익과 4300만원대 경쟁",
@@ -391,6 +1103,22 @@
    "date": "12.19 09:06",
    "ts": "2026-12-19T09:06:10+09:00",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hdVV0YmtkbWdZNlg2ODYzZHF6Z0lGbHlCVXdSYXEtQXZNQWxlbnkwbU1zNThIMjR3UndzcDNfQ1VaYW4wTWJLVmMzN2NvYzVpTmZfX3l0VnVqQ1N4TlRhN2V2WXo?oc=5"
+  },
+  {
+   "title": "[연말결산] 현대건설 사상 첫 15조 돌파…5개 건설사 도시정비 수주 50조 넘었다",
+   "source": "에너지경제신문",
+   "tag": "건설",
+   "date": "12.19 09:00",
+   "ts": "2026-12-19T09:00:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWjZkTjVBekY3NllLSDcySWVhb0t1NUNYcDdXcXphQU91TlFUQUJzTjdWa2J2U2hJUGo2NmtuYmlmalJfUG5DWjRPOEpDcnJNVjZUM2UzU0M5T2s?oc=5"
+  },
+  {
+   "title": "하나은행, 현대차·기아·무보와 맞손…해외 동반진출 협력사에 4000억 금융지원",
+   "source": "더퍼블릭",
+   "tag": "현대차",
+   "date": "12.19 08:57",
+   "ts": "2026-12-19T08:57:20+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51c2kwLUlNSHVaVlUxV2VRal9XWG16RU05Q2lZUnp0RnZmbGJ2Rm8yVHh4cVg1QUJsd2h5UFVPSkZ0d3NpTTNDaXBFRHk5WlZHWGViRnhCNHA0WGVNeWtHeFVNVWN2M1RSVl9z0gFvQVVfeXFMUG5UX2xfRldaQklGYVJOaU5fV20zdDJSU21yRmgyZHZiX1BPckNza1J5UzVfZlEtNnI0ODVaTVg5V0hsNURxXy1BcHpsVGVmZGtjNVBFbWtGZFRjYVR0MGtSbi1lbk1IeEFxejFXX080?oc=5"
   },
   {
    "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투입… 사업 본격화",
@@ -417,6 +1145,14 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNdXdMNGFwbkZKbDA3elpnenU3WE5qSml5RWs5dC1kRDhlb1NhTU1jT0Y1NWx6Z011Sk5nVi0zYnkxaDNVOTlBXzVQbjNWMjRMVFHSAVNBVV95cUxOdFBpbW5Xa0xnVVBkeFFVV241dllFcGxiYWZWNTZJZVdYTFUxV1Y3dW54TDFjdTZZR3Y4SkRfNmlRYjhnNDRYUzRyZ09LR3hsSlNyWQ?oc=5"
   },
   {
+   "title": "모로코, 현대로템 철도 2조 9500억 원 확정…방산은 협의 단계, 협정 협상은 조기 개시 합의",
+   "source": "글로벌이코노믹",
+   "tag": "로템",
+   "date": "12.19 07:59",
+   "ts": "2026-12-19T07:59:58+09:00",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMVdZR01DUW1zc3pDLV9ubWZxY0xMVWZnbnlMMU14YUhZSEI1WU8yMG9kRFowZEItRDBtRDVPTTI0dXhScDVrNWhFMmliZ1RjaUJrcFM4NmNpcDg1YWg3Q1JsOVhZUGNieG9pWjdycmJCcGdxcFhsZW5LSEdGT0FJb0tWZHNxdw?oc=5"
+  },
+  {
    "title": "기아, 전기밴 PV5 칠레 이어 콜롬비아 출격 채비…남미 PBV 시장 공략 가속",
    "source": "더구루",
    "tag": "기아",
@@ -441,6 +1177,14 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGU1lUUm5nSks5MWllajU5T1pnbmtqcTVVV3AzdzNjR094ZUJ6VFppSW96TkV3Qm1UTzlyNmdja3F1N21FZ3ZualJFZUFmdF9QandyTHZTYmhPZw?oc=5"
   },
   {
+   "title": "현대위아 7톤 경량 자주포 아랍에미리트 수출 2029년 인도",
+   "source": "리드경제",
+   "tag": "위아",
+   "date": "12.19 06:16",
+   "ts": "2026-12-19T06:16:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1za1oxVjFha0pCXzlmSHlvUko4dDc1d3FBRkVJYlg1clNsb0RuWG83bFVEdkMwSXl0UFI2TzliTGlBeHhmOXF3Z3Rfa2NLU2J6bWxwTlZYcUE0cnBIRWtGVjJLX2RIMlFyTE1nR2NsUEQ?oc=5"
+  },
+  {
    "title": "러시아 철수한 현대차, 제네시스 상표 잇단 출원…왜?",
    "source": "KPI뉴스",
    "tag": "현대차",
@@ -457,20 +1201,52 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aMGt4M001SmZVSjMyOGZnbVFjejJQVm1Pc01XajBjc0F6TVFYSS13RjRzSlgzQlFGajJJNVl1MEFNR01PY0xBNlpQTV91UHlmZnpWTjluRE51YXJud0Vob3V4ZTlsY3lNd2MxRtIBckFVX3lxTE9uNWg5MUJydVBQcENaWmctU2tDMHBRMV9QcXI0dzlmcHZnZm5ONGNqUHhidERZY2VnTXFUcV9qVVhTVGFoSG5TOEpqYWxldm1Va3hSdHFpaGJjMkNUVW1ZdWl5eWZ4cjdlbV9kd2UzbU1fUQ?oc=5"
   },
   {
-   "title": "“전용 GT 레이스카 ‘Project N GT’ 개발”..현대차, 커스터머 GT 레이싱 진출",
-   "source": "데일리카",
-   "tag": "현대차",
-   "date": "12.19 03:02",
-   "ts": "2026-12-19T03:02:53+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZGZwOUVTQVF6TXA2MWNDUTNyNU9MYlV4T2JwMURrMEgtaExFSGEyejNnOXBNWHRPUm9zcnVjSnBQSmZDOTE3Q3lQTTdUT0IySjZra280ZlQ4RzN6WlhWNGd6T1F6TS10MU91ZV9IcV90bThLMXc?oc=5"
-  },
-  {
    "title": "“재활용 체계 2년 연속 인정”..기아 오토랜드 화성, ‘폐기물 매립 제로’ 골드 획득",
    "source": "데일리카",
    "tag": "기아",
    "date": "12.19 02:57",
    "ts": "2026-12-19T02:57:47+09:00",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiYXp2ZGdrbm1XeE5oVzV1SVlKZlkwS0I1alpQRm9XNGRkM0V0LU43X1RobTZ1ckd2aXlPbWFobWtzNnlGbmZ0d2twaS1tRFFrd1pBSlplTmc3SmNDSHRyeFlvM2J2NDloalo5NmNGalBDbFdiZEE?oc=5"
+  },
+  {
+   "title": "“AI 데이터센터 10조로 확대”..현대차그룹, 새만금 AI 밸리 투자 본궤도",
+   "source": "데일리카",
+   "tag": "그룹",
+   "date": "12.19 02:47",
+   "ts": "2026-12-19T02:47:41+09:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mVENkNUg4YkNucGpVd05FaTJIUnBxMm9HVlViSVhBOTVSZnNMeUZBUzZDYU4tdl91aXBwWVhhUGdkOVBfVUg5TTdPVzJIWEVPMTVaOVM5RGlrQ0N0NkIxbUF4aE45REkybEtlTm8xS0t5MW8xZnc?oc=5"
+  },
+  {
+   "title": "기아 오토랜드 화성, 2년 연속 '폐기물 매립 제로' 골드 등급",
+   "source": "머니투데이",
+   "tag": "기아",
+   "date": "12.19 01:57",
+   "ts": "2026-12-19T01:57:40+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FWWJibmJSVDFnR1VNYW91UVNlRnhmUGRUaWk4Mk9ZME5fTk1mX25GTHZKajZIb1NzMXp2NDdkVjR3ajNmOEloYXNMV3VCNUdLdUgyRGhKTnE4R3AxLWNQak9FUDRpSW05MFNhWNIBckFVX3lxTFAwNHVWdXFhcjFMYVh4bzBtTE10YUhvM2czUllHQk5QTnZTV0t5c1liNnpyMXVHaGJ0bzhDMS0wbVZiZElxMFNXMTVTQjBDTTZ0d3RMN0JVZUs3bE5weVFQMXZvSVh2UzdNVmVnNUUtTzFRZw?oc=5"
+  },
+  {
+   "title": "“1.6조원 매수청구에도 강행”..현대모비스, 램프사업 물적분할 추진 방침 ‘주목’",
+   "source": "데일리카",
+   "tag": "모비스",
+   "date": "12.19 01:32",
+   "ts": "2026-12-19T01:32:06+09:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sYmR1QTJnUnJEUTBMeDdDMThCUEI2Q0tnbjlHR3h4cnJ5YV9Da25oY0FVY212TmNSYzJfdHhmQkpnenRhQjFiS0F5bjRxYWx2SXJYUlk5dmtxRDloUFBXRGhYWXc5cXRfa2U4bWtwWHB5ck5OMmc?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터·태양광 투자 협약 체결",
+   "source": "elec4",
+   "tag": "그룹",
+   "date": "12.19 01:04",
+   "ts": "2026-12-19T01:04:10+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CM3l4QW9saFEyOUlIbnliQkxQd1IzY1hlVWktemVqR0tEX3J0dFJGNzVIa2tuYlFxTzZsRWZWWTVSdTM0am93VWJNWkp5emRtUHlPMFI4ZVRKRGRkQkhvTnlDYTlNbW1QV1c3ajFR?oc=5"
+  },
+  {
+   "title": "[모빌리티 ON] 현대차그룹, 새만금 AIDC· 태양광 발전 투자협약 外 : 네이버 블로그",
+   "source": "Naver Blog",
+   "tag": "그룹",
+   "date": "12.18 21:52",
+   "ts": "2026-12-18T21:52:04+09:00",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYy1KaFBPS29rbTlnRE9hbi02bkpIWFVpenY3aXJKYmc5Mmxzb1ZrZ1JyeWNidUhab0N2djBRcGZCU05kWkE3Uzk5X2REVjZ2RDc5V1JoRktHMzV0TUpiVEJkNkNLUUtJVTVYOWpmcVpyREZ1b21VT2lkN3M3ZGgwVUotZmdwSFhyUEVwZE9STQ?oc=5"
   },
   {
    "title": "현대차 새만금 투자 10개월 만에 ‘시동’…“투자 규모 확대”",
@@ -481,12 +1257,28 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kTGMwM2xYbE43S1BVQ0VZSFd4RzR3WXl6SGFzd1ZDMG1xU1RfcXQtd19hdjVWTDlMZ2VyenUyYUdOUENPWWg3N2w4U3ZsYm83MkozcC1OOWhyaGVyeURPcEtjaURKZjc0VU1GN2xB?oc=5"
   },
   {
+   "title": "[AI그래픽] 18일 KOVO 화성 IBK기은-현대건설전, IBK 리시브 효율 8% 우위",
+   "source": "뉴스핌",
+   "tag": "건설",
+   "date": "12.18 21:04",
+   "ts": "2026-12-18T21:04:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wTmZFMXo2R3RoODVMYVF1dzhTTHBoSzd1TzRCaTlTd3hqLVo4OXQxWVd4bk9rTFJlR0MzRmlHR3dIdFQwWFAyWDE3d01CYjI4ZHpfeThUaGFoS1JL?oc=5"
+  },
+  {
    "title": "자동차 미래는 공장 아닌 데이터…현대차, 새만금에 10조 베팅",
    "source": "재외동포신문",
    "tag": "현대차",
    "date": "12.18 20:58",
    "ts": "2026-12-18T20:58:02+09:00",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tTXdKZWdEYnVWMDdhM2FYYm9Na0YyVjNLbkdQM1pOZldkLW5OSjZVaGtjSmtnRE9vekRQV2lUaXZDWmFWZlRld3o4ekR5LVNiWmZCbVc4d25sQWNDQi1od0pxVEc5Ti1uaUNEXw?oc=5"
+  },
+  {
+   "title": "[기업 리포트] 현대모비스, 1.6조 주식매수청구에도 램프 물적분할 강행…‘자사주 소각’ 승부수",
+   "source": "비즈월드",
+   "tag": "모비스",
+   "date": "12.18 20:43",
+   "ts": "2026-12-18T20:43:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FbmtrZktaQ1hJdlh3dkxLS3ZaX2pXU0M2cDFCejZVZmQ2dFVtanRUdnU2bmN3RmZHTkh6NTNpSFZEXzNSMDB0Uy03WUp0el9vWW5UREtJekFRTXRSY3p6OF9raVJnNG5VNFpz?oc=5"
   },
   {
    "title": "하나의 작업을 처음부터 끝까지, HMGMA에서 한층 진화한 아틀라스 | 영상미디어 | 현대자동차그룹",
@@ -505,12 +1297,20 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05WVJ3N0ZaT3RyMjVJQlJPY0JURGUzYjl6RmYwVDNqSEMzZEkyVFdXeG1qcC1RaFpsTGdUYllPSG9YSzlHcVJydGpCYVFCdw?oc=5"
   },
   {
-   "title": "기아 오토랜드 화성, ‘폐기물 매립 제로’ 2년 연속 골드 등급",
-   "source": "매일일보",
-   "tag": "기아",
-   "date": "12.18 19:47",
-   "ts": "2026-12-18T19:47:59+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3V1NjT0xCUzlIcFd2QXREWFlJZGpkX01RQ21KeWE1Qm0yZW51czVsWkxNT09MZVkwSlNoRFJFNDlzVDFHaUVYQi1pTHk0M1FGcmpiOTNPYUdHTHk4MllCMC1wSTg?oc=5"
+   "title": "\"아이오닉5 200대로 L4 자율주행 실증\"…현대차·기아, 광주서 기술 고도화",
+   "source": "Daum",
+   "tag": "현대차",
+   "date": "12.18 19:26",
+   "ts": "2026-12-18T19:26:50+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBTbXcwU2dueWw0ZnNROVhNS2xhMVhzV2xmTncyTnNvaVZpNFhCOTF4OTJuRW1PV3J1M3I4b19zZFZWcVY3S1E?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금에 10조 원 투자해 초대형 AI 데이터센터 건립한다",
+   "source": "모터매거진",
+   "tag": "그룹",
+   "date": "12.18 19:18",
+   "ts": "2026-12-18T19:18:59+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YY0YweDNIN1picjR0LUpmWGN6cTVacEN2bW1vSDJ1WTgxMGRkMW9SQXdfSG9CX29SU0xValNGMGt0TWpBR1VIQjVvdmJhZkJnazc1R3djeUV0aUpTMFNRakFFVUg4a2VTbl94LQ?oc=5"
   },
   {
    "title": "호남대 기계자동차학과, 현대차서 전기차 배터리 기증받아",
@@ -521,6 +1321,22 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84ZDRjSENCbmdUVmxZc2p5QmQ2Q3VmZmhmOW5TMDFMRE1uZGdqUmd6ZzdHcVcyNHRidVlZV2NBcTA4NUFUM2wteENMM2NnSnFRSTFmNnhGb1dhUTFNMjhjTkZBRkp2MFZ2QWJ3Y0taaw?oc=5"
   },
   {
+   "title": "현대차, ‘더 뉴 싼타페’ 계약 개시… 3856만원부터",
+   "source": "IT조선",
+   "tag": "현대차",
+   "date": "12.18 18:43",
+   "ts": "2026-12-18T18:43:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zUkNaV2RnUU4wcVFFa0dTTE9qa1paMUhlVjJGcVI2aWlyMXo0c1hLVWVfa2J6UVBQOHBoUDcySmh1RF9sUTVsTGxud2ZiN1pDZ05MSHV0UVBnVURSak8xcXNhdWlQZXgzM3hHY2drQ3XSAXRBVV95cUxOWGpIYlVONHZhQUhfLXNyaVJ1d1AtNG10bjFBcEZaXy1UeDdQaGRLYUlXUVQtRUhKa3lqU2tYd2h2aVBRSjFLM2pUNW5wRW1zcVBRNUlsdUxUVThhakNxLXlCeWFNOW4wVkZ2TlZwS21TdVpTMA?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AIDC에 200MW 태양광발전단지 조성",
+   "source": "이투뉴스",
+   "tag": "그룹",
+   "date": "12.18 18:41",
+   "ts": "2026-12-18T18:41:27+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93TDNISFJITjl3RGZpV3hoazVmbWdjOWo3XzE4SVlMUkpQNi15LTlfeDVBclVORHpLU0ZrYjBZZVBrOTBweUJBYzFiSmIzSHo3bWxhdzRLOHlXVjBsbU8tcnVLYUN1TTjSAWtBVV95cUxPVmU1S29LQkg3WlVhLUtvU291RzdTYVBNdlE5S3J5VGxZVXA5dHlaZVNxUXRyODZDMzEwcWp5cjNPR0QzRUllTS1iMWdXWDBMVTI2Nzg4ajdrcHhEc2xlRkYzdzNrZm5xS0Rqdw?oc=5"
+  },
+  {
    "title": "디플러스 기아, 여전히 선수단에 수개월 치 급여 미지급",
    "source": "국민일보",
    "tag": "기아",
@@ -529,12 +1345,12 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1paFpNWXJvY2w3bndGbERtWXdZem1kVWlON1VISlVSaFJwOWQwSjZMdDlvSTlZdlplWWMxVk5ZazFXcTZSc2ZqMm1XSDFEZVp1dEFVdmFWalI?oc=5"
   },
   {
-   "title": "하나은행, 현대차·기아 해외 협력사에 4000억원 금융지원",
-   "source": "한국보험신문",
-   "tag": "현대차",
-   "date": "12.18 18:35",
-   "ts": "2026-12-18T18:35:26+09:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PV2FTbVJlR1pRUW9pNy1GTjUyakZvVldGQjBIWE55OUN6dVY1RldCZEpYTEVuOEh2dERGaDhhM2JuWWJDMDJST3E2b09UQ0ZZdU9hRHdTbmpmNFN3THdSMk5OTWN4aFlveXNn0gFvQVVfeXFMT1RQeXZBYnA1MERqRnY3UEhmR1I4TGV1TUVzZkNoS1FiQjVJeG9xMlBabjJOLUhXcWRZaUhnLXNoX3JFc0R3ZVlwSXpIOTZkVGJBRFNIZzNsNmxrbzlRZnhMS3JaM0FnaUd2bEw2alVr?oc=5"
+   "title": "현대모비스, 램프사업 물적분할 추진… 주식매수청구 1.6조원",
+   "source": "IT조선",
+   "tag": "모비스",
+   "date": "12.18 18:31",
+   "ts": "2026-12-18T18:31:41+09:00",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zX0tPaVlzVFp1YlJXbzZWVFBTMWN1OXBfTjR2ZExkWlR5bWNCWk42bXVCVUEwUWFJcWpGMXU5SU9ubVNma3lrT3lJR1dET3ExWmxjU2dHMklKOTAwSlJ0VmQ3RFhlLTFfdnNIc0JoUjPSAXRBVV95cUxPUDdTendSdVlfMlJWS2JpUjhSSnBrd0tFUVJMRWxpLWdobFpoYWh6NUFISHB4aXhNXzl0TnN5T0piVTRxYU1rNG1MM2lhc09iOThSRmtKOFhhRndmbVZoQXVETXR3MGw2b1NCTTZvQ3h4WWtoYw?oc=5"
   },
   {
    "title": "기아, 인니서 카렌스 EV 양산…'현지화 80%' 4년 앞당겼다",
@@ -545,20 +1361,20 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BdUtYRkFGS0J6cXktTE1KOTZxMFpIM25MWU1NdnpSNm1aVDU3T0htR3BmVDBpZ2FtSURJellUWkFucURmcVRyb3gtZ0V0WjVhbUVBRkw1Ri1NMUNPSi1HZXI1MTh1cl9UU2JF?oc=5"
   },
   {
-   "title": "[기업]현대차, 새만금 투자 협약식...데이터센터에 10조 원",
-   "source": "YTN",
-   "tag": "현대차",
-   "date": "12.18 18:19",
-   "ts": "2026-12-18T18:19:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ycGwtRUxOclp6dUxjS29ET1lrbV8tdjdOUmVwREEwMHo2eXA1YWwxTG50b1dWcXdhRVV2VUhBZjBuTzM2OC1mRkQ1dnE2S0lyeU8yTXFRYzdmRjZWSlE?oc=5"
+   "title": "현대제철 당진 자사고 갈림길..용역 결과 “현 여건선 추진 곤란”",
+   "source": "당진신문",
+   "tag": "제철",
+   "date": "12.18 18:21",
+   "ts": "2026-12-18T18:21:55+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82UG1kTmRZZHhIRE4yWm5vQjNfcFk2RU1ZTGRRdjJ0MTd3S2s1NUdnT1duS051ZXFQOHVGUWQzWTVnS01reDItSW1LOU9OMGxJdVdfQjVCNVJZSmd1ZktvRDZkQm5Uallv?oc=5"
   },
   {
-   "title": "현대차, ‘더 뉴 싼타페’ 계약 돌입…3856만원부터",
-   "source": "인더스트리뉴스",
-   "tag": "현대차",
-   "date": "12.18 18:03",
-   "ts": "2026-12-18T18:03:58+09:00",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54NlJ4ZW4tUmRScEhFbmF2XzczV0NXU2M2VzBXU3c4MEpPTjZ1dDIyUk8yTWJfYjVmRGJETmNXcTFJQ2NWTzlnTTFFT1dfQ3oyM1NHUlpwM2pqMWhrRDlIRnBPd2FjU3BGZ25PTmRkVU5oUQ?oc=5"
+   "title": "현대차그룹, 새만금 AI 데이터센터에 4조9000억원 투자...165MW 규모로 확대",
+   "source": "프라임경제",
+   "tag": "그룹",
+   "date": "12.18 18:01",
+   "ts": "2026-12-18T18:01:42+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NRkFuSllET2FZUGh4Wk5Qc1NtN0hQWHJvUDhORzdUZ0pVdjlnZUR1LVk1RHRQX096Y3ZydS05Uy02dTFBcjhBQlhwSkxyUmZEMlpJRDE2S253cWZWalNEeVlkTHFzczJmZ1BBdQ?oc=5"
   },
   {
    "title": "도봉구, (주)기아자동차 쌍문대리점으로부터 백미 5200kg 전달받아",
@@ -569,12 +1385,44 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDUnozaXlPc0ZUdmRyVEt5amdicjd2V0UxQlc0TXZBaVVsVGRMSC1xYlZQVEdoaVVFYm5aRDA4dGFmM1l6a29XVXhiTHlQb2pyMU45Slg3dlJsLTh1THk3Z0lSU2dQTzZiWU84?oc=5"
   },
   {
+   "title": "하나은행-현대차·기아-한국무역보험공사, ‘자동차 산업 해외 동반진출 금융지원’ 업무협약 맺어",
+   "source": "디지털경제뉴스",
+   "tag": "현대차",
+   "date": "12.18 17:59",
+   "ts": "2026-12-18T17:59:51+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fTHNlam04RXliQzJIZVFRLS1jelVLaXd6bGRRVzJOeEoxODJFMTZjOVlCdlo1ZThlY0dfcmlmMG90NUtKQV9WODJiZlZCVHJ4eUtMbUdYekk4Tlg5NlZTaVlPZ1diTnNSSmc?oc=5"
+  },
+  {
+   "title": "2027년형 기아 텔루라이드 X-Pro 하이브리드를 자세히 살펴보겠습니다. 한국산 자동차지만 미국 SUV의 감성이 강하게 느껴집니다.",
+   "source": "Vietnam.vn",
+   "tag": "기아",
+   "date": "12.18 17:59",
+   "ts": "2026-12-18T17:59:19+09:00",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPejBQM0dpVm9oRjJISEp2MVlVRFg1NlZMdkg1UHlmd29rcDZGUGh2T0c4ZTc4cWFkS0RTOHpJbTNqT1otRDAyMUwtb0wxMklvbmEzR0o3VW5ORnRUSWRGTFlDYWl2SUJZZlRZWWhhOURTZ2pRYTBtXy1rVk81ZTdISEMxeG1hbHRqTHVaMkdiVXRpcXBjZzFhcg?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI DC 투자 '5.8조→10조' 확대",
+   "source": "한국일보",
+   "tag": "그룹",
+   "date": "12.18 17:49",
+   "ts": "2026-12-18T17:49:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DVk9STXRhcV9QazMzVXR6UWEyVEJwcHJRcEFwU0JheUdna3ZyNUZDbHhYMXhhQXc0ZlhnaW8xd09lRkdCYXNna3dTN281LTY1QjByeHVGZVUwX1hXU3lsZUpyVzVuQ2NJUVNJY0dR0gFzQVVfeXFMUGNxUFNsUXYycFBiVUk4VjF1am9CS3NaMlZZOEFLZHdmQXc5aWh1TVAtUVhkUnRzeGNNUS1Nd2JTZFpGdUlPUXkyVUhHdWpZMW1qSFFhdXI4Wk5LR195aVVia0Y3RGxGZ1pMZlZIMkNQUTJXZw?oc=5"
+  },
+  {
    "title": "하나은행, 현대차·기아와 해외 진출 협력사 지원",
    "source": "한국경제",
    "tag": "현대차",
    "date": "12.18 17:39",
    "ts": "2026-12-18T17:39:18+09:00",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TNncxYjF6ci1PZm5pdVpwWG5JaGZaZW9idXVxbGsyN0M4M1hXR1hYdTRTb0tfNnBQQllkX3BGamJVWEVDMVN2eUcxaHlXTTc1dEFETzVzeGJudw?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금에 AI 데이터센터 및 태양광 발전 1단계 투자 본격화",
+   "source": "서남투데이",
+   "tag": "그룹",
+   "date": "12.18 17:36",
+   "ts": "2026-12-18T17:36:36+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqbEREdDhWZVVOZ3Jmb19SOEQ1anVoUUVPX0tMeWVWa2xyeUd4TUJXWEdTOENtdVphZWpkODlCX2tKSi1Fb0g5QkRmczlPUHdyTmdma0FFeTJyZw?oc=5"
   },
   {
    "title": "현대차 10조 쏟아붓는 '미래 승부처' 어디길래…'파격 전망'",
@@ -601,12 +1449,12 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MWHdncnoyRGlXTEk2akxwUFVkRkd3bEtIQWl5c21HU0w5TVhLWGVLN20wcGg0Z3cwT1kxM2ZTdUFVcnFPcExLTnZSVURITUR4U09lUFI2ZTdabWhuc3FFMTA1eU1VS2FkS0E?oc=5"
   },
   {
-   "title": "기아 오토랜드 화성, 2년 연속 '폐기물 매립 제로' 골드 등급 획득",
-   "source": "뉴스핌",
-   "tag": "기아",
-   "date": "12.18 17:17",
-   "ts": "2026-12-18T17:17:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OR1ZZYTd5TFVpcHNnUnZTdDVlb1VjU0FNTGM5MUdnc2hJNjM2OF9KNHNrOXlPUU5NbW9nOWllM1ZpNU81QXM5bXpmOFd4US1LTGJ3VUZKNHZjVFFC?oc=5"
+   "title": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련",
+   "source": "매일경제",
+   "tag": "그룹",
+   "date": "12.18 17:14",
+   "ts": "2026-12-18T17:14:25+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EZTFEaWFydUNFTlFNcWM0cG15RURJYmFKQ2doMnNlRXJ6RklTZzlURHg1V2xnOW5TQ3VBVVk0d0lqTlY3NEpxSU4tdEt1WldlQXNVSDFR?oc=5"
   },
   {
    "title": "\"풀체인지급인데 가격 인상 최소화\"...현대차 '더 뉴 싼타페' 역대급 가성비로 내수 왕좌 노린다",
@@ -615,6 +1463,86 @@
    "date": "12.18 17:11",
    "ts": "2026-12-18T17:11:45+09:00",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaWEzYlNjeXViQVRyN0E1U1FIUTBhWGNMclRqNGJRSE5LbThzeF81cnQ2ang2SXlGYnEwSXJRSkRfS2d5YmFSUHhnRXFUcVNubGw2THpMRDBpazdYRmsxU3RhckpkYWpaMFNycGF3S1p6dlV3SXFNWGZYaXpzRENNaFVtcTg?oc=5"
+  },
+  {
+   "title": "대우·현대건설, 18.7조 파푸아LNG 29% 수주…엇갈린 수행 방식",
+   "source": "블로터",
+   "tag": "건설",
+   "date": "12.18 17:01",
+   "ts": "2026-12-18T17:01:17+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85WW0wcnF5ZmRZY3hEci00V05NejlQYU56dnRmZTg2dnpWLWtfcFlCTnk4dmFDanlLekFZSElldzlNS0lxcGhDSVdEQU9ER2k4LVF5cGlDbURKTU9mamlTUzBaSnFrWDc20gFsQVVfeXFMTmZtNkRmeDZPVW52M2I3b21hRW5LN1hybDZVQ3ZKa2stSUQwaTQ2TXpscmRsb0FNZ0ZlMm5BTnpqcVdsRkgxRkloT2FsV2l1bmFvd2ZqdklhZGZCLV9CWVFVV21XQUVBdEhPd2hy?oc=5"
+  },
+  {
+   "title": "파업한 현대차 400만 원, 무분규 기아 30만 원…거꾸로 간 연말 포상 : 알파경제TV",
+   "source": "알파경제",
+   "tag": "현대차",
+   "date": "12.18 17:00",
+   "ts": "2026-12-18T17:00:27+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91YXE2NWxmQ2Q5UU9WQ0ZCZThtaFNhOXZadE1iVmdjZnRBV09rSzh5YjA1cElneWRvaXR5UVhhSXAyUlM3VXNwTDFBby1UbG5oSWRnQ1NIT1R4LTJETUx6TDF5bUFoNmJITDJZM3RB?oc=5"
+  },
+  {
+   "title": "EU, 한국산 車부품 한시 인정 추진…현대차·기아 한숨 돌리나",
+   "source": "매일경제",
+   "tag": "현대차",
+   "date": "12.18 16:55",
+   "ts": "2026-12-18T16:55:56+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QN0lzZWNkNFhiNi1NUTlGQ2xzV3lodDM3Yzh4WjI3WGU5SmREY2RsNXdMNmFUNW5kbFNpUUNQWUZDRzJVU3BKYnBTVVdIMzRnZDFQZ0xB?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터·태양광 투자 본격화…총 10조 투입",
+   "source": "이지경제",
+   "tag": "그룹",
+   "date": "12.18 16:52",
+   "ts": "2026-12-18T16:52:47+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pSWc5Z2tXdVh3Vi1yRGJGNm4wYng3a3oxSExVOUd0YW9MV0xManlURVF5cnoxOE8tQUczLURkN3R4cXNkbVRJS2RXRjhMZTNFRlZDT3ZzWVk3Q3gwTmJaUmJ4a3NBSTVMZUpvVlFn?oc=5"
+  },
+  {
+   "title": "현대위아, 공정거래 자율준수평가 3년 연속 AA등급",
+   "source": "매일일보",
+   "tag": "위아",
+   "date": "12.18 16:48",
+   "ts": "2026-12-18T16:48:14+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNQjhnazlqMy1BVmtqb1dqdTRFaXhQaXpCbHhISlpSUjBwZ3ZURWNUUUdLNnFXbXZCdHR2bXhla0NQdW41SzI0NXk0TEVyQnYzVnpYaUFpX2ZRaVhnMTlRZXJSbnE?oc=5"
+  },
+  {
+   "title": "1.6조 매수청구 폭탄 맞은 현대모비스…증권가서 '뜻밖의 호재' 꼽는 까닭은?",
+   "source": "이투데이",
+   "tag": "모비스",
+   "date": "12.18 16:42",
+   "ts": "2026-12-18T16:42:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xZHRRRVhSQy1PVTljTUVaSFIxaEh5X053QVhma1dnX3A5M05TbkpIQlNQTW8tU2VCX3czZXRIenNGNXhQR3VBUm9JMGRRUnJfVzRKbg?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 태양광 200MW 추진… AI 데이터센터 RE100 지원",
+   "source": "인더스트리뉴스",
+   "tag": "그룹",
+   "date": "12.18 16:39",
+   "ts": "2026-12-18T16:39:22+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RTmpRbEFiQS1zam9yNmNjbXUzemhZX0V3aHRaa0pxeGhwUjhIbzFLb0VfNkdleUIzVm1SYVNSWS01UnZmbzFjRkpRTC16TWd0SHhoX01PaHllZWtkUHRSWW1zd2Jha25HanVCdFJNbVp1Zw?oc=5"
+  },
+  {
+   "title": "현대위아, 덩치 줄이고 미래 키운다…열관리·로봇 ‘비밀 병기’",
+   "source": "투데이신문",
+   "tag": "위아",
+   "date": "12.18 16:37",
+   "ts": "2026-12-18T16:37:38+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oQUc2cEd0QmUyUUxWTmFxQlNNM2RTWXRmMTJyMk85cG9lcjZJeEVjbXhuS3B3TF85cGpkQkNMRFpscU93dUkwM1BpSHp0anA1ZEF4SXhsc2dCRkEyMWtzTzJseXc3dWNDb2RF0gFvQVVfeXFMTWRQNTR1LXRYcm5JWnlwdnVzQlg4NjktTEU4dGxaRy1tc1JYLVljbkJqcVV5NTFobWFQNFJoQkJIUXlQS0NfTUhxT2VvSWNxbWRrSlVhWTM4Vm5BYU9EU3BXWll2SDRhajh1VlM4YzN3?oc=5"
+  },
+  {
+   "title": "현대로템, 코레일서 5542억원 규모 고속철도 차량 수주",
+   "source": "이투데이",
+   "tag": "로템",
+   "date": "12.18 16:34",
+   "ts": "2026-12-18T16:34:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mWUo5TW1NUkN1MHhtX3FVTGlMaXZIVUFMUjF5V1hycHdSTGJ0S29BVldMR2M0WEpDd2hTYWFGYnF4d1BFaHBnRkg1T2IwelM5NTNfMA?oc=5"
+  },
+  {
+   "title": "5.8조원서 10조원으로…현대차그룹, 새만금 AI 데이터센터 사업비 확대",
+   "source": "조세일보",
+   "tag": "그룹",
+   "date": "12.18 16:32",
+   "ts": "2026-12-18T16:32:55+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RSE9fTFFIc3lNVkFSSXBLYnVyVk9TWVRMOFlRamJBNW5MOF8wLXk5UmdLTmdPWkFPR1dzTjVEM1VIUDl1eHc2VGJZTUs1bW0xdDRPOE9QVEw3UTloX24w?oc=5"
   },
   {
    "title": "로봇주로 변신한 현대모비스, 기아 시총 추격…현대차그룹 2위 다지나",
@@ -641,6 +1569,14 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iSDBjdnluQWlIdjFfblVWcDFlX1kxdVZaSVUybVRMRi1NaTg2VTladFJCX2w3VXF4MzJlRTFjVDRZRmd3bW9XVUpJeGJVaTVYeTAyVUFRQlFtb1N4U1V6d24tdWE2T3JFMmpMSQ?oc=5"
   },
   {
+   "title": "현대차그룹, 기술 인재 전진배치·AI 외부 수혈… 정의선 회장의 '투트랙' 승부수",
+   "source": "이코리아",
+   "tag": "그룹",
+   "date": "12.18 16:17",
+   "ts": "2026-12-18T16:17:48+09:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUbVdnN3VxR1lCSjA2N1U0R0pqV0xoUDgtZVExdEJreXdiZHhWa01tRHZ0Zk5CZlpEWThLU1d1NDdLcXhEZVY3MUlGWTUyOHd4ZWRyNlJHcVZLS2VnWnhaLTdYckVDT2xldE1CTVFfaw?oc=5"
+  },
+  {
    "title": "구름 사이로 비치는 노을을 따라 달리는 더 뉴 쏘렌토 | 영상미디어 | 현대자동차그룹",
    "source": "Hyundai Motor Group",
    "tag": "그룹",
@@ -657,20 +1593,20 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVU5fQmkwOVZ0dFQ5S2ROWWlNdlJaVU9YWm5XZmRZY2YxRHl5WnFnWFlNRk40SHZfVk9maGlyeE9XLU9EcnVydWNLMm9xOHBSbTZDcWctMDdKcWt4Wk9TUWFSMHRUX1JGUnZWY2JiTzN5TGZsVHfSAXpBVV95cUxORHBBdkxWeXB1clBILXJBZmo5dGRzR3dKTG40M1FycmU1N0lCN0pJamhHcjJ2cU5YSDJGak9ydzFLcEd6MUpWYWJqUmtwalB6WkV2TDVPS3RzNTVsNHVYZ0NXdjZDYjJwWWNpVUhvTGpsNU1zWVlHZDNNQQ?oc=5"
   },
   {
-   "title": "현대차 N의 새로운 실험, 후륜구동 GT 레이스카",
-   "source": "프라임경제",
-   "tag": "현대차",
-   "date": "12.18 16:03",
-   "ts": "2026-12-18T16:03:22+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NTkJpdDJ0VnZFX0x2TGdLS3U2VEtoVmtNaDBiWnBJdkxVMHIzTi1CRE53V2VUdnlEblM1Zmg4aVJ2ME01UUdzZ2NKMUJxdFdjbEdqMl9hRG1nbmJUa0IxOE1zSkZaU3NpLU1PbA?oc=5"
+   "title": "[CAR 브리프] 현대위아ㆍ현대트랜시스ㆍSK렌터카ㆍ케이카ㆍ벤츠ㆍBYDㆍ지커ㆍ타이어뱅크ㆍ하이파킹",
+   "source": "대한경제",
+   "tag": "위아",
+   "date": "12.18 16:02",
+   "ts": "2026-12-18T16:02:44+09:00",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRGRJVkNxVGNRTkhTeU1rWFgyT1FiaW1MNm9DeXd6REw0RGUxSFNfZTRVUGdNbmhpaGMtdGMzNFZDaFlxZmw4RVItZmhpZWlqM2RXZXBvRVh1VUtqYjZyTEdZWDRMcXpqa3ZweWJWOEF1U1E?oc=5"
   },
   {
-   "title": "새만금에 165MW급 현대차 AI 데이터센터 짓는다…내년 3월 착공",
-   "source": "대한경제",
-   "tag": "현대차",
-   "date": "12.18 15:59",
-   "ts": "2026-12-18T15:59:36+09:00",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZmgyTGhJU09xamQwaG5JOGpxVXh6clFhb3FsMWdfWlR3SVlWNHhGa3VfVVYwU0JUdlVpRXFsZXY0SHBXdWgtX050SGRkbXAtSktheU5OejF2R2RfRUhaQmhqemlMbFBBOWk3bGF4d25tVU9p?oc=5"
+   "title": "코스피, 5,150선 약보합 마감...현대모비스 5.64%·다비오 180% 급등",
+   "source": "M이코노미뉴스",
+   "tag": "모비스",
+   "date": "12.18 15:53",
+   "ts": "2026-12-18T15:53:55+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RdndWVUlxM3V4MEpkMEE3Sk5DVjBCLXhLbEU0SDZ2dk1lTHYxMVFZcTFGVzlDamtKTmlEYVQ2NEYwbzc4WFVBUnFUQTIzOHVGb09fUnhOVGNwNjdKNG40VThBVkUybDQ?oc=5"
   },
   {
    "title": "기아, 美 IIHS 안전성 평가서 '체면 구겼다'…EV3·셀토스 등 4개 모델 TSP 획득 실패",
@@ -697,6 +1633,22 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2tRZTkxS1hFX1llWWFrcGZoU3JsVmw0RHFEazEyUTBRTjk5ZFdyQTB1cU5KLUYtMk9xOEo1dWVzNHYyZzJleTg2dlpnMXFXU1AtUnZHYlRyWGVhLThJeUhEdm5JMmIteHpCTzhIN0lMZVdVQnVfQzdCNENrdmNxcVd2TnIxbm9uNHc4d2xRc1BWdWVHNGtyN9IBrAFBVV95cUxQOXB3MGNHWW0xcVRDUWtpaThhS095RjI5bktham5Ma3pzS0tpWHlobWdRd1hCM3dLeXRRcXBjNmpibG9EMGppM1QwY3RFNGM5eUNfNnZXY1ZJTVhjYlYxT05jVzJHWVBxSERUNkFMdGFwQVlzTjlxYnJmcllXZGJXeVhRdWNtT3ZSMFdGUkRmM3EwMzVCNzZIRGF6VnFTU2JXcmJZTWRVZFVkUFFZ?oc=5"
   },
   {
+   "title": "신차 부품 매출 12조에 이익률 0.3%···백철승의 현대모비스 과제는",
+   "source": "시사저널e",
+   "tag": "모비스",
+   "date": "12.18 15:46",
+   "ts": "2026-12-18T15:46:38+09:00",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WUjFEeUdDdkZUeFFLQmQtUU5sbDNody1BY0ctTkJqWWl3OU1wUUtRQlF5Ykp0Z2NHZkVNVTM5VHgtcFI5NE1LX1pReGVySHZMWXlzVnRxbFNZNURYVVpndlVyRFJPZGFXWnFlVGhrZV93QdIBdkFVX3lxTE1sTEhQcXN4dVdWYktwQmdGaXh5WFpEYjAtdjNPWU84OG1ReERrajJuV2dVQXIyeU4xTHM4NmtSYW9NeV9iWjBTT3M2QThXZ1c2aU9jVHJ5SWc5cjcyRFN4U0Zqd1dKUWVuMGxUTGQtV0VORXhLcHc?oc=5"
+  },
+  {
+   "title": "[특징주] 현대모비스, 대규모 주식매수청구에도 분할결정에 5.6%↑(종합)",
+   "source": "연합뉴스",
+   "tag": "모비스",
+   "date": "12.18 15:45",
+   "ts": "2026-12-18T15:45:17+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UQy12X0kyRFlLT3JEelVxLVBYS21MemlHV2NuS3pRbnFWN3JvRTNqLVByU09JdHZ0UzlrM1czUkJzMG9vYm1wOEhZUWNuOC1ubzdwdWdKNk9adTJ2THNYStIBYEFVX3lxTE1UQy12X0kyRFlLT3JEelVxLVBYS21MemlHV2NuS3pRbnFWN3JvRTNqLVByU09JdHZ0UzlrM1czUkJzMG9vYm1wOEhZUWNuOC1ubzdwdWdKNk9adTJ2THNYSg?oc=5"
+  },
+  {
    "title": "군산시, 현대차 새만금 AI데이터센터·태양광 투자협약 체결…사업 본격 시동",
    "source": "연합뉴스",
    "tag": "현대차",
@@ -721,12 +1673,28 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ25XR3hXWDNOaFE2NG1OUzNlazJCNnd5NlpRdm5KLW4xcjJiZjlSRDBhanQxSlNTZW9EQW9OQ2E0VThPMmsybW14S3l5ZFNJODFya2t6Q0FJMlAzMFFSRFFrN2RwTlNvMWw5S0kydlR3QXdxWlpTdTZaT2loUW1sUXhaOFZ6RHZXREZtNTlkUQ?oc=5"
   },
   {
-   "title": "하나은행, 현대차·기아·무역보험공사와 손잡고…해외 동반진출 협력사 금융지원",
-   "source": "공감신문",
+   "title": "현대차·기아, '85억 규모' 英 고속도로 교통단속관 차량 수주",
+   "source": "뉴스1",
    "tag": "현대차",
-   "date": "12.18 14:58",
-   "ts": "2026-12-18T14:58:58+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qUjl1SEIxUDhreWFDV0RKVlVXbXlZVWdWbHVGeDJ5TXFfdGxtMGFTNGJsMkpDTHpyX1ZiSmlnTFZMTE1pMkZVZTgzVjZWMEZUdE9uUnVBN2lja19yODNydHpWYk1Kc1Fj?oc=5"
+   "date": "12.18 15:18",
+   "ts": "2026-12-18T15:18:52+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CNzVNNmhCbk9xa2JxVUx4YUk0TFVLZklfYWV1aURIS3R2bldPQTk0X2owVDZockRCX3ZYQ1NlWkJfWnVmZGpxTWgzTmV1ZU05RnJDb28wZzJZZ2RzUzJZMw?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금에 200MW 태양광 구축…AI 밸리 본격화",
+   "source": "투데이에너지",
+   "tag": "그룹",
+   "date": "12.18 15:09",
+   "ts": "2026-12-18T15:09:06+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OUHU1d2dQckt0LTlqay1GUjYtbjN6V1doLV9lMVRzWGN5X3NtZURZU19Pcm1wZ3BPaGF1dTMzMTNXVHZMb3d4M05vTFFPR1Z5b2Z3RGN2VUFZZkFBTEZ0NGNDejYxSkkyWVNWNW1B?oc=5"
+  },
+  {
+   "title": "현대모비스, 램프사업 예정대로 분할…주주환원 확대",
+   "source": "부산일보",
+   "tag": "모비스",
+   "date": "12.18 15:06",
+   "ts": "2026-12-18T15:06:20+09:00",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VMlRCWjFLMlRoNGJpSG5MeW43QkM2NG5TYWMxck1ZU19uaVlyQTlEaTVCSXkwNVBPQTA1NmVLdnF4dXJlU2ZESk5wN3lYckZOTlhtRXc1cFFXc19KZGl3WEpxQzZlb0RKU3R6bEYyc0MyLVo4?oc=5"
   },
   {
    "title": "국토부 “현대차그룹 새만금 AI 데이터센터 투자 본격화”",
@@ -735,6 +1703,14 @@
    "date": "12.18 14:54",
    "ts": "2026-12-18T14:54:42+09:00",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TUjR1NjZSZkdrWURhNTRocGVvMXN1Y2NWQnctVTY5V1dyZ0QzaEQ4WjN6NGRVSVJMLUhJamdjVHJZLS1DRjJzQ0s0d2d5Zkx1dWNaajdRRVNuRTM0a2doSmdldmFhT3Y2MXFF?oc=5"
+  },
+  {
+   "title": "현대건설, 건설업계 첫 여성 CSO 선임…뉴에너지사업본부 격상",
+   "source": "뉴스핌",
+   "tag": "건설",
+   "date": "12.18 14:54",
+   "ts": "2026-12-18T14:54:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wOU5CUkpvbVFZTUZLXzhtOVNHX2JKSjVfRmcyamRlbGVSMld0cnQ5QXV5b2NXQkZyY1RpQlhQUUNQcE5FcHFYRGpCdDI2eU1BT3lXX3JjdDJHTEM2?oc=5"
   },
   {
    "title": "현대차 ‘새만금 AI 데이터센터’ 내년 3월 첫 삽 뜬다",
@@ -753,12 +1729,12 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZmpENlpmY0JhVVhmN1I0dWxxeXhuTWN5bHdReUZPOU9BMVRUNzkzZzdZdTBXQXBscE1pUUpCaEI3ZE1YTVFqbGJlbGw2VmRReGN2RVdsNEtFZ9IBX0FVX3lxTE04TzRJbVhGc1lwam9kT0w1U056ZWxmNV9ndlIzQUEzQWVjN0J0emtVV2lWWmEyaHNaQmhZU29waGx2bXpnTHlXX29mcmMyQWJ6RDhGZE9aQkV6ZmtIQkhJ?oc=5"
   },
   {
-   "title": "현대차, 커스터머 GT 레이싱 진출…전용 경주차 ‘프로젝트 N GT’ 개발",
-   "source": "서울경제",
+   "title": "이호성 하나은행장, 현대차·기아 동반진출 부품사에 4000억 지원",
+   "source": "CEO저널",
    "tag": "현대차",
-   "date": "12.18 14:40",
-   "ts": "2026-12-18T14:40:26+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iYi1tNkxNSUgwSmdOclp4Z19hOS1tS3oyaW1kRXc0aXB0dzJteGJfR3Y0ZUppTER5U2I0MEJXanZfOERPbml0dmxzWW1VUm5VYUHSAVNBVV95cUxQTm90c05XeC04WUdpNXFhSWJCVHd3RG9JQlk3elFSQ3V1WjZhaEZVVWhVXzNZb19vQXFuQmhFWEt5TEVTOFdrY1BCZHBLUzlJS2Z6QQ?oc=5"
+   "date": "12.18 14:43",
+   "ts": "2026-12-18T14:43:51+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rM3gzZXBSWk4xWk5wVlpndFRMVEpMS3A4UHJfOXlHNVFXN0swSDd1S3hOb05HcEQxOTdibjlsUFVJWjlQNGg2cnEzZ09pbWVfMy04RnA0RUZMUFVhYWVaUWFzeXJod9IBa0FVX3lxTE9ybnJmVjRNbDdKcWxLNGhJdHp4d1R3ZkFNLWZrQkdLUF8yX1dRS1Y4QVRLTkdOMVJobHN2MnBLanZZallPa0VNRjczNDN0dXZ0Q1ZBdFhLTW5WRkU0X2ktWkJGSHRadVFYdDE0?oc=5"
   },
   {
    "title": "정의선 회장 '피지컬 AI' 청사진 담긴 현대차그룹 인사…\"미래 전략 실행력 높인다\"",
@@ -769,12 +1745,28 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uQzRMc19mRV9Kc3lTSV9ZemZEUTZ1WXhhY3g4UVJkRThUN0NTa3dvbU40WHJYTFR5SVlqbTJvcWpBT0p1dU5wbmJpX0d6Y3VxR0xhOFZmMWJEX0VLWUR3LUdfMzBySnpucnRUd05ZWjd1Zw?oc=5"
   },
   {
+   "title": "[특징주] 현대모비스, 램프 사업부 분할 결정에 강세",
+   "source": "매일경제 마켓",
+   "tag": "모비스",
+   "date": "12.18 14:34",
+   "ts": "2026-12-18T14:34:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZTZYNmhYWGhzX01uS1BHR1VjMlh4cHZ6VjlXWWE3blNiUDBOLTZXbUR6Q3FVckw3c2JORjFETFpVZUlBS1pwR25Zb3hmMWlReHc?oc=5"
+  },
+  {
    "title": "하나은행, 현대차·기아 협력사 해외 자금조달 지원",
    "source": "스트레이트뉴스",
    "tag": "현대차",
    "date": "12.18 14:24",
    "ts": "2026-12-18T14:24:17+09:00",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43SkVBcU5OblZxcXF3SFNDaS1zdENxSHJwTjRtZ2NSZUZXQnROaExJN2VsWDVXX3Z6U1ZQaFZ3ZzlfWUdCNU9rS1hfejNUemZuLTdBZEttRU5yRElBb1lhVzJMQ0NwQWRPV19CbGdaeFg5ZDTSAXdBVV95cUxPYnM5aTZybTNtQldGRlY5UWFRSWlUckFjcWwwUjRXaUtDa1hVNWJLZHJ4TGQ2U3h2Wnl4RU8ya3FYbTNnQmt0UGRMLUxSRzFNUUduNEdmLUNkVjRIb2NEU2FGVG0yeElPWjFqMzkwWnUtMlMzT0VLaw?oc=5"
+  },
+  {
+   "title": "현대건설, 1년 만에 또 신기록…도시정비 수주 15조 달해",
+   "source": "더구루",
+   "tag": "건설",
+   "date": "12.18 14:20",
+   "ts": "2026-12-18T14:20:44+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LSnM5Vm9BU08zWWVkVVFab1BWZlZocHp1a0dIVVJUT0oySWRHaGtuQnk5VmU5d0xIS3pxNHJjdnNfelB4d1hOd1ktQ0VKeFo5elVRaTJIVDZoRDgyaEVTenUxWQ?oc=5"
   },
   {
    "title": "하나은행, 현대차·기아·무보 협약 ... 해외 진출 협력사에 4천억원 지원",
@@ -785,12 +1777,44 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLMk5KWklDWEN0QmFOSWRhTlBIdEF3anNIQWxwcGhLTm1MdU5OX0dLSEpOQXo3U0NqSlpjVER5aHJNdFpVOUV5YXBxd2hoMjhCZHlhbDU1eXJNb04wU3NQbnd0WjB3UmZLSVNJ?oc=5"
   },
   {
-   "title": "현대차, 커스터머 GT 레이싱 진출…전용 레이스카 개발",
-   "source": "매일일보",
+   "title": "하나은행, 현대차·기아 해외 협력사에 최대 4000억원 지원",
+   "source": "전자신문",
    "tag": "현대차",
    "date": "12.18 14:12",
-   "ts": "2026-12-18T14:12:29+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YZkNLT3VMbTR0Sjd0bHB0UUR3a3ZjMmduTVl5ZUg2MDBwbWI5QnJzVUNNTktPdE4wZVVwcFRfellORGI2VlZrWW9YMlM2VFZoRlU4MDN4VldLRHAzSjdtRHZqVlM?oc=5"
+   "ts": "2026-12-18T14:12:04+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NT1k2OWx4R3lXTFNlVzhVNDZXSUg5M09qWjJReVJPSzdPRGNxSmd3alZ5djNMSzJZaGQyWjdBZDhMMUhyYlNFNUpIS3hUdw?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터에 10조원 투자…2027년 3월 착공",
+   "source": "포커스경제",
+   "tag": "그룹",
+   "date": "12.18 14:08",
+   "ts": "2026-12-18T14:08:16+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jNWJWeXloSmxla2hJcXhLUnhVNkE1SnJNNXJ1NnktWHh1cWhYR0RFOFpfMXFVWUtCNnNHeVU0U054dkg3SG4zXzBrVXRHMUQ1a19DVS1uY01GQTh5RWxlS2NGTlMyaUt5OFpkbUxR?oc=5"
+  },
+  {
+   "title": "\"새만금 AI 데이터센터 사업비 1.7배로\" …현대차그룹, 세부 협약 체결",
+   "source": "뉴스웍스",
+   "tag": "그룹",
+   "date": "12.18 14:08",
+   "ts": "2026-12-18T14:08:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KN2xldm9CSkFFUEI1UHVpNWRzMXpaSGJlWWp2Zi12X1d2MXAzY2g2NVg2VFJkeE9LRXNsRFdCUTc5VFRqVWgxR0dyWS1VUWNSNDV2TWJpalo3MklFOXZsQjFPbDZla28waTMxcjdpb9IBc0FVX3lxTE1wVER5UTAtMnpPS1hYZDZGZ05peTIwTm1kZE9oYjFfNVVnay1rX1A5N2xsZHRSXzlKcFhvaW1Ta25vdm00ZWwwbE00MGQxUEltV3c3SVdhd0hVR2JzY09LbzdSZFR6YlozRVotb0JULVQycFU?oc=5"
+  },
+  {
+   "title": "현대건설, 주거형 오피스텔 '힐스테이트 송파더그리드' 분양 진행",
+   "source": "뉴스핌",
+   "tag": "건설",
+   "date": "12.18 14:06",
+   "ts": "2026-12-18T14:06:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zakplMENIcWw1Tzc5WE54WXBTaEhrczluZHp0UXpRRzV6bmZaX1BpSzVZOHVkMzNlWm5GbDZlUGMtNUxLTnZxaTV0VjROTmM0Sk13OE5UUjIxc0Zz?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터·태양광 투자협약… 총 10조 원대 사업 본궤도",
+   "source": "기계신문",
+   "tag": "그룹",
+   "date": "12.18 14:00",
+   "ts": "2026-12-18T14:00:34+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PTkQzdE5NOHNsVzNCaW1tRmVDZkN3T01PQ3NlOE0zQTJsclUxcXdIUm9KaV9MZV9KaTk0WkdvTEt5M0lSbjVWaHBfdUJaZ2h1alJoZWNSWXVmdHdvaUc4WUptWmh0a0U?oc=5"
   },
   {
    "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…피지컬 AI 거점 구축 본격화",
@@ -801,12 +1825,20 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTVZwS0VTZnZwZUtiS2hUX1o0ZF9nMzNEZFZLUDRmeGJjbmxiTkI2cVVOX2RxWmlURl9mdW1heXVweVlObnkyU1lidEtQTm1rVExXMk1YX1A0eWdTSUpJQlQwdEktaUU?oc=5"
   },
   {
-   "title": "[초점] 파업한 현대차 400만 원, 무분규 기아 30만 원…거꾸로 간 연말 포상",
-   "source": "알파경제",
-   "tag": "현대차",
-   "date": "12.18 13:57",
-   "ts": "2026-12-18T13:57:27+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wckFfUWhuMm1ZWTdkbWVTZ2J1ZVYxY0JkQnVEa1hxcmJVckNkb0ZUSmNYQ3R1SFAwc19DR1Z4ck91Rnp4LW1DRVR1UnNpb1FtS0NrMzJHMi13cVBIdUlISEtFZ1dxcmdUODlEUFJB?oc=5"
+   "title": "현대모비스, 백철승 체제 전환 본격화…정관도 손본다",
+   "source": "한스경제",
+   "tag": "모비스",
+   "date": "12.18 13:50",
+   "ts": "2026-12-18T13:50:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jcDh6NFdIeVdHOUcyZmxCVUE3VUN3aGc4R01ZU2tNZUxPS0l2SjZPc3BRQnpEaUNpM2ZzdDVLT2g5dGdrcjB1WGNYOEpZc1FxUVVuZ3lmRGZqWmJFVFltVFpBdlBmTmNqaGI2OdIBb0FVX3lxTFBBX0JVMXNVc05JYms1aW43NGotWWZyUGFqRm8zUnVVX1U4eENoLUpBWVNueTd4YmZDYlBCbWhVZmhBVERrTXo5WGVyMWZabl82LTN6NzhQNTlfSl9rcTBTLW9QRXZaOGo1eUllb3RoYw?oc=5"
+  },
+  {
+   "title": "[ET특징주] 현대모비스, 1.6조원 주식매수청구에 주주환원 확대 기대…6%대 강세",
+   "source": "전자신문",
+   "tag": "모비스",
+   "date": "12.18 13:47",
+   "ts": "2026-12-18T13:47:13+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5aEZVdzhTdHhrWFNfV1F6ZTg2Qm92bjhZbm9kbWUzMUNxOGFGb2tBVWhKUEZwNmg4dXRiZkRXa1NOYmliZ2d6NGZqVi1Zdw?oc=5"
   },
   {
    "title": "현대차그룹, 새만금 '10조원대' AI 거점 구축…청정에너지로 피지컬 AI 가속",
@@ -825,6 +1857,22 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5valQ5THdmWlhjZjFOeUpHb1Qzb1Focnp0cHJlbVgwRFcxQ2J5cldDRTdOSjB0VzczbjU4RGNMeXJQOHYwWGkwX3U0VDBUdTQ0WVVEZjdyMDVfeUZrY0REOXhUUFhlamREYVlOdkMwUFZ1dw?oc=5"
   },
   {
+   "title": "[1218시황레이더] 현대모비스, 램프사업 물적분할 진행 결정 속 주주환원 규모 확대 기대감 등",
+   "source": "인포스탁데일리",
+   "tag": "모비스",
+   "date": "12.18 12:35",
+   "ts": "2026-12-18T12:35:33+09:00",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZ1hNWXlVaUkwYWd4c2ZrbjNXVzlOeG9nU2J2RXp1dkhVUUlxRjh5TlFGY1JESFRFbGNLVEsyVWwwbHBvSi1oaVNKRE15cnF5RVVuTlRoLU5kV0pNZnlxc25XbllUbEdBbWlQcTNRYzBPel8wb3c?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 투자 판 키웠다…AI 데이터센터만 10조 투입",
+   "source": "한국금융신문",
+   "tag": "그룹",
+   "date": "12.18 12:20",
+   "ts": "2026-12-18T12:20:54+09:00",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtdmNUbnNYTi15V2RKbWVuR3FQLXowa1RNdEd2WkU4VzlzVWVabUNVZElWLXJ4clZIckpoSTI1eTR1T0FJM1gzSlk1T0ZiNFdHR1FyNllqdHhJVGl1MXZqNUhKU3RsY19HQm9HX0dpc1BWUFYtTl8zQ2xfS2w?oc=5"
+  },
+  {
    "title": "현대자동차, `더 뉴 싼타페` 계약 개시…시작가 200만 원 인상",
    "source": "부산일보",
    "tag": "현대차",
@@ -833,12 +1881,84 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WWG1rUVg2bG9laVdINC03Yk1tZGE4ckZXT0pGOXZGWmFRRzJpbnVwdWJEMmxqTHhVaEFoTzNlUHJMemVlUjJfYkgyaVNnaFliY0U2aTFJbnM1Q0JhNWhNRUhudHllRUU1U1ZrWTVwUVM1TUQt?oc=5"
   },
   {
+   "title": "현대차그룹, 새만금 드라이브…AIDC투자 10조 확대, 내년 3월 착공",
+   "source": "미주중앙일보",
+   "tag": "그룹",
+   "date": "12.18 12:03",
+   "ts": "2026-12-18T12:03:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xYW5ORHppYjVOQ3l6S2JnQk5zMHZfOFNpaU1RT0ZWVFhyY1AxbWYxTGNrWXFPbzBDZ2RPUjRFTWc0RVB0aE5GWU5wSFU1ck9Ra2hwMlZqbkZZd29TdGExalVB?oc=5"
+  },
+  {
    "title": "산은·현대차, 국내 첫 2.2조 GPU 금융약정...\"사용료로 대출 상환\"",
    "source": "AI타임스",
    "tag": "현대차",
    "date": "12.18 11:56",
    "ts": "2026-12-18T11:56:52+09:00",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzRHB4TC04ZTdlOGNZNnl0UF9IWV8yeGNQVzZORWFXZWdWUzI1NUJIeGI5X0VEajNDQlZyamRKaGRNb0dMcVMtRkQ5cUkwWTBtakVRMHdwd0xWc3JFVnBHb1RBX1QxdmxPWlE?oc=5"
+  },
+  {
+   "title": "현대차그룹 새만금 투자 본격화…AI 데이터센터 10조원 규모 확대",
+   "source": "투데이안",
+   "tag": "그룹",
+   "date": "12.18 11:55",
+   "ts": "2026-12-18T11:55:25+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52YUpoUnJ3Y0lkSk5ZazJpbnJVRDlyN0NsdDAxRkY3QXlyNU90YnVmLUtETktFckVyUUVfZG5XVjVmMTRZRVEya3k5N0M2V2tybmdnWk9WNFVRaXVpNFBGb3drdTFrVmxQUFE?oc=5"
+  },
+  {
+   "title": "현대모비스, 램프사업 물적분할 예정대로…1조6000억 자사주 대부분 소각",
+   "source": "뉴스핌",
+   "tag": "모비스",
+   "date": "12.18 11:39",
+   "ts": "2026-12-18T11:39:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FWnhzdENnRmxnWnk4UGh1eE9NUWs2dTJ2a2RXNGxyRzFzME9vY2VKZXI1SHZlNlAxLV9HdTBTcm53QURvNWpYc3VhZzJ3eHF5SWFwVmJ2R3BaeERP?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AIDC 사업비 10조원으로 확대…내년 3월 착공",
+   "source": "디지털데일리",
+   "tag": "그룹",
+   "date": "12.18 11:37",
+   "ts": "2026-12-18T11:37:08+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qNlg1S0VpSzNiWjlCNzJvWnpIU3RhMEVseGFIRTBvMkp1TzAyeC1MVm1Sc1lEWGZrVFB1MVY5eXhwWWZpS2hZTDM2LTBucm5GOTllTXlWdkZhdmJ4bkpOOU93?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 투자판 키운다…AI 데이터센터 투자 10조원으로 확대",
+   "source": "매일일보",
+   "tag": "그룹",
+   "date": "12.18 11:36",
+   "ts": "2026-12-18T11:36:27+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXNk1RWUZvYzQ5U1p0MXZ5ampnTWNld19NSEtfYTBGZm91alZ0NnBzSnBUbkkwaTJvdEdsVlpVZHBFclFZRm5qaHJQREFvRTdrRkMzdXJPZ0c4Znd1Y3VWMjlPUEw?oc=5"
+  },
+  {
+   "title": "현대모비스, 1.6조원 주식매수청구에도 \"램프사업 매각 예정대로\"",
+   "source": "조세일보",
+   "tag": "모비스",
+   "date": "12.18 11:35",
+   "ts": "2026-12-18T11:35:41+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZWliLUtrU1dYSUFYSVFod3QyZk4wTlVRekp2dlRyb0dFRkVGNFYzcjJDZVNYaXlGQVdJVnI5V1NJWTFZOTlIUkdZYUV2dUxzOG5CWGp6OGpOdzlYUmEw?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 확대… 2029년 가동 목표",
+   "source": "Chosunbiz",
+   "tag": "그룹",
+   "date": "12.18 11:34",
+   "ts": "2026-12-18T11:34:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSMUd5dkFOMUpyckRkWGM1MU1jd2dIczVwOUZhWW40VTdLdkxBRUhyTmVTWkxxRHByVHoxTHVfeURfVGg1bDJ3eFE4VDhIbXVzcEMtNEM2WTg5UWJwNXpCRkc2YmJZNHEyNkJETmNJNDhwTlhHUnBncS1vZkxWYlHSAZMBQVVfeXFMTXZad1VwNi1uLUVOQjJIeXVKNkRNMVVZUkZJVElGTW5fTEpITWlhVlNpWFVvNHFsSjZ1TWtrRmZYY21TaVJEUEVZNll6RGpibWxOT3Vud0tiTnNKUTBQQWJPbDlONTdzY3ZMaFowOU5DeTItb0M2c3p5N0hudDd2QVRiN3B4WGJLdzg3NkR1U21BV0hr?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금 AI 데이터센터에 10조 투입…피지컬 AI 거점 육성",
+   "source": "뉴스핌",
+   "tag": "그룹",
+   "date": "12.18 11:34",
+   "ts": "2026-12-18T11:34:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41Qkg1cUJlaGtxNFZlZmxmamNmaTZOT3hxT2pyUkF0bjBnbl8xY3o3U2hmQndSS3pKUVFZZ2twUEpaN0RsWG1kYjRka0RQQ0lnSFVpUTUwX1ZxVmV3?oc=5"
+  },
+  {
+   "title": "현대자동차, 더 뉴 싼타페 최초 공개 | HMG TV | 현대자동차그룹",
+   "source": "Hyundai Motor Group",
+   "tag": "현대차",
+   "date": "12.18 11:31",
+   "ts": "2026-12-18T11:31:44+09:00",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR1FhUV9adnJPWW1UckpxWlAtek1Yc3JaeXVzVjZSLXhFdGZhZkhQSzBHMlV1TnZmbU00a3lJVUNzX1p3ZXgteEdya1MwRzNDZFR6dDltSXpZU3JUdEJoeVJIWnFYMXJJSUFJOFpjVHctZzgzazU5bjk2VjJNTHVQRW5wa2htTDZEdmcxVG1DUGVpTk4tUzQ4aw?oc=5"
   },
   {
    "title": "현대자동차·기아, 전기차 생태계 경쟁력 강화 이행 업무협약 체결 | HMG TV | 현대자동차그룹",
@@ -865,12 +1985,36 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IN3prS21IamV5TkNfRVlTRTJ5OUt3UGtMdmtOOUF6N2lUWHFTVlNqcTRzQ194YzBvWXRUdzBPWXFPZXlJWjJvSmQtOXlWSUFGZUdEaGZJc1EtYWs?oc=5"
   },
   {
+   "title": "현대자동차·기아, 서울시 자율주행택시에 셔클 플랫폼 적용 | HMG TV | 현대자동차그룹",
+   "source": "Hyundai Motor Group",
+   "tag": "현대차",
+   "date": "12.18 11:26",
+   "ts": "2026-12-18T11:26:45+09:00",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUhuZVVqYTV5Z3pGN3BYS0xqT1JobmxsRnJoUDk4aG96ZC13MEVWaG1qTW5YSUtYTzBkLUx5dFk1bVNfQ0xUajg4dlZvWHlhdVh0NDNyZ1VaaW9OV3FCNnJnRGhXV3VaSHowWW5ySXhTWHFMRTBQRFJTQTQwaElFMHF2S3hwMlJ3UWk5WjhQb3pjMTEwckRxQWpqUVc3UDdyTDJ6Qnh2bHFqSWI1VVNMR0dISVFnQQ?oc=5"
+  },
+  {
+   "title": "기아 오토랜드 화성, 폐기물 매립 제로 인증 2년 연속 골드 등급",
+   "source": "BBS불교방송",
+   "tag": "기아",
+   "date": "12.18 11:24",
+   "ts": "2026-12-18T11:24:05+09:00",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10YlZxQTNkVy1zNkJXekU1b3JqQzVlTkNZVFJwa3VPLVd3bWVPTTBTaEc5d21ZUW9icklWRzNlR3BfSExNV3Q2VUVtRkVWVVM2b3U0T0NQV3pzc2ljZUdMUkppY0FVeTJlN1BR?oc=5"
+  },
+  {
    "title": "현대자동차그룹 필하모닉 오케스트라 제15회 정기연주회 개최 | HMG TV | 현대자동차그룹",
    "source": "Hyundai Motor Group",
    "tag": "그룹",
    "date": "12.18 11:23",
    "ts": "2026-12-18T11:23:25+09:00",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenAyN0JHWWVuVGxXRzdiUFNJczJqeVBsRWZya3BNTlcyLUNFQVoyekVaUWMyOFlhWU9rTFlJcGpCcGF4MnBSRFFTbVBOZy13U1dEbkh6WWhwOHk5M2YwTUNUU2xvbllwTGVmM0lITVhuYzlSbUJrMGJoVG9fbUZxcE1UTFNNUFlzQ2NoNkFBR1I4RDJybHEzQzM5TG1NVFg2MWQxbk9n?oc=5"
+  },
+  {
+   "title": "현대차그룹, 새만금에 10조원 AI 데이터센터 구축… 피지컬 AI 거점 육성",
+   "source": "천지일보",
+   "tag": "그룹",
+   "date": "12.18 11:23",
+   "ts": "2026-12-18T11:23:01+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Bd0UwYnh2WHN1TDg4eVZKYXN1S1dwMFpNZlNsNnJHNVZWQ1pMdDVWckZ5LWpsSlRuV29tdHM0UkxoUmpFWFFBNzQtdjdrQ3JQXzR5UGlFbFRMMW5LRXc5b09BWHpwYTVqVEE?oc=5"
   },
   {
    "title": "현대위아, 2026 AX Play Day 개최 | HMG TV | 현대자동차그룹",
@@ -897,12 +2041,52 @@
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rSUZtQm1PWW1hY1hOR0JkLUc5a1QteWpuVGQ3ZUQ2N2dTRDBfNW1UTExKazNRU3o5THVpekpoUHlNUU0yLW03LXVzbm56MXlXcjZqejVwV2ZmRlhYTDNHOFFwYw?oc=5"
   },
   {
-   "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 늘린다",
-   "source": "경향신문",
-   "tag": "그룹",
-   "date": "12.18 11:17",
-   "ts": "2026-12-18T11:17:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YWnJrMkRGLTVpOXhKTWpQLW1PaFdaaElrbnliV19nWHpBYlpXcFdRbDhvem1ENFNqdktOMzAtbll4clAzbldMOTFUYWJJa3dQc3dob2Z1cElSUdIBX0FVX3lxTFBjbGtMTlFlSVdaSUNmSENuM1R0d1ZYQ0owNk12MnlCc3M4d3N1US00aHlOS25FTDk3NGlaRzR5eFAzMFFFR0IyZjNMMjZISG44WktvaWhFS2FrQlZDYVUw?oc=5"
+   "title": "정비사업 ‘큰 장’에 현대건설 도시정비 수주 사상 첫 15조 돌파",
+   "source": "조선일보",
+   "tag": "건설",
+   "date": "12.18 11:14",
+   "ts": "2026-12-18T11:14:19+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX2N5RUExLWxGeVl1b2IzQ1FrRFZOQmwxTnF5ZHpNRzRnenlXYWNCVmVZbWFkYTlmbjdBZmpPVWVfWnd3N2NmcUM0ZUNQQml5ZDh4anN3T2lJSVBlVndzVU1SbEZQZFZLMWhIaUVUdlB3bnU3bzV3dG5vdHh6MXpFOF93Z2VlZjc2?oc=5"
+  },
+  {
+   "title": "현대건설, 도시정비 수주 연간 첫 15조 돌파 外",
+   "source": "톱데일리",
+   "tag": "건설",
+   "date": "12.18 11:13",
+   "ts": "2026-12-18T11:13:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QdEhYaTFVb3hFeHlxdzdzOFh2QlVSNlc4cDF5SlZoSHFXa3U4OVVKN1NzRGJhSzQ1TThGdmc0aTI3UUZ2X3hBaDF0elFFSG5S?oc=5"
+  },
+  {
+   "title": "기아, '폐기물 매립 제로' 골드 등급 획득...기업들, 자원순환 강화",
+   "source": "초이스경제",
+   "tag": "기아",
+   "date": "12.18 11:12",
+   "ts": "2026-12-18T11:12:09+09:00",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qOWlVMy1wSkNVMHVabzNRcHQ5dFVQbVlXMXNiNFBud1NxNlpBdE9icVZ6RU5tQnVWYjdYOGV1bGpuMmo1X2w1d2g5dTl2ZllOOGU5YXI4eDNSZnFKUWRrRFBRVTR0OTY1cXFNWHRqUdIBc0FVX3lxTE16NlcxOEMteGpIQWZYNnFybTA2WjNKcllGN2Y4OW1zNkphZGcxUm15WlE2Y1NHSGswUThPTE5LR1hpaGxHX1QyZTJkenl4NGlIYWhPbFJZWkp1bzdHcDJXV0RXMnprSTJ5RlhxUzlMaVA5Zm8?oc=5"
+  },
+  {
+   "title": "현대모비스, 1.6조 매수청구에도 '램프' 매각…계획대로 자사주 소각",
+   "source": "Daum",
+   "tag": "모비스",
+   "date": "12.18 11:10",
+   "ts": "2026-12-18T11:10:39+09:00",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MeFJVSzIya0FRX3c5eG5uN3R6UHJGOU9HU284ZmNTaHd3MnNvQlF1Vnl3MXd4c3FzS0ZEV0RQQTVrTElVVzVhNnZxbw?oc=5"
+  },
+  {
+   "title": "안전의 사각지대를 지우다, 현대오토에버의 차세대 치안·보안 솔루션 | 저널 | 현대자동차그룹",
+   "source": "Hyundai Motor Group",
+   "tag": "오토에버",
+   "date": "12.18 11:10",
+   "ts": "2026-12-18T11:10:00+09:00",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNHV0MUY5RUMxbjBiZWJmZzJZTVA4bFo0WmFYNHBUbndBaGp3YlZwbDRQX25MZG52MmxMWUgxOVJfWTJuUWd6QVpseU5yci1PdzVxbE5SX1JKYkJuOThzZGt5d0xvdUZGNTZoRG54Y0JCY3JNQWZWSVZqRzhvNm9aVzBUaEJab3NFakdsbi02ZU9lb3pjMUhvYQ?oc=5"
+  },
+  {
+   "title": "현대차·기아 해외 협력사 현지법인에 4000억 원 금융 지원",
+   "source": "중소기업신문",
+   "tag": "현대차",
+   "date": "12.18 11:09",
+   "ts": "2026-12-18T11:09:43+09:00",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PTDlPY1pSdS0xYmJxOEV3bHNEZEJMc0xaSmdGOUMyOVVBUXJER252Si1JSEpPbHdVYUhsYW5mTl9zRU10N0pra2hHUGJCNGdiWk5vNEZtWUFya3VCUVdGbmdvUEdOT1lKU2pKai1n?oc=5"
   },
   {
    "title": "기아, 인도 자동차 인재 육성 거점 확대…파리다바드에 세 번째 교육센터 개소",
@@ -919,78 +2103,6 @@
    "date": "12.18 10:56",
    "ts": "2026-12-18T10:56:53+09:00",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZmdxNmRQU2hadEFONGJKWVNGUTRKbHlYdGNMMUEwLVh5aVV3bDQxX3ZieVVfZkpiUnFpVGExb3lZWV80QkhzTFVkMFYxcjhzU0paR0pOUElKTmNVX3oxcktoUlk1dXJkUjl6WA?oc=5"
-  },
-  {
-   "title": "3만달러대 전기차 맞대결…기아 EV3, 볼트·리프 꺾고 '최고 가성비'",
-   "source": "디지털투데이",
-   "tag": "기아",
-   "date": "12.18 10:47",
-   "ts": "2026-12-18T10:47:16+09:00",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5manVjT1ZfcDdlRWVOREVhc2ZwX2ZNVl9FY2lCVHhmeGoyRkwzbjFzek9xT0xiRUM3UFB5cDdZRVZrbnpVbTV1QUxoOG1LTlpIdHV1elBMeElHM1A0S1BsdFFsSmY3OUt0ZmJDRm9EUDRtV0E?oc=5"
-  },
-  {
-   "title": "하나은행, 현대차·기아와 업무협약...해외 진출 협력사에 자금 공급",
-   "source": "한국경제",
-   "tag": "현대차",
-   "date": "12.18 10:44",
-   "ts": "2026-12-18T10:44:26+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IdWtxY2VKeFhUQ0tUMFVZSjhPNGFoRmJyWk1rUFFOX0l5NHplTmhQaFNjM0tlZTEwNWw5SFc2UGNVc2JXbXBQS1RzSFpKU0hqVHdMVDY2RXZ5QQ?oc=5"
-  },
-  {
-   "title": "현대차그룹, 새만금 AI 데이터센터· 태양광 발전 투자협약 체결 | 뉴스 | 현대자동차그룹",
-   "source": "Hyundai Motor Group",
-   "tag": "그룹",
-   "date": "12.18 10:35",
-   "ts": "2026-12-18T10:35:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSWtSclNtLW1RV2lFUHpiVW82NHZxVmJoOFgtTkN4TDE4TjY2RkJLUUdlamE1czlOdG9NX0drU0xkSDVLRnBhT0U5d2NwWm1pQms1aFl2U3JJS3VHU1VpeldJSUpucVYwY1EzQm9OeGZoMVNRNFppaml5SXRvNXJUTkJjTWlsbHpURzJZVGFsSUhOcjI1Q0haM1ZfNG9DNE9leHZtVUV5bkVCUmwwcFJabngwRk8?oc=5"
-  },
-  {
-   "title": "[장중수급포착] 기아, 외국인/기관 동시 순매수… 주가 +1.26%",
-   "source": "뉴스핌",
-   "tag": "기아",
-   "date": "12.18 10:17",
-   "ts": "2026-12-18T10:17:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1raUhGWnJMTkZOOTVJS0JkMC0wWmVNaFNMX3M4ejlSRGFLMmNXcWtIY0hVc2p1d2Y1eWlSdFBzbFhmZzdPQlBEQk90UWtzeHZoYlBTQzRFV1hSZG1p?oc=5"
-  },
-  {
-   "title": "[금융 레터] 하나은행, 현대차·기아·무보와 해외 동반진출 협력업체 금융지원...外",
-   "source": "데일리e뉴스",
-   "tag": "현대차",
-   "date": "12.18 09:46",
-   "ts": "2026-12-18T09:46:00+09:00",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EZXMwbVpfSTJaWTVGQ0VyVTQxZlNhbzNLWVFWN01sSXZaQ2VYZlZrNzRQX2EtU3Qwa1lhOS16VERDaUsxMFB6TmJudGhGQ3JfUlVSNHN0RXdaVS14TTRHQnFubE1nSE9BZm1NZjhlMA?oc=5"
-  },
-  {
-   "title": "하나은행, 현대차·기아 협력사 해외 현지법인 금융지원 확대",
-   "source": "BBS불교방송",
-   "tag": "현대차",
-   "date": "12.18 09:25",
-   "ts": "2026-12-18T09:25:39+09:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNjNsb1E2T3RzX2hTbVpPR2t6VXEtUkNoUzJnS2xEekpEZnZZc1c2LUtzZHFBTm1lWXZ1RUo1dFdVWWpZdnZfMDNUSTRLLXlCNTEzN1dzd3U0WmVxbDJhWkpXcGUxMHMtYThv?oc=5"
-  },
-  {
-   "title": "하나은행, 현대차·기아·무보와 협력업체 해외법인에 최대 4,000억 우대보험",
-   "source": "국제뉴스",
-   "tag": "현대차",
-   "date": "12.18 09:19",
-   "ts": "2026-12-18T09:19:55+09:00",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XeUZoR09VU0pyNnFvcVJkbnk4ZDRXRVVjbG1fbzg5bWlpWDlmRVp6bXhrOHpNR0hTOXh3NWtwTm4zRmZwTV9NNGw0Y3lkX3dIemxoOURpSFNLcHZVMTJIRk1kWmQwaDgyZVFTcllR?oc=5"
-  },
-  {
-   "title": "폐기물 재활용한 기아 오토랜드 화성…UL 인증서 2년 연속 '골드' 획득",
-   "source": "파이낸셜뉴스",
-   "tag": "기아",
-   "date": "12.18 09:07",
-   "ts": "2026-12-18T09:07:50+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XS2liMkpCNUlwVTRzWTh4cFdxQ2RXX3RxbnkxLXBLSDZCMjlsTmE4eG9GbEdTLWZpNkJyeW94WTFJUjlGOWZQODI4YUE1SVctZ3hvQ3BSaG9jUQ?oc=5"
-  },
-  {
-   "title": "현대차·기아, 광주 자율주행 실증사업에 차량 200대 공급",
-   "source": "BBS불교방송",
-   "tag": "현대차",
-   "date": "12.18 09:04",
-   "ts": "2026-12-18T09:04:09+09:00",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYQmpKaWtYRl9Dbk1fekd0ZS1NWi15N21sNzRCZUNUbTdMRUh3bUFndmsxTm1MMTBnSTAwNGNQaVJGYW9Lejh5Sm10cDI1WkgtdUtmaUUwcTlNSkNReHJ6Y2VRc3VEQzA5anJv?oc=5"
   }
  ],
  "days": 2,
@@ -1305,7 +2417,7 @@
    "tag": "그룹",
    "date": "2026.12.17",
    "ts": "2026-12-17T22:03:06+09:00",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ISFB1RWMtNXM2V0FtMGdPY3lrSTNPbzRieGN3VGxBZnVQS0VqUHN1ZzNoeFZmYVN4R3lLSnYwdElVdEpLR1AwdUgwQ3dNd0NCbGo3cnA0WWNjczg?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NYU5VdldBOHZ5bkxFOU54Qzc3d3pqSlJ6NHVqSzEwTEt4X1k1LUVtUFh0SjA4RFdLeVFmQWxPaktqY2tGb2NmS0otb0FjMG1Gb2FPaWRmOHNwdw?oc=5"
   },
   {
    "title": "현대차그룹, 임원 232명 승진·선임…기술 혁신 속 '수익성 경영' 강화",
@@ -7709,12 +8821,9 @@
   }
  ],
  "hr_days": 180,
- "hr_updated": "2026-12-20 09:01",
+ "hr_updated": "2026-12-20 10:52",
  "hr_full": "2026-12-20",
- "notes": [
-  "뉴스 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable",
-  "인사 갱신 실패(이전 내용 표시): 검색 11건 모두 실패"
- ],
+ "notes": [],
  "sample": false,
- "updated": "2026-12-20 10:04"
+ "updated": "2026-12-20 10:52"
 }
