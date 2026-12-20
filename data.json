@@ -7712,9 +7712,9 @@
  "hr_updated": "2026-12-20 09:01",
  "hr_full": "2026-12-20",
  "notes": [
-  "뉴스 검색 2건 일시 실패(나머지는 정상 수집)",
-  "인사 검색 1건 일시 실패(다음 수집 때 다시 시도)"
+  "뉴스 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable",
+  "인사 갱신 실패(이전 내용 표시): 검색 11건 모두 실패"
  ],
  "sample": false,
- "updated": "2026-12-20 09:01"
+ "updated": "2026-12-20 10:04"
 }
