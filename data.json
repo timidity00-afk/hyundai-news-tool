@@ -9168,8 +9168,9 @@
  "hr_updated": "2026-12-22 01:27",
  "hr_full": "2026-12-21",
  "notes": [
-  "인사 검색 2건 일시 실패(다음 수집 때 다시 시도)"
+  "뉴스 갱신 실패(이전 내용 표시): HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable | HTTP Error 503: Service Unavailable",
+  "인사 갱신 실패(이전 내용 표시): 검색 77건 모두 실패"
  ],
  "sample": false,
- "updated": "2026-12-22 01:27"
+ "updated": "2026-12-22 02:23"
 }
